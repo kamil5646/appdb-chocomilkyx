@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:53:09.805586+00:00",
+  "updatedAt": "2026-12-04T20:46:51.244937+00:00",
   "appCount": 4530,
   "sources": [
     {
@@ -20,7 +20,7 @@
     {
       "url": "https://repos.gabrx.eu.org/cypwn.json",
       "name": "CyPwn IPA Library",
-      "apps": 207
+      "apps": 210
     },
     {
       "url": "https://wuxu1.github.io/wuxu-complete-plus.json",
@@ -124,8 +124,7 @@
     },
     {
       "url": "https://flyinghead.github.io/flycast-builds/altstore.json",
-      "name": "Flyinghead",
-      "apps": 1
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://alt.thatstel.la/",
