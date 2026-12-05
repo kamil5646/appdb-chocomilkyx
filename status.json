@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:40:26.353605+00:00",
+  "updatedAt": "2026-12-05T20:26:13.201716+00:00",
   "appCount": 4535,
   "sources": [
     {
@@ -75,7 +75,7 @@
     {
       "url": "https://repo.owo.network/",
       "name": "OwO Source",
-      "apps": 178
+      "apps": 179
     },
     {
       "url": "https://raw.githubusercontent.com/Balackburn/YTLitePlusAltstore/main/apps.json",
