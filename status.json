@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:21:39.388047+00:00",
+  "updatedAt": "2026-12-13T21:28:59.302482+00:00",
   "appCount": 5514,
   "sources": [
     {
@@ -9,8 +9,7 @@
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
-      "name": "driftywinds' AltStore Repo",
-      "apps": 10
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://raw.githubusercontent.com/SideloadLabs/SideloasLabs-AltSource/refs/heads/main/apps.json",
@@ -20,7 +19,7 @@
     {
       "url": "https://repos.gabrx.eu.org/cypwn.json",
       "name": "CyPwn IPA Library",
-      "apps": 210
+      "apps": 209
     },
     {
       "url": "https://wuxu1.github.io/wuxu-complete-plus.json",
@@ -128,7 +127,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "Expecting value: line 29 column 13 (char 3558)"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://repos.gabrx.eu.org/esign.json",
