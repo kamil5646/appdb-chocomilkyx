@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-13T21:28:59.302482+00:00",
-  "appCount": 5514,
+  "updatedAt": "2026-12-14T13:58:21.812264+00:00",
+  "appCount": 5164,
   "sources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "name": "Alan's Gigantic Repo",
-      "apps": 20912
+      "apps": 20336
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
-      "error": "HTTP Error 503: Service Unavailable"
+      "name": "driftywinds' AltStore Repo",
+      "apps": 10
     },
     {
       "url": "https://raw.githubusercontent.com/SideloadLabs/SideloasLabs-AltSource/refs/heads/main/apps.json",
@@ -127,7 +128,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Expecting value: line 29 column 13 (char 3558)"
     },
     {
       "url": "https://repos.gabrx.eu.org/esign.json",
