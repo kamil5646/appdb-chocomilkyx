@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:31:01.302428+00:00",
+  "updatedAt": "2026-12-16T21:01:04.934934+00:00",
   "appCount": 4680,
   "sources": [
     {
@@ -128,7 +128,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Expecting value: line 29 column 13 (char 3558)"
     },
     {
       "url": "https://repos.gabrx.eu.org/esign.json",
