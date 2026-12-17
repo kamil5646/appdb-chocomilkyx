@@ -5,6 +5,52 @@
   "description": "Zbiorczy katalog niezależnych źródeł. Dostępność aplikacji zależy od autorów źródeł.",
   "apps": [
     {
+      "name": "FastSign",
+      "bundleIdentifier": "dev.fastsign.app",
+      "developerName": "FastSign",
+      "subtitle": "The smoothest sideloading experience yet.",
+      "localizedDescription": "It's free. Come see what a signer should feel like.\n\n• Tap Get. Done. Fast, seamless installs.\n• A full app store with proper categories.\n• Updates itself in one tap.\n• Your apps update in one tap too.\n• Import any cert in one tap. It figures out the rest.\n• All your certs at a glance: days left, revoked or fine.\n\nIdeas or bugs? Join our Discord: fastsign.dev/discord. We add features and fix things fast.",
+      "iconURL": "https://fastsign.dev/news/fastsign-app-icon-2026-12.png",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://fastsign.dev/news/fastsign-app-1-2026-12.jpg",
+          "https://fastsign.dev/news/fastsign-app-2-2026-12.jpg",
+          "https://fastsign.dev/news/fastsign-app-3-2026-12.jpg",
+          "https://fastsign.dev/news/fastsign-app-4-2026-12.jpg"
+        ],
+        "ipad": []
+      },
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "7",
+          "date": "2026-12-17",
+          "localizedDescription": "Smoother pull to refresh on Discover, and a fix for big downloads that failed right at the end.",
+          "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.0.5-7.ipa",
+          "size": 5064196,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.5",
+      "versionDate": "2026-12-17",
+      "versionDescription": "Smoother pull to refresh on Discover, and a fix for big downloads that failed right at the end.",
+      "size": 5064196,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.0.5-7.ipa",
+      "screenshotURLs": [
+        "https://fastsign.dev/news/fastsign-app-1-2026-12.jpg",
+        "https://fastsign.dev/news/fastsign-app-2-2026-12.jpg",
+        "https://fastsign.dev/news/fastsign-app-3-2026-12.jpg",
+        "https://fastsign.dev/news/fastsign-app-4-2026-12.jpg"
+      ],
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/news/fastsign-app-icon-2026-12.png",
+      "bundleID": "dev.fastsign.app",
+      "fullDate": "20261217000000",
+      "type": 1
+    },
+    {
       "name": "YouTube",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "TubeVault",
