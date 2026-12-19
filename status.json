@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T05:06:43.571528+00:00",
-  "appCount": 4249,
+  "updatedAt": "2026-12-19T11:58:58.979385+00:00",
+  "appCount": 4252,
   "sources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "name": "Alan's Gigantic Repo",
-      "apps": 18623
+      "apps": 18625
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
@@ -128,7 +128,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Expecting value: line 29 column 13 (char 3558)"
     },
     {
       "url": "https://repos.gabrx.eu.org/esign.json",

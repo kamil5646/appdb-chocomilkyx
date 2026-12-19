@@ -111,6 +111,36 @@
       "versionDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\nThis is a modded version of Spotify. The Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium and Liquid Glass UI. Read more…"
     },
     {
+      "name": "NC v19.32.21",
+      "bundleIdentifier": "nt.nc.ios",
+      "developerName": "@kamohacks",
+      "version": "19.32.21",
+      "versionDate": "2026-12-19",
+      "size": 564888852,
+      "minOSVersion": "15.5",
+      "localizedDescription": "@kamohacks | Clash Of Clans 🆕⬆️⬆️\n\n🔩Hack Features🔩\n✅Town Hall 19🆕\n✅Infinity Gems 💎\n✅Infinity Coin 🪙\n✅Infinity resources 💎\n✅Private Server [Nulls]\n✅Multiplayer \n\n📄Buy Your Own Certificate Tap Here\n🛒Apple ID With Paid Games Tap here\n💬Group Chat Tap Here \n🎬YouTube Channel Tap Here \n📱TikTok Channel Tap Here \n🏪KamoShop Tap Here\n\n🛒👍🔥🔥🔥🔥🔥🔥✅\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17158.png",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/kamohacks/17158-Clash%20of%20Clans%20-%20KamoHacks%20%5B19.32.21%5D.ipa",
+      "versions": [
+        {
+          "version": "19.32.21",
+          "date": "2026-12-19",
+          "localizedDescription": "@kamohacks | Clash Of Clans 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Town Hall 19🆕 ✅Infinity Gems 💎 ✅Infinity Coin 🪙 ✅Infinity resources 💎 ✅Private Server [Nulls]…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/kamohacks/17158-Clash%20of%20Clans%20-%20KamoHacks%20%5B19.32.21%5D.ipa",
+          "size": 564888852,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "subtitle": "@kamohacks | Clash Of Clans 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Town Hall 19🆕 ✅Infinity Gems 💎 ✅Infinity Coin 🪙 ✅Infinity resources 💎 ✅Private Server [Nulls]…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17158.png",
+      "bundleID": "nt.nc.ios",
+      "fullDate": "20261219081558",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "@kamohacks | Clash Of Clans 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Town Hall 19🆕 ✅Infinity Gems 💎 ✅Infinity Coin 🪙 ✅Infinity resources 💎 ✅Private Server [Nulls]…"
+    },
+    {
       "name": "YouTube Music (YT YTMACE 0.1.4)",
       "bundleIdentifier": "com.google.ios.youtubemusic",
       "developerName": "@ipavault",
@@ -171,23 +201,143 @@
       "versionDescription": "Tweaks: MoesReddit\n\n@ipavault | 📱 Reddit 2026.50.0 (RedditFilter 4.9.5) Follow these instructions if having issues logging in: https://t.me/ipavault/149 Instructions…"
     },
     {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "version": "4.4",
+      "versionDate": "2026-12-19",
+      "size": 12488536,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.4/Antunes-4.4.ipa",
+      "versions": [
+        {
+          "version": "4.4",
+          "date": "2026-12-19",
+          "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.4/Antunes-4.4.ipa",
+          "size": 12488536,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "bundleID": "com.antunes.app",
+      "fullDate": "20261219114558",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。"
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19",
+      "size": 146193262,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1443.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19",
+          "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1443.ipa",
+          "size": 146193262,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…",
+      "tintColor": "000000",
+      "icon": "https://icube-emu.com/icon-1024.png",
+      "bundleID": "com.joemattiello.iCube",
+      "fullDate": "20261219113058",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…"
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "version": "0.4.5",
+      "versionDate": "2026-12-19",
+      "size": 19432956,
+      "minOSVersion": "17.0",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-19",
+          "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+          "size": 19432956,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "bundleID": "dev.margbug.mydouyin.ios",
+      "fullDate": "20261219090100",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。"
+    },
+    {
+      "name": "Hevy",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "developerName": "AppTesters IPA Repo",
+      "version": "3.6.0",
+      "versionDate": "2026-12-19",
+      "size": 152367366,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Hevy_3.6.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "3.6.0",
+          "date": "2026-12-19",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Hevy_3.6.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 152367366,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "bundleID": "com.hevyapp.hevy",
+      "fullDate": "20261219090100",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
       "name": "Getipa",
       "bundleIdentifier": "com.sngx.getipa",
       "developerName": "公众号少年歌行pro",
-      "version": "1.4.4",
+      "version": "1.5.1",
       "versionDate": "2026-12-19",
-      "size": 2478727,
+      "size": 2560947,
       "minOSVersion": "16.0",
       "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.4.4/Getipa-unsigned.ipa",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.1/Getipa-unsigned.ipa",
       "versions": [
         {
-          "version": "1.4.4",
+          "version": "1.5.1",
           "date": "2026-12-19",
           "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.4.4/Getipa-unsigned.ipa",
-          "size": 2478727,
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.1/Getipa-unsigned.ipa",
+          "size": 2560947,
           "minOSVersion": "16.0"
         }
       ],
@@ -195,10 +345,70 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "bundleID": "com.sngx.getipa",
-      "fullDate": "20261219043104",
+      "fullDate": "20261219081558",
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。"
+    },
+    {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "developerName": "Altria",
+      "version": "1.29.3",
+      "versionDate": "2026-12-19",
+      "size": 23249271,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.3+154-g0fae4536f1af/Jellume-1.29.3-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.29.3",
+          "date": "2026-12-19",
+          "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.3+154-g0fae4536f1af/Jellume-1.29.3-ios-unsigned.ipa",
+          "size": 23249271,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "bundleID": "app.altriayu.jellume",
+      "fullDate": "20261219080058",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。"
+    },
+    {
+      "name": "Slopes",
+      "bundleIdentifier": "com.consumedbycode.slopes",
+      "developerName": "AppTesters IPA Repo",
+      "version": "2026.24",
+      "versionDate": "2026-12-19",
+      "size": 107713735,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Slopes_2026.24_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "2026.24",
+          "date": "2026-12-19",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Slopes_2026.24_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 107713735,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "bundleID": "com.consumedbycode.slopes",
+      "fullDate": "20261219061601",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
     },
     {
       "name": "EmuPC",
@@ -289,36 +499,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。"
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "version": "1.0.0",
-      "versionDate": "2026-12-19",
-      "size": 146168527,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1388.ipa",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-19",
-          "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1388.ipa",
-          "size": 146168527,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…",
-      "tintColor": "000000",
-      "icon": "https://icube-emu.com/icon-1024.png",
-      "bundleID": "com.joemattiello.iCube",
-      "fullDate": "20261219033058",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…"
     },
     {
       "name": "Wallpapers",
@@ -2031,23 +2211,53 @@
       "versionDescription": "Tweaks: MDWidgets\n\n@blatants | MD Widgets: Live Wallpaper • Bundle ID: tech.miidii.MDBlank • Updated to: 4.4.5 • Minimum iOS: 17.0 • Patched • Modifier: Pro Unlocked •…"
     },
     {
+      "name": "BuildBox",
+      "bundleIdentifier": "com.mikevillarroel.buildbox",
+      "developerName": "MikeBuilds",
+      "version": "2.2.0",
+      "versionDate": "2026-12-19",
+      "size": 28376493,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
+      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-19",
+          "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full…",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+          "size": 28376493,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full…",
+      "tintColor": "000000",
+      "icon": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
+      "bundleID": "com.mikevillarroel.buildbox",
+      "fullDate": "20261219083058",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full…"
+    },
+    {
       "name": "iFly",
       "bundleIdentifier": "com.provenance.ifly",
       "developerName": "Provenance Emu",
       "version": "1.0.0",
       "versionDate": "2026-12-19",
-      "size": 111296276,
+      "size": 111298945,
       "minOSVersion": "17.4",
       "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1797624023/iFly-1.0.0-1797624023.ipa",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1797634388/iFly-1.0.0-1797634388.ipa",
       "versions": [
         {
           "version": "1.0.0",
           "date": "2026-12-19",
           "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV. Features: • Full Dreamcast emulation • Controller support (MFi…",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1797624023/iFly-1.0.0-1797624023.ipa",
-          "size": 111296276,
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1797634388/iFly-1.0.0-1797634388.ipa",
+          "size": 111298945,
           "minOSVersion": "17.4"
         }
       ],
@@ -2055,7 +2265,7 @@
       "tintColor": "000000",
       "icon": "https://ifly-emu.com/icon-1024.png",
       "bundleID": "com.provenance.ifly",
-      "fullDate": "20261219031558",
+      "fullDate": "20261219064558",
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV. Features: • Full Dreamcast emulation • Controller support (MFi…"
@@ -2149,36 +2359,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "An app launcher that runs iOS apps without actually installing them. This build of LiveContainer comes with a built-in SideStore for refreshing your…"
-    },
-    {
-      "name": "Jellume",
-      "bundleIdentifier": "app.altriayu.jellume",
-      "developerName": "Altria",
-      "version": "1.29.0",
-      "versionDate": "2026-12-19",
-      "size": 23230950,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.0+151-g214e5e9854d6/Jellume-1.29.0-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.29.0",
-          "date": "2026-12-19",
-          "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.0+151-g214e5e9854d6/Jellume-1.29.0-ios-unsigned.ipa",
-          "size": 23230950,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "bundleID": "app.altriayu.jellume",
-      "fullDate": "20261219000451",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。"
     },
     {
       "name": "iBuilder",
@@ -10401,36 +10581,6 @@
       "versionDescription": "Injected with Premium"
     },
     {
-      "name": "Slopes",
-      "bundleIdentifier": "com.consumedbycode.slopes",
-      "developerName": "AppTesters IPA Repo",
-      "version": "2026.23",
-      "versionDate": "2026-12-13",
-      "size": 107709213,
-      "minOSVersion": "18.0",
-      "localizedDescription": "@blatants | Slopes: Ski & Snowboard\n\n• Bundle ID: com.consumedbycode.slopes\n• Updated to: 2026.23\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLogin to activate\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Slopes_2026.23_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "2026.23",
-          "date": "2026-12-13",
-          "localizedDescription": "@blatants | Slopes: Ski & Snowboard • Bundle ID: com.consumedbycode.slopes • Updated to: 2026.23 • Minimum iOS: 18.0 • Patched • Modifier…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Slopes_2026.23_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 107709213,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked. Login to activate",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-      "bundleID": "com.consumedbycode.slopes",
-      "fullDate": "20261213040212",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Slopes: Ski & Snowboard • Bundle ID: com.consumedbycode.slopes • Updated to: 2026.23 • Minimum iOS: 18.0 • Patched • Modifier…"
-    },
-    {
       "name": "CARROT",
       "bundleIdentifier": "com.grailr.CARROTweather",
       "developerName": "AppTesters IPA Repo",
@@ -11368,27 +11518,27 @@
       "versionDate": "2026-12-12",
       "size": 123492598,
       "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | Dazz Cam - Vintage Camera\n\n• Bundle ID: dazz.camera.vintagecamera\n• Updated to: 2.18.2\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Dazz Pro\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Injected with Pro\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Dazz_2.18.2_Pro_@thisismanpreets_apptesters.org.ipa",
       "versions": [
         {
           "version": "2.18.2",
           "date": "2026-12-12",
-          "localizedDescription": "@blatants | Dazz Cam - Vintage Camera • Bundle ID: dazz.camera.vintagecamera • Updated to: 2.18.2 • Minimum iOS: 16.0 • Patched • Modifier: Dazz Pro…",
+          "localizedDescription": "Injected with Pro",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Dazz_2.18.2_Pro_@thisismanpreets_apptesters.org.ipa",
           "size": 123492598,
           "minOSVersion": "16.0"
         }
       ],
-      "subtitle": "Dazz Pro",
+      "subtitle": "Injected with Pro",
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
       "bundleID": "dazz.camera.vintagecamera",
       "fullDate": "20261212040204",
       "type": 1,
       "screenshotURLs": [],
-      "versionDescription": "@blatants | Dazz Cam - Vintage Camera • Bundle ID: dazz.camera.vintagecamera • Updated to: 2.18.2 • Minimum iOS: 16.0 • Patched • Modifier: Dazz Pro…"
+      "versionDescription": "Injected with Pro"
     },
     {
       "name": "Her 75",
@@ -11571,126 +11721,6 @@
       "versionDescription": "@Sa1y0miii | Wishlists - online wishlist 🧸 Min.iOS: [16.0+] 🧀 App version: [3.8.27] !upd 🪼 App Store: https://apps.apple.com/app/id1503912334 📮…"
     },
     {
-      "name": "Flacbox",
-      "bundleIdentifier": "com.leshko.flap",
-      "developerName": "AppTesters IPA Repo",
-      "version": "7.9",
-      "versionDate": "2026-12-12",
-      "size": 96802080,
-      "minOSVersion": "15.5",
-      "localizedDescription": "@blatants | Flacbox: Hi-Res Music Player\n\n• Bundle ID: com.leshko.flap\n• Updated to: 7.9\n• Minimum iOS: 15.5\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nIgnore purchase page all features work\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Flacbox_7.9_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "7.9",
-          "date": "2026-12-12",
-          "localizedDescription": "@blatants | Flacbox: Hi-Res Music Player • Bundle ID: com.leshko.flap • Updated to: 7.9 • Minimum iOS: 15.5 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Flacbox_7.9_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 96802080,
-          "minOSVersion": "15.5"
-        }
-      ],
-      "subtitle": "Subscription unlocked. Ignore purchase page all features work",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
-      "bundleID": "com.leshko.flap",
-      "fullDate": "20261212040204",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Flacbox: Hi-Res Music Player • Bundle ID: com.leshko.flap • Updated to: 7.9 • Minimum iOS: 15.5 • Patched • Modifier: Subscription…"
-    },
-    {
-      "name": "Hevy",
-      "bundleIdentifier": "com.hevyapp.hevy",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.5.0",
-      "versionDate": "2026-12-12",
-      "size": 153104673,
-      "minOSVersion": "16.4",
-      "localizedDescription": "@blatants | Hevy - Workout Tracker Gym Log\n\n• Bundle ID: com.hevyapp.hevy\n• Updated to: 3.5.0\n• Minimum iOS: 16.4\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\n> Can't create unlimited routines.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Hevy_3.5.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "3.5.0",
-          "date": "2026-12-12",
-          "localizedDescription": "@blatants | Hevy - Workout Tracker Gym Log • Bundle ID: com.hevyapp.hevy • Updated to: 3.5.0 • Minimum iOS: 16.4 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Hevy_3.5.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 153104673,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "Subscription unlocked. > Can't create unlimited routines",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-      "bundleID": "com.hevyapp.hevy",
-      "fullDate": "20261212040204",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Hevy - Workout Tracker Gym Log • Bundle ID: com.hevyapp.hevy • Updated to: 3.5.0 • Minimum iOS: 16.4 • Patched • Modifier: Subscription…"
-    },
-    {
-      "name": "Unfold",
-      "bundleIdentifier": "com.moonlab.unfoldstories",
-      "developerName": "AppTesters IPA Repo",
-      "version": "8.170.0",
-      "versionDate": "2026-12-12",
-      "size": 228009652,
-      "minOSVersion": "16.6",
-      "localizedDescription": "@blatants | Unfold: Reels & Story Maker\n\n• Bundle ID: com.moonlab.unfoldstories\n• Updated to: 8.170.0\n• Minimum iOS: 16.6\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Unfold_8.170.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "8.170.0",
-          "date": "2026-12-12",
-          "localizedDescription": "@blatants | Unfold: Reels & Story Maker • Bundle ID: com.moonlab.unfoldstories • Updated to: 8.170.0 • Minimum iOS: 16.6 • Patched • Modifier…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Unfold_8.170.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 228009652,
-          "minOSVersion": "16.6"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
-      "bundleID": "com.moonlab.unfoldstories",
-      "fullDate": "20261212040204",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Unfold: Reels & Story Maker • Bundle ID: com.moonlab.unfoldstories • Updated to: 8.170.0 • Minimum iOS: 16.6 • Patched • Modifier…"
-    },
-    {
-      "name": "PhotoSync",
-      "bundleIdentifier": "com.touchbyte.PhotoSync",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.11",
-      "versionDate": "2026-12-12",
-      "size": 47946073,
-      "minOSVersion": "15.0",
-      "localizedDescription": "@blatants | PhotoSync – transfer photos\n\n• Bundle ID: com.touchbyte.PhotoSync\n• Updated to: 4.11\n• Minimum iOS: 15.0\n• Patched\n• Modifier:  Premium Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PhotoSync_4.11_Premium_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.11",
-          "date": "2026-12-12",
-          "localizedDescription": "@blatants | PhotoSync – transfer photos • Bundle ID: com.touchbyte.PhotoSync • Updated to: 4.11 • Minimum iOS: 15.0 • Patched • Modifier: Premium…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PhotoSync_4.11_Premium_@thisismanpreets_apptesters.org.ipa",
-          "size": 47946073,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Premium unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
-      "bundleID": "com.touchbyte.PhotoSync",
-      "fullDate": "20261212040204",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | PhotoSync – transfer photos • Bundle ID: com.touchbyte.PhotoSync • Updated to: 4.11 • Minimum iOS: 15.0 • Patched • Modifier: Premium…"
-    },
-    {
       "name": "Citrus",
       "bundleIdentifier": "com.wemagineai.citrus",
       "developerName": "@Sa1y0miii",
@@ -11749,96 +11779,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "@Sa1y0miii | Plant Identifier, Care: Planty 🧸 Min.iOS: [16.0+] 🧀 App version: [1.24.7] !upd 🪼 App Store: https://apps.apple.com/app/id1603599822 📮…"
-    },
-    {
-      "name": "SimplyPiano",
-      "bundleIdentifier": "com.joytunes.asla",
-      "developerName": "AppTesters IPA Repo",
-      "version": "9.11.13",
-      "versionDate": "2026-12-12",
-      "size": 166519902,
-      "minOSVersion": "15.0",
-      "localizedDescription": "@blatants | Simply Piano: Learn Piano Fast\n\n• Bundle ID: com.joytunes.asla\n• Updated to: 9.11.13\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLogin with your account and restart the app once to activate the subscription.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/SimplyPiano_9.11.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "9.11.13",
-          "date": "2026-12-12",
-          "localizedDescription": "@blatants | Simply Piano: Learn Piano Fast • Bundle ID: com.joytunes.asla • Updated to: 9.11.13 • Minimum iOS: 15.0 • Patched • Modifier…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/SimplyPiano_9.11.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 166519902,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked. Login with your account and restart the app once to activate the subscription",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
-      "bundleID": "com.joytunes.asla",
-      "fullDate": "20261212040204",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Simply Piano: Learn Piano Fast • Bundle ID: com.joytunes.asla • Updated to: 9.11.13 • Minimum iOS: 15.0 • Patched • Modifier…"
-    },
-    {
-      "name": "Sketchar",
-      "bundleIdentifier": "tech.sketchar.ios",
-      "developerName": "AppTesters IPA Repo",
-      "version": "11.1",
-      "versionDate": "2026-12-12",
-      "size": 160133230,
-      "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | Sketchar: AR Drawing App\n\n• Bundle ID: tech.sketchar.ios\n• Updated to: 11.1\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.sketchar.ios.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Sketchar_11.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "11.1",
-          "date": "2026-12-12",
-          "localizedDescription": "@blatants | Sketchar: AR Drawing App • Bundle ID: tech.sketchar.ios • Updated to: 11.1 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Sketchar_11.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 160133230,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.sketchar.ios.png",
-      "bundleID": "tech.sketchar.ios",
-      "fullDate": "20261212040204",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Sketchar: AR Drawing App • Bundle ID: tech.sketchar.ios • Updated to: 11.1 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…"
-    },
-    {
-      "name": "GOWOD",
-      "bundleIdentifier": "eu.gowod",
-      "developerName": "AppTesters IPA Repo",
-      "version": "5.13.1",
-      "versionDate": "2026-12-12",
-      "size": 70627946,
-      "minOSVersion": "16.4",
-      "localizedDescription": "@blatants | GOWOD – Mobility & Stretching\n\n• Bundle ID: eu.gowod\n• Updated to: 5.13.1\n• Minimum iOS: 16.4\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/GOWOD_5.13.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "5.13.1",
-          "date": "2026-12-12",
-          "localizedDescription": "@blatants | GOWOD – Mobility & Stretching • Bundle ID: eu.gowod • Updated to: 5.13.1 • Minimum iOS: 16.4 • Patched • Modifier: Subscription Unlocked…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/GOWOD_5.13.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 70627946,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
-      "bundleID": "eu.gowod",
-      "fullDate": "20261212040204",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | GOWOD – Mobility & Stretching • Bundle ID: eu.gowod • Updated to: 5.13.1 • Minimum iOS: 16.4 • Patched • Modifier: Subscription Unlocked…"
     },
     {
       "name": "HGhubX",
@@ -13939,6 +13879,186 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Call of Duty { Garena }"
+    },
+    {
+      "name": "GOWOD",
+      "bundleIdentifier": "eu.gowod",
+      "developerName": "AppTesters IPA Repo",
+      "version": "5.13.1",
+      "versionDate": "2026-12-12",
+      "size": 70627946,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/GOWOD_5.13.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "5.13.1",
+          "date": "2026-12-12",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/GOWOD_5.13.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 70627946,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
+      "bundleID": "eu.gowod",
+      "fullDate": "20261212040204",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "SimplyPiano",
+      "bundleIdentifier": "com.joytunes.asla",
+      "developerName": "AppTesters IPA Repo",
+      "version": "9.11.13",
+      "versionDate": "2026-12-12",
+      "size": 166519902,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/SimplyPiano_9.11.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "9.11.13",
+          "date": "2026-12-12",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/SimplyPiano_9.11.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 166519902,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
+      "bundleID": "com.joytunes.asla",
+      "fullDate": "20261212040204",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "Sketchar",
+      "bundleIdentifier": "tech.sketchar.ios",
+      "developerName": "AppTesters IPA Repo",
+      "version": "11.1",
+      "versionDate": "2026-12-12",
+      "size": 160133230,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.sketchar.ios.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Sketchar_11.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "11.1",
+          "date": "2026-12-12",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Sketchar_11.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 160133230,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.sketchar.ios.png",
+      "bundleID": "tech.sketchar.ios",
+      "fullDate": "20261212040204",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "PhotoSync",
+      "bundleIdentifier": "com.touchbyte.PhotoSync",
+      "developerName": "AppTesters IPA Repo",
+      "version": "4.11",
+      "versionDate": "2026-12-12",
+      "size": 47946073,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Injected with Premium\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PhotoSync_4.11_Premium_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "4.11",
+          "date": "2026-12-12",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PhotoSync_4.11_Premium_@thisismanpreets_apptesters.org.ipa",
+          "size": 47946073,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Injected with Premium",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
+      "bundleID": "com.touchbyte.PhotoSync",
+      "fullDate": "20261212040204",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Premium"
+    },
+    {
+      "name": "Unfold",
+      "bundleIdentifier": "com.moonlab.unfoldstories",
+      "developerName": "AppTesters IPA Repo",
+      "version": "8.170.0",
+      "versionDate": "2026-12-12",
+      "size": 228009652,
+      "minOSVersion": "16.6",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Unfold_8.170.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "8.170.0",
+          "date": "2026-12-12",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Unfold_8.170.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 228009652,
+          "minOSVersion": "16.6"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
+      "bundleID": "com.moonlab.unfoldstories",
+      "fullDate": "20261212040204",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "Flacbox",
+      "bundleIdentifier": "com.leshko.flap",
+      "developerName": "AppTesters IPA Repo",
+      "version": "7.9",
+      "versionDate": "2026-12-12",
+      "size": 96802080,
+      "minOSVersion": "15.5",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Flacbox_7.9_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "7.9",
+          "date": "2026-12-12",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Flacbox_7.9_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 96802080,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
+      "bundleID": "com.leshko.flap",
+      "fullDate": "20261212040204",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
     },
     {
       "name": "Last Green:Tower Defense",
@@ -29899,6 +30019,36 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "@blatants | Scanner – Scan PDF, ID & Docs • Bundle ID: scannerapp.free • Updated to: 2.12.14 • Minimum iOS: 16.4 • Patched • Modifier: Premium…"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzle.sideinstaller",
+      "developerName": "FrizzleM",
+      "version": "2.5.0",
+      "versionDate": "2026-12-19",
+      "size": 12088921,
+      "minOSVersion": "17.4",
+      "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-19",
+          "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+          "size": 12088921,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
+      "bundleID": "com.frizzle.sideinstaller",
+      "fullDate": "20261219070058",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required."
     },
     {
       "name": "(Raising a Hungry Dragon: Idle RPG) 배고파용 키우기 : 방치형 RPG",
@@ -63801,6 +63951,36 @@
       "versionDescription": "A free and open source manga reading application for iOS and iPadOS."
     },
     {
+      "name": "PiliNara",
+      "bundleIdentifier": "com.example.pilinara",
+      "developerName": "Starfallan",
+      "version": "2.2.1",
+      "versionDate": "2026-12-19",
+      "size": 26751816,
+      "minOSVersion": "15.0",
+      "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+      "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1+6286.ipa",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-19",
+          "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
+          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1+6286.ipa",
+          "size": 26751816,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+      "bundleID": "com.example.pilinara",
+      "fullDate": "20261219081558",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。"
+    },
+    {
       "name": "Spotify (2nd app) – Chroma + Eevee + Pixie",
       "bundleIdentifier": "app.pegasus6716.nectarine107",
       "developerName": "Mango",
@@ -65961,6 +66141,36 @@
       "versionDescription": "Injected with Subscription Unlocked"
     },
     {
+      "name": "EhPanda",
+      "bundleIdentifier": "app.ehpanda",
+      "developerName": "EhPanda-Team",
+      "version": "3.1.0",
+      "versionDate": "2026-12-19",
+      "size": 21045449,
+      "minOSVersion": "27.0",
+      "localizedDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery browsing with filters, gallery details with tags & related galleries, posting / editing / replying to comments, H@H archiving, torrent listing, E-Hentai settings, and SNI-bypass (domain fronting) for restricted networks. Localization is built in and the app icon and accent color are customizable.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
+      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-19",
+          "localizedDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery…",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+          "size": 21045449,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "subtitle": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
+      "bundleID": "app.ehpanda",
+      "fullDate": "20261219083058",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery…"
+    },
+    {
       "name": "WrapPin",
       "bundleIdentifier": "com.suversal.wrappin",
       "developerName": "suversal",
@@ -66319,36 +66529,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Turn your videos into .tendie live wallpapers right on your iPhone. Includes a built-in gallery of community tendies. Ships as an unsigned IPA…"
-    },
-    {
-      "name": "BuildBox",
-      "bundleIdentifier": "com.mikevillarroel.buildbox",
-      "developerName": "MikeBuilds",
-      "version": "2.1.9",
-      "versionDate": "2026-11-29",
-      "size": 27614211,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
-      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
-      "versions": [
-        {
-          "version": "2.1.9",
-          "date": "2026-11-29",
-          "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full…",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
-          "size": 27614211,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full…",
-      "tintColor": "000000",
-      "icon": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
-      "bundleID": "com.mikevillarroel.buildbox",
-      "fullDate": "20261129040047",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full…"
     },
     {
       "name": "MapleReadCX",
@@ -66799,36 +66979,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "LeadGram (Мод Telegram)"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzle.sideinstaller",
-      "developerName": "FrizzleM",
-      "version": "2.2.0",
-      "versionDate": "2026-11-30",
-      "size": 11642855,
-      "minOSVersion": "17.4",
-      "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
-      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-      "versions": [
-        {
-          "version": "2.2.0",
-          "date": "2026-11-30",
-          "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-          "size": 11642855,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "subtitle": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
-      "bundleID": "com.frizzle.sideinstaller",
-      "fullDate": "20261130040120",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required."
     },
     {
       "name": "Dartotsu",
@@ -67579,36 +67729,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Injected with Subscription Unlocked"
-    },
-    {
-      "name": "Null’s Brawl",
-      "bundleIdentifier": "nt.nc.ios",
-      "developerName": "Mango",
-      "version": "18.600.7",
-      "versionDate": "2026-12-12",
-      "size": 560668822,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Null’s Brawl\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://repo.mongo.id/i/Z7WmlG2c4zQzZ1l3HCfAGp.png",
-      "downloadURL": "https://repo.mongo.id/d/Z7WmlG2c4zQzZ1l3HCfAGp/Nulls%20Clash%2018.600.7%20iOS.ipa",
-      "versions": [
-        {
-          "version": "18.600.7",
-          "date": "2026-12-12",
-          "localizedDescription": "Null’s Brawl",
-          "downloadURL": "https://repo.mongo.id/d/Z7WmlG2c4zQzZ1l3HCfAGp/Nulls%20Clash%2018.600.7%20iOS.ipa",
-          "size": 560668822,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Null’s Brawl",
-      "tintColor": "000000",
-      "icon": "https://repo.mongo.id/i/Z7WmlG2c4zQzZ1l3HCfAGp.png",
-      "bundleID": "nt.nc.ios",
-      "fullDate": "20261212040204",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Null’s Brawl"
     },
     {
       "name": "Stats",
@@ -99289,36 +99409,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "qBitControl is the definitive remote client for managing your qBittorrent downloads on iOS devices. With qBitControl, you can effortlessly add…"
-    },
-    {
-      "name": "EhPanda",
-      "bundleIdentifier": "app.ehpanda",
-      "developerName": "EhPanda-Team",
-      "version": "2.8.1",
-      "versionDate": "2026-10-14",
-      "size": 7352364,
-      "minOSVersion": "26.0",
-      "localizedDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery browsing with filters, gallery details with tags & related galleries, posting / editing / replying to comments, H@H archiving, torrent listing, E-Hentai settings, and SNI-bypass (domain fronting) for restricted networks. Localization is built in and the app icon and accent color are customizable.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
-      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
-      "versions": [
-        {
-          "version": "2.8.1",
-          "date": "2026-10-14",
-          "localizedDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery…",
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
-          "size": 7352364,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
-      "bundleID": "app.ehpanda",
-      "fullDate": "20261014000901",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery…"
     },
     {
       "name": "PowerWarriors_18.0",
