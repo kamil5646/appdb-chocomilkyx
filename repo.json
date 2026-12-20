@@ -111,6 +111,366 @@
       "versionDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\nThis is a modded version of Spotify. The Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium and Liquid Glass UI. Read more…"
     },
     {
+      "name": "GoldenNugget",
+      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
+      "developerName": "@ipavault",
+      "version": "10.1",
+      "versionDate": "2026-12-20",
+      "size": 10044632,
+      "minOSVersion": "26.0",
+      "localizedDescription": "@ipavault | 🥩 GoldenNugget (Mobile)\n\nUnlock your device's full potential, with iOS 27 support!\nCustomize your device with animated wallpapers, disable pesky daemons, and more!\nMake sure you have installed the requirements if you are on Windows or Linux.\nMore Info\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2019.png",
+      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2019-GoldenNuggetMobile%2010.1.ipa",
+      "versions": [
+        {
+          "version": "10.1",
+          "date": "2026-12-20",
+          "localizedDescription": "@ipavault | 🥩 GoldenNugget (Mobile) Unlock your device's full potential, with iOS 27 support! Customize your device with animated wallpapers…",
+          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2019-GoldenNuggetMobile%2010.1.ipa",
+          "size": 10044632,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "@ipavault | 🥩 GoldenNugget (Mobile) Unlock your device's full potential, with iOS 27 support! Customize your device with animated wallpapers…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2019.png",
+      "bundleID": "com.goldenshq.goldennuggetmobile",
+      "fullDate": "20261220132631",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "@ipavault | 🥩 GoldenNugget (Mobile) Unlock your device's full potential, with iOS 27 support! Customize your device with animated wallpapers…"
+    },
+    {
+      "name": "Beegram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "@ipa_dark",
+      "version": "458.0.0",
+      "versionDate": "2026-12-20",
+      "size": 406635506,
+      "minOSVersion": "16.0",
+      "localizedDescription": "@ipa_dark | 🔄 instagram Beegram\n\n🇷🇺 Модифицированный instagram с огромным количеством функций и возможностей\n\n💡 Для открытия настроек мода:\n• Удерживайте иконку Home или нажмите на иконку beegram (сверху справа, на вкладке Home)\n\nℹ️ Особенности:\n▎Модицифия Beegram\n▎Анонимный просмотр сообщений\n▎Анонимный просмотр историй\n▎Анонимный просмотр прямых трансляций\n▎В директе: скриншоты без уведомления собеседнику\n▎В директе: сохранение удалённых сообщений\n▎В директе: скриншоты ‘исчезающих’ без уведомления\n▎В директе: скачивание ‘исчезающих’\n▎В директе: скачивание голосовых\n▎Скачиваете что угодно в высоком качестве\n▎Копирование описания/комментариев\n▎Запись звонков\n▎Изменение голоса в аудиосообщениях\n▎Анализатор профиля\n▎И многое другое...\n\n💌 Для установки приложения требуется сертификат разработчика, покупай у нас и устанавливай любые приложения \n\n📢 @ipa_dark #social\n\n[ Сертификат | Как установить ]\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1920.png",
+      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipa-dark/1920-Beegram%20%5Bv458.0.0%5D%28tg@ipa_dark%29.ipa",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "date": "2026-12-20",
+          "localizedDescription": "@ipa_dark | 🔄 instagram Beegram 🇷🇺 Модифицированный instagram с огромным количеством функций и возможностей 💡 Для открытия настроек мода: •…",
+          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipa-dark/1920-Beegram%20%5Bv458.0.0%5D%28tg@ipa_dark%29.ipa",
+          "size": 406635506,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "@ipa_dark | 🔄 instagram Beegram 🇷🇺 Модифицированный instagram с огромным количеством функций и возможностей 💡 Для открытия настроек мода: •…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipa-dark/1920.png",
+      "bundleID": "com.burbn.instagram",
+      "fullDate": "20261220134130",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "@ipa_dark | 🔄 instagram Beegram 🇷🇺 Модифицированный instagram с огромным количеством функций и возможностей 💡 Для открытия настроек мода: •…"
+    },
+    {
+      "name": "WhatsApp",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "@ipa_dark",
+      "version": "26.49.74",
+      "versionDate": "2026-12-20",
+      "size": 202613593,
+      "minOSVersion": "15.5",
+      "localizedDescription": "Tweaks: WGold\n\n@ipa_dark | 🔄 WhatsApp WGold\n\n🇷🇺 Модифицированный whatsapp с огромным количеством функций и возможностей\n\n💡 Для открытия настроек мода:\nНа вкладке профиля откройте WGold\n\nℹ️ Особенности:\n▎Модицифия WGold\n▎Режим призрака\n▎Сообщения: анти удаление сообщений\n▎Сообщения: показывать изменённые\n▎Сообщения: скачивать разовые фото\n▎Сообщения: аудио из галереи\n▎Сообщения: безлимит закрепов\n▎Сообщения: скрытая пересылка\n▎Статусы: сохранение удалённых \n▎Статусы: скачивание статусов \n▎Изменение голоса\n▎Запись звонков\n▎И многое другое...\n\n💌 Для установки приложения требуется сертификат разработчика, покупай у нас и устанавливай любые приложения \n\n📢 @ipa_dark #social\n\n[ Сертификат | Как установить ]\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1919.png",
+      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipa-dark/1919-WhatsApp%20%5Bv26.49.74%5D%28tg@ipa_dark%29.ipa",
+      "versions": [
+        {
+          "version": "26.49.74",
+          "date": "2026-12-20",
+          "localizedDescription": "Tweaks: WGold\n\n@ipa_dark | 🔄 WhatsApp WGold 🇷🇺 Модифицированный whatsapp с огромным количеством функций и возможностей 💡 Для открытия настроек мода: На вкладке…",
+          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipa-dark/1919-WhatsApp%20%5Bv26.49.74%5D%28tg@ipa_dark%29.ipa",
+          "size": 202613593,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "subtitle": "Tweaks: WGold",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipa-dark/1919.png",
+      "bundleID": "net.whatsapp.WhatsApp",
+      "fullDate": "20261220134130",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Tweaks: WGold\n\n@ipa_dark | 🔄 WhatsApp WGold 🇷🇺 Модифицированный whatsapp с огромным количеством функций и возможностей 💡 Для открытия настроек мода: На вкладке…"
+    },
+    {
+      "name": "Discord (astral 0.32.0)",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "@ipavault",
+      "version": "360.0_0.32.0",
+      "versionDate": "2026-12-20",
+      "size": 114453158,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.32.0)\n\nBuilds:\n💰 Astral (full)\n💰 Astral (slim)\n⚠ The slim IPA leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account\nInstructions to access astral Settings:\n\n1.) Open Discord 💰\n2.) Tap your Profile Picture on the bottom\n3.) Tap Settings ⚙️ on the tab bar\n4.) Astral settings are at the top of the Settings page\n✅ OpenInDiscord Safari Extension\n✅ Patched\nMore Info\n💰 astral by Astral Team\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2011.png",
+      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2011-Discord%20360.0%20TF%20%28astral%200.32.0%29%20%5B@ipavault%5D.ipa",
+      "versions": [
+        {
+          "version": "360.0_0.32.0",
+          "date": "2026-12-20",
+          "localizedDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.32.0) Builds: 💰 Astral (full) 💰 Astral (slim) ⚠ The slim IPA leaves out React Native and Hermes because…",
+          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2011-Discord%20360.0%20TF%20%28astral%200.32.0%29%20%5B@ipavault%5D.ipa",
+          "size": 114453158,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Tweaks: astral",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2011.png",
+      "bundleID": "com.hammerandchisel.discord",
+      "fullDate": "20261220134130",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.32.0) Builds: 💰 Astral (full) 💰 Astral (slim) ⚠ The slim IPA leaves out React Native and Hermes because…"
+    },
+    {
+      "name": "Nagram (iQTele 1.6)",
+      "bundleIdentifier": "xyz.nextalone.nagram",
+      "developerName": "@ipavault",
+      "version": "13.5",
+      "versionDate": "2026-12-20",
+      "size": 149761345,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | ✅ Builds of Nagram 13.5\n\nBuilds:\n✅ iQTele 1.6-v2\n✅ Lead 2.0.4\nTo enable iQTele:\n1.) Go to Telegram Settings\n2.) Tap the iQ logo at the top right-hand corner\nTo enable Lead:\n1.) Go to Telegram Settings\n2.) Press and hold Ask a Question\nAs usual follow the steps here if doing a clean install: https://t.me/ipavault/4\n✅ Patched\n\nBuild by: @ipavault\n\n✅ iQTele 1.6-v2 by @r71il\n✅ Lead 2.0.4 by @aquaonly\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2009.png",
+      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2009-Nagram%2013.5%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-20",
+          "localizedDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | ✅ Builds of Nagram 13.5 Builds: ✅ iQTele 1.6-v2 ✅ Lead 2.0.4 To enable iQTele: 1.) Go to Telegram Settings 2.) Tap the iQ logo at the…",
+          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2009-Nagram%2013.5%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
+          "size": 149761345,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Tweaks: iQTele, iqKeepDeleted",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2009.png",
+      "bundleID": "xyz.nextalone.nagram",
+      "fullDate": "20261220134130",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | ✅ Builds of Nagram 13.5 Builds: ✅ iQTele 1.6-v2 ✅ Lead 2.0.4 To enable iQTele: 1.) Go to Telegram Settings 2.) Tap the iQ logo at the…"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "version": "0.9.80",
+      "versionDate": "2026-12-20",
+      "size": 4250537,
+      "minOSVersion": "15.0",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+      "versions": [
+        {
+          "version": "0.9.80",
+          "date": "2026-12-20",
+          "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+      "bundleID": "cz.kolbi.wqfiles",
+      "fullDate": "20261220170312",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit…"
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "version": "0.4.7",
+      "versionDate": "2026-12-20",
+      "size": 19513768,
+      "minOSVersion": "17.0",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.4.7",
+          "date": "2026-12-20",
+          "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
+          "size": 19513768,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "bundleID": "dev.margbug.mydouyin.ios",
+      "fullDate": "20261220170312",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。"
+    },
+    {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "公众号少年歌行pro",
+      "version": "1.5.7",
+      "versionDate": "2026-12-20",
+      "size": 3251108,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.5.7",
+          "date": "2026-12-20",
+          "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
+          "size": 3251108,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+      "bundleID": "com.sngx.getipa",
+      "fullDate": "20261220170312",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "version": "3.2.6",
+      "versionDate": "2026-12-20",
+      "size": 70396121,
+      "minOSVersion": "17.0",
+      "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+      "versions": [
+        {
+          "version": "3.2.6",
+          "date": "2026-12-20",
+          "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+          "size": 70396121,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "bundleID": "com.pxx917144686.App",
+      "fullDate": "20261220170312",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "version": "4.5",
+      "versionDate": "2026-12-20",
+      "size": 12599017,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
+      "versions": [
+        {
+          "version": "4.5",
+          "date": "2026-12-20",
+          "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
+          "size": 12599017,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "bundleID": "com.antunes.app",
+      "fullDate": "20261220170312",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。"
+    },
+    {
+      "name": "iScreen",
+      "bundleIdentifier": "com.zerone.hidesktop",
+      "developerName": "AppTesters IPA Repo",
+      "version": "5.1.49",
+      "versionDate": "2026-12-20",
+      "size": 371508136,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/iScreen_5.1.49_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "5.1.49",
+          "date": "2026-12-20",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/iScreen_5.1.49_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 371508136,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
+      "bundleID": "com.zerone.hidesktop",
+      "fullDate": "20261220160313",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "SimplyDraw",
+      "bundleIdentifier": "com.joytunes.Draw",
+      "developerName": "AppTesters IPA Repo",
+      "version": "1.31.0",
+      "versionDate": "2026-12-20",
+      "size": 71096436,
+      "minOSVersion": "15.2",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/SimplyDraw_1.31.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "1.31.0",
+          "date": "2026-12-20",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/SimplyDraw_1.31.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 71096436,
+          "minOSVersion": "15.2"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "bundleID": "com.joytunes.Draw",
+      "fullDate": "20261220121132",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
       "name": "ServerBox",
       "bundleIdentifier": "com.lollipopkit.toolbox",
       "developerName": "lollipopkit",
@@ -471,34 +831,64 @@
       "versionDescription": "Tweaks: FLEXing\n\nRyukGram installed side by side with the real Instagram — a separate app with its own name, icon and login, so both stay signed in at once. The…"
     },
     {
-      "name": "RyukGram (No Plugins, iOS 15)",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Ryuk",
-      "version": "459.1.0",
-      "versionDate": "2026-12-20",
-      "size": 336560742,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Tweaks: RyukGram, FLEXing\n\nRyukGram core is the same enhanced Instagram build with the external plugin loader disabled — the core RyukGram tweaks only, for a lighter, more stable install. Includes follow-request tracking, read receipts, story-viewer insights, deleted-message logs, device-ID masking, media downloading and theming. Everything runs on-device. This build is backported to run on iOS 15.0 and up.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-      "downloadURL": "https://source.ryuksign.com/ipas/f6f15d5fec218ec7961a.ipa",
+      "name": "YouTube Music++",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "WuXu's Library++",
+      "version": "9.51.1",
+      "versionDate": "2026-12-19",
+      "size": 113539982,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Tweaks: PathRedirect, YTMACE\n\nTweaked YouTube Music - YTMace\n\nFeatures:\n\n• Coming Soon\n\nInstructions to Download Music:\n\n1.) Play any song\n2.) Scroll from right-to-left on the toolbar until you see ⬇️Download and tap it\n3.) Tap on Download audio\n4.) Swipe down to exit song\n5.) Tap on the ⬇️ Downloads icon on the bottom tab bar\n6.) Press and hold on the song you want to save\n7.) Tap share ⬆️ to save the song\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.51.1.+.YTMACE.0.2.0.No.Plugins.ipa",
       "versions": [
         {
-          "version": "459.1.0",
-          "date": "2026-12-20",
-          "localizedDescription": "Tweaks: RyukGram, FLEXing\n\nRyukGram core is the same enhanced Instagram build with the external plugin loader disabled — the core RyukGram tweaks only, for a lighter, more…",
-          "downloadURL": "https://source.ryuksign.com/ipas/f6f15d5fec218ec7961a.ipa",
-          "size": 336560742,
-          "minOSVersion": "15.0"
+          "version": "9.51.1",
+          "date": "2026-12-19",
+          "localizedDescription": "Tweaks: PathRedirect, YTMACE\n\nTweaked YouTube Music - YTMace Features: • Coming Soon Instructions to Download Music: 1.) Play any song 2.) Scroll from right-to-left on the…",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.51.1.+.YTMACE.0.2.0.No.Plugins.ipa",
+          "size": 113539982,
+          "minOSVersion": "17.0"
         }
       ],
-      "subtitle": "Tweaks: RyukGram, FLEXing",
+      "subtitle": "Tweaks: PathRedirect, YTMACE",
       "tintColor": "000000",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-      "bundleID": "com.burbn.instagram",
-      "fullDate": "20261220062630",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "bundleID": "com.google.ios.youtubemusic",
+      "fullDate": "20261219000000",
       "type": 1,
       "screenshotURLs": [],
-      "versionDescription": "Tweaks: RyukGram, FLEXing\n\nRyukGram core is the same enhanced Instagram build with the external plugin loader disabled — the core RyukGram tweaks only, for a lighter, more…"
+      "versionDescription": "Tweaks: PathRedirect, YTMACE\n\nTweaked YouTube Music - YTMace Features: • Coming Soon Instructions to Download Music: 1.) Play any song 2.) Scroll from right-to-left on the…"
+    },
+    {
+      "name": "BitChord (1.6.0) Not Patched - Karthik",
+      "bundleIdentifier": "com.music.bitchord",
+      "developerName": "TubeVault",
+      "version": "1.6.0",
+      "versionDate": "2026-12-19",
+      "size": 54302615,
+      "minOSVersion": "17.0",
+      "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+      "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.6.0.ipa",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-19",
+          "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
+          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.6.0.ipa",
+          "size": 54302615,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "tintColor": "000000",
+      "icon": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+      "bundleID": "com.music.bitchord",
+      "fullDate": "20261219214129",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
     },
     {
       "name": "AdobeExpress",
@@ -561,66 +951,6 @@
       "versionDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the…"
     },
     {
-      "name": "Discord (astral 0.30.0)",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "@ipavault",
-      "version": "360.0_0.30.0",
-      "versionDate": "2026-12-19",
-      "size": 113349882,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.30.0)\n\nBuilds:\n💰 Astral (full)\n💰 Astral (slim)\n⚠ The slim IPA leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account\nInstructions to access astral Settings:\n\n1.) Open Discord 💰\n2.) Tap your Profile Picture on the bottom\n3.) Tap Settings ⚙️ on the tab bar\n4.) Astral settings are at the top of the Settings page\n✅ OpenInDiscord Safari Extension\n✅ Patched\nMore Info\n💰 astral by Astral Team\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2007.png",
-      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2007-Discord%20360.0%20TF%20%28astral%200.30.0%29%20%5B@ipavault%5D.ipa",
-      "versions": [
-        {
-          "version": "360.0_0.30.0",
-          "date": "2026-12-19",
-          "localizedDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.30.0) Builds: 💰 Astral (full) 💰 Astral (slim) ⚠ The slim IPA leaves out React Native and Hermes because…",
-          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2007-Discord%20360.0%20TF%20%28astral%200.30.0%29%20%5B@ipavault%5D.ipa",
-          "size": 113349882,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Tweaks: astral",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2007.png",
-      "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20261219222158",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.30.0) Builds: 💰 Astral (full) 💰 Astral (slim) ⚠ The slim IPA leaves out React Native and Hermes because…"
-    },
-    {
-      "name": "BitChord (1.6.0) Not Patched - Karthik",
-      "bundleIdentifier": "com.music.bitchord",
-      "developerName": "TubeVault",
-      "version": "1.6.0",
-      "versionDate": "2026-12-19",
-      "size": 54302615,
-      "minOSVersion": "17.0",
-      "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.6.0.ipa",
-      "versions": [
-        {
-          "version": "1.6.0",
-          "date": "2026-12-19",
-          "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
-          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.6.0.ipa",
-          "size": 54302615,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
-      "tintColor": "000000",
-      "icon": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
-      "bundleID": "com.music.bitchord",
-      "fullDate": "20261219214129",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
-    },
-    {
       "name": "Telegram (iQTele 1.6 v2)",
       "bundleIdentifier": "ph.telegra.Telegraph",
       "developerName": "@ipavault",
@@ -681,36 +1011,6 @@
       "versionDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | 🌐 Builds of iQTele 1.6-v2 To enable iQTele: 1.) Go to Telegram Settings 2.) Press and hold Ask a Question To enable iQTele in Turrit…"
     },
     {
-      "name": "Nagram (iQTele 1.6)",
-      "bundleIdentifier": "xyz.nextalone.nagram",
-      "developerName": "@ipavault",
-      "version": "13.5",
-      "versionDate": "2026-12-19",
-      "size": 120638838,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | 🌐 Builds of iQTele 1.6-v2\n\nTo enable iQTele:\n1.) Go to Telegram Settings\n2.) Press and hold Ask a Question\n\nTo enable iQTele in Turrit:\n1.) Go to Turrit Settings\n2.) Press and hold About Turrit\nAs usual follow the steps here if doing a clean install: https://t.me/ipavault/4\n✅ Patched\n✅ Swiftgram Pro\n\nBuild by: @ipavault\n\n🌐 iQTele by @r71il\n😔 Swiftgram Pro crack by @lucaspedrosa\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2003.png",
-      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2003-Nagram%2013.5%20TF%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-      "versions": [
-        {
-          "version": "13.5",
-          "date": "2026-12-19",
-          "localizedDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | 🌐 Builds of iQTele 1.6-v2 To enable iQTele: 1.) Go to Telegram Settings 2.) Press and hold Ask a Question To enable iQTele in Turrit…",
-          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2003-Nagram%2013.5%20TF%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-          "size": 120638838,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Tweaks: iQTele, iqKeepDeleted",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2003.png",
-      "bundleID": "xyz.nextalone.nagram",
-      "fullDate": "20261219212424",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | 🌐 Builds of iQTele 1.6-v2 To enable iQTele: 1.) Go to Telegram Settings 2.) Press and hold Ask a Question To enable iQTele in Turrit…"
-    },
-    {
       "name": "Turrit (iQTele 2)",
       "bundleIdentifier": "com.seastar.turrit",
       "developerName": "@ipavault",
@@ -739,36 +1039,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | 🌐 Builds of iQTele 1.6-v2 To enable iQTele: 1.) Go to Telegram Settings 2.) Press and hold Ask a Question To enable iQTele in Turrit…"
-    },
-    {
-      "name": "YouTube Music",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "@ipavault",
-      "version": "9.51.1",
-      "versionDate": "2026-12-19",
-      "size": 115068685,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Tweaks: PathRedirect, YTMACE\n\n@ipavault | 🎵 YouTube Music 9.51.1 (YTMACE 0.1.4)\n\nAn open-source YouTube Music enhancement for iOS, from the maker of YTKACE.\nBuilds:\n🎵 YT Music 9.51.1 (YTMACE 0.1.4) (iOS 17+)\nInstructions to Download Music:\n\n1.) Play any song\n2.) Scroll from right-to-left on the toolbar until you see ⬇️Download and tap it\n3.) Tap on Download audio\n4.) Swipe down to exit song\n5.) Tap on the ⬇️ Downloads icon on the bottom tab bar\n6.) Press and hold on the song you want to save\n7.) Tap share ⬆️ to save the song\n✅ Patched\n✅ Liquid Glass\nMore Info\n\nBuild by: @ipavault\n\n🎵 YTMACE 0.1.4 by @itzzace0\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2000.png",
-      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2000-YT%20Music%209.51.1%20%28YTMACE%200.1.4%29%20%5B@ipavault%5D.ipa",
-      "versions": [
-        {
-          "version": "9.51.1",
-          "date": "2026-12-19",
-          "localizedDescription": "Tweaks: PathRedirect, YTMACE\n\n@ipavault | 🎵 YouTube Music 9.51.1 (YTMACE 0.1.4) An open-source YouTube Music enhancement for iOS, from the maker of YTKACE. Builds: 🎵 YT Music…",
-          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/2000-YT%20Music%209.51.1%20%28YTMACE%200.1.4%29%20%5B@ipavault%5D.ipa",
-          "size": 115068685,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Tweaks: PathRedirect, YTMACE",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2000.png",
-      "bundleID": "com.google.ios.youtubemusic",
-      "fullDate": "20261219210014",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tweaks: PathRedirect, YTMACE\n\n@ipavault | 🎵 YouTube Music 9.51.1 (YTMACE 0.1.4) An open-source YouTube Music enhancement for iOS, from the maker of YTKACE. Builds: 🎵 YT Music…"
     },
     {
       "name": "Transit",
@@ -1371,36 +1641,6 @@
       "versionDescription": "Tweaks: MoesReddit\n\n@ipavault | 📱 Reddit 2026.50.0 (RedditFilter 4.9.5) Follow these instructions if having issues logging in: https://t.me/ipavault/149 Instructions…"
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "version": "3.2.5",
-      "versionDate": "2026-12-19",
-      "size": 70327636,
-      "minOSVersion": "17.0",
-      "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
-      "versions": [
-        {
-          "version": "3.2.5",
-          "date": "2026-12-19",
-          "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
-          "size": 70327636,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-      "bundleID": "com.pxx917144686.App",
-      "fullDate": "20261219000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。"
-    },
-    {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
@@ -1429,66 +1669,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。"
-    },
-    {
-      "name": "MyDouyin",
-      "bundleIdentifier": "dev.margbug.mydouyin.ios",
-      "developerName": "margbug01",
-      "version": "0.4.6",
-      "versionDate": "2026-12-19",
-      "size": 19490253,
-      "minOSVersion": "17.0",
-      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.4.6",
-          "date": "2026-12-19",
-          "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
-          "size": 19490253,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "bundleID": "dev.margbug.mydouyin.ios",
-      "fullDate": "20261219211129",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。"
-    },
-    {
-      "name": "Getipa",
-      "bundleIdentifier": "com.sngx.getipa",
-      "developerName": "公众号少年歌行pro",
-      "version": "1.5.6",
-      "versionDate": "2026-12-19",
-      "size": 3195803,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.5.6",
-          "date": "2026-12-19",
-          "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
-          "size": 3195803,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-      "bundleID": "com.sngx.getipa",
-      "fullDate": "20261219211129",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。"
     },
     {
       "name": "Pikapika",
@@ -1639,36 +1819,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Injected with Pro"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "version": "4.4",
-      "versionDate": "2026-12-19",
-      "size": 12488536,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.4/Antunes-4.4.ipa",
-      "versions": [
-        {
-          "version": "4.4",
-          "date": "2026-12-19",
-          "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.4/Antunes-4.4.ipa",
-          "size": 12488536,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "bundleID": "com.antunes.app",
-      "fullDate": "20261219114558",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。"
     },
     {
       "name": "Hevy",
@@ -2241,36 +2391,6 @@
       "versionDescription": "@Sa1y0miii | Softly: Sleep & Relax Sounds 🧸 Min.iOS: [17.0+] 🧀 App version: [1.8.1] !upd 🪼 App Store: https://apps.apple.com/app/id6746010774 📮…"
     },
     {
-      "name": "GoldenNugget",
-      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
-      "developerName": "@ipavault",
-      "version": "10.0",
-      "versionDate": "2026-12-18",
-      "size": 20309389,
-      "minOSVersion": "26.0",
-      "localizedDescription": "@ipavault | 🥩 GoldenNugget (Mobile)\n\nUnlock your device's full potential, with iOS 27 support!\nCustomize your device with animated wallpapers, disable pesky daemons, and more!\nMake sure you have installed the requirements if you are on Windows or Linux.\nMore Info\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1978.png",
-      "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/1978-GoldenNuggetMobile%2010.0.ipa",
-      "versions": [
-        {
-          "version": "10.0",
-          "date": "2026-12-18",
-          "localizedDescription": "@ipavault | 🥩 GoldenNugget (Mobile) Unlock your device's full potential, with iOS 27 support! Customize your device with animated wallpapers…",
-          "downloadURL": "https://fastsign.dev/d/pb75pqza/ipavault/1978-GoldenNuggetMobile%2010.0.ipa",
-          "size": 20309389,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "@ipavault | 🥩 GoldenNugget (Mobile) Unlock your device's full potential, with iOS 27 support! Customize your device with animated wallpapers…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1978.png",
-      "bundleID": "com.goldenshq.goldennuggetmobile",
-      "fullDate": "20261218205101",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@ipavault | 🥩 GoldenNugget (Mobile) Unlock your device's full potential, with iOS 27 support! Customize your device with animated wallpapers…"
-    },
-    {
       "name": "iStoria",
       "bundleIdentifier": "sa.com.istoria",
       "developerName": "@Sa1y0miii",
@@ -2479,36 +2599,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "@ipavault | 🆎️ Vesper 0.6 A native iOS content hub. Vesper brings movie and TV discovery, Stremio add-ons and playback together on iPhone and iPad…"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "version": "0.9.75",
-      "versionDate": "2026-12-18",
-      "size": 4056626,
-      "minOSVersion": "15.0",
-      "localizedDescription": "@ipavault | 📁 WQ Files\n\nWQ Files is a file browser, app data manager and cache cleaner for iOS 27. \"WQ\" stands for worse_query, the sandbox technique it is built on. It reaches other apps' and system containers with no jailbreak and no kernel exploit. \n\nRequires: iOS 15.0 or later. (Shortcuts actions: iOS 16). iOS 26 and 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier.\nTools:\n\nApps: every app with its data size. Back up an app's data, restore the latest backup, clear its data (Documents, Library, tmp), open its folder, or share a backup as a ZIP over AirDrop, Files, Mail and so on.\nCache Cleaner: cache and temp size per app, with search, Select All / None / Large Caches (50 MB+) and crash logs. Long-press an app to jump to its Caches, tmp or data folder.\nFiles: browse, read and share files; each opens in the fitting tool, and Open As switches between them. Saving writes back in place (same inode, owner and attributes). Create folders, import files, rename and delete. Long-press a folder to share it as a ZIP.\nPlist editor: browse dictionaries and arrays, edit values by type (switches for booleans, numbers, text, dates, data as hex), add, delete, rename and reorder. Saves in the file's own format (binary or XML).\nHex viewer and editor: any file size (read in pages), go to offset, find hex bytes or text, overwrite bytes in place. Changed bytes are highlighted until saved; the file size never changes.\nText and images: text is editable, images render, plists can also be edited as XML text.\nLog: everything the app changed, plus the App Group it received.\n Release Notes\n📁 WQ Files by kolbicz\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
-      "versions": [
-        {
-          "version": "0.9.75",
-          "date": "2026-12-18",
-          "localizedDescription": "@ipavault | 📁 WQ Files WQ Files is a file browser, app data manager and cache cleaner for iOS 27. \"WQ\" stands for worse_query, the sandbox technique…",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
-          "size": 4056626,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "@ipavault | 📁 WQ Files WQ Files is a file browser, app data manager and cache cleaner for iOS 27. \"WQ\" stands for worse_query, the sandbox technique…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
-      "bundleID": "cz.kolbi.wqfiles",
-      "fullDate": "20261218000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@ipavault | 📁 WQ Files WQ Files is a file browser, app data manager and cache cleaner for iOS 27. \"WQ\" stands for worse_query, the sandbox technique…"
     },
     {
       "name": "Teleprompter.com",
@@ -3387,7 +3477,7 @@
       "version": "3.8.16",
       "versionDate": "2026-12-18",
       "size": 22029601,
-      "minOSVersion": "14.0",
+      "minOSVersion": "15.0",
       "localizedDescription": "An app launcher that runs iOS apps without actually installing them. This build of LiveContainer comes with a built-in SideStore for refreshing your apps.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
@@ -3398,7 +3488,7 @@
           "localizedDescription": "An app launcher that runs iOS apps without actually installing them. This build of LiveContainer comes with a built-in SideStore for refreshing your…",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
           "size": 22029601,
-          "minOSVersion": "14.0"
+          "minOSVersion": "15.0"
         }
       ],
       "subtitle": "An app launcher that runs iOS apps without actually installing them. This build of LiveContainer comes with a built-in SideStore for refreshing your…",
@@ -3924,21 +4014,21 @@
       "name": "LiveContainer + SideStore",
       "bundleIdentifier": "com.kdt.l!vecontainer",
       "developerName": "LiveContainer",
-      "version": "3.8.16",
+      "version": "nightly",
       "versionDate": "2026-10-20",
       "size": 22029601,
-      "minOSVersion": "15.0",
+      "minOSVersion": "14.0",
       "localizedDescription": "LiveContainer\nAn app launcher that runs iOS apps without actually installing them! \n\n\n\nCrowdin Project: [![Crowdin](https://badges.crowdin.net/livecontainer/localized.svg)](https://crowdin.com/project/livecontainer)  |   Documentation:[livecontainer.github.io](https://livecontainer.github.io/docs/intro)\n\n# LiveContainer\n\n- LiveContainer is an app launcher (not emulator or hypervisor) that allows you to run iOS apps inside it.\n- Allows you to install unlimited apps (3 app/10 app id free developer account limit does not apply here) with only one app & app id. You can also have multiple versions of an app installed with multiple data containers.\n- (Below iOS 26) When JIT is available, codesign is entirely bypassed, no need to sign your apps before installing. Otherwise, your app will be signed with the same certificate used by LiveContainer.\n\n> [!CAUTION]\n> **Important Notice Regarding Third-Party Builds of LiveContainer**\n>\n> We have recently noticed the appearance of certain closed-source third-party builds of LiveContainer. Please be aware that all your apps are installed within LiveContainer, which means these third-party builds **have full access to your data, including sensitive information such as keychain items and login credentials**. \n> \n> Furthermore, please note that we do not provide any support for issues of these third-party builds.\n\n\n# Installation\n**LiveContainer comes with a standalone version and a version with built-in SideStore. [Please read the install guide here](https://livecontainer.github.io/docs/installation)**\n\nIf you encounter any issue please [read our FAQ here](https://livecontainer.github.io/docs/faq)\n\n### Standalone \n\n\n\nStable\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNightly\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n### LiveContainer+SideStore\n|Stable|Nightly|\n|:-:|:-:|\n|||\n\n\n## Requirements\n\n- iOS/iPadOS 15+\n   + Multitasking requires iOS/iPadOS 16.0+\n- AltStore 2.0+ / SideStore 0.6.0+\n\n\n# Features & Guides\n\n### Installing Apps\n- Open LiveContainer, tap the plus icon in the upper right hand corner and select IPA files to install.\n- Choose the app you want to open in the next launch.\n- You can long-press the app to manage it.\n\n### [Add Apps to Home Screen](https://livecontainer.github.io/docs/guides/add-to-home-screen)\n\n### [Multiple LiveContainers](https://livecontainer.github.io/docs/guides/multiple-livecontainers)\nUsing multiple LiveContainers allows you to run multiples different apps simultaneously, with *almost* seamless data transfer between the LiveContainers.\n\n### [Multitasking](https://livecontainer.github.io/docs/guides/multitask)\nYou can now launch multiple apps simultaneously in in-app virtual windows. These windows can be resized, scaled, and even displayed using the native Picture-in-Picture (PiP) feature. On iPads, apps can run in native window mode, displaying each app in a separate system window. And if you wish, you can choose to run apps in multitasking mode by default in settings.\n\nTo use multitasking, hold its banner and tap **\"Multitask\"**. You can also make Multitask the default launch mode in settings.\n\n>[!Note]\n>1. To use multitasking, ensure you select **\"Keep App Extensions\"** when installing via SideStore/AltStore.  \n>2. If you want to enable JIT for multitasked apps, you’ll need a JIT enabler that supports attaching by PID. (StikDebug)\n\n### [JIT Support](https://livecontainer.github.io/docs/guides/jit-support)\n### [Installing external tweaks](https://livecontainer.github.io/docs/guides/tweaks)\n### [Multiple Containers/External Containers](https://livecontainer.github.io/docs/guides/containers-and-external-data)\n### [Hiding Apps](https://livecontainer.github.io/docs/guides/lock-app)\n\n### Fix File Picker & Local Notification\nSome apps may experience issues with their file pickers or not be able to apply for notification permission in LiveContainer. To resolve this, enable \"Fix File Picker\" & \"Fix Local Notifications\" accordingly in the app-specific settings.\n\n### \"Open In App\" Support\n- You can simply share a URL or a file to app simply by using iOS's native share sheet. In share sheet, select LiveContainer, and LiveContainer will ask you which app you'd like to open that URL/file in.\n- What's more, you also can tap the link icon in the top-right corner of the \"Apps\" tab and input the URL. LiveContainer will detect the appropriate app and ask if you want to launch it.\n\n## Compatibility\nUnfortunately, not all apps work in LiveContainer, so we have a [compatibility list](https://github.com/LiveContainer/LiveContainer/labels/compatibility) to tell if there is apps that have issues. If they aren't on this list, then it's likely going run. However, if it doesn't work, please make an [issue](https://github.com/LiveContainer/LiveContainer/issues/new/choose) about it.\n\n## Building\nOpen Xcode, edit `DEVELOPMENT_TEAM[config=Debug]` in `xcconfigs/Global.xcconfig` to your team id and compile.\n\n## Project structure\n### Main executable\n- Core of LiveContainer\n- Contains the logic of setting up guest environment and loading guest app.\n- If no app is selected, it loads LiveContainerSwiftUI.\n\n### LiveContainerSwiftUI\n- SwiftUI rewrite of LiveContainerUI (by @hugeBlack)\n- Language file `Localizable.xcstrings` is in here for multilingual support. To help us translate LiveContainer, please visit [our crowdin project](https://crowdin.com/project/livecontainer)\n\n### MultitaskSupport\n- Contains the implementation of multitasking feature.\n- Based on [FrontBoardAppLauncher](https://github.com/khanhduytran0/FrontBoardAppLauncher)\n\n### SideStore\n- Supporting code for SideStore's app refreshing integration\n\n### TweakLoader\n- A simple tweak injector, which loads CydiaSubstrate and loads tweaks.\n- Injected to every app you install in LiveContainer.\n\n### codesign\n- Uses Apple's Security.framework to sign apps and tweaks on-device.\n\n## How does it work?\n\n### Patching guest executable\n- Patch `__PAGEZERO` segment:\n  + Change `vmaddr` to `0xFFFFC000` (`0x100000000 - 0x4000`)\n  + Change `vmsize` to `0x4000`\n- Change `MH_EXECUTE` to `MH_DYLIB`.\n- Inject a load command to load `TweakLoader.dylib`\n\n### Patching `@executable_path`\n- Hook `dyld4::APIs::_NSGetExecutablePath`\n- Call `_NSGetExecutablePath`\n- Replace `config.process.mainExecutablePath`\n  - Calculate address of `config.process.mainExecutablePath` using `dyld4::APIs` instance (passed as first parameter)\n  - Use `builtin_vm_protect` or TPRO unlock to make it writable\n  - Replace the address with one we have control of\n- Put the original `dyld4::APIs::_NSGetExecutablePath` back\n\n> Old Method\n>- Call `_NSGetExecutablePath` with an invalid buffer pointer input -> SIGSEGV\n>- Do some [magic stuff](https://github.com/khanhduytran0/LiveContainer/blob/5ef1e6a/main.m#L74-L115) to overwrite the contents of executable_path.\n\n### Patching `NSBundle.mainBundle`\n- This property is overwritten with the guest app's bundle.\n\n### Bypassing Library Validation\n- JIT is optional to bypass codesigning. In JIT-less mode, all executables are signed so this does not apply.\n- Derived from [Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n\n### dlopening the executable\n- Call `dlopen` with the guest app's executable\n- TweakLoader loads all tweaks in the selected folder\n- Find the entry point\n- Jump to the entry point\n- The guest app's entry point calls `UIApplicationMain` and start up like any other iOS apps.\n\n### Multi-Account support & Keychain Semi-Separation\n[128 keychain access groups](./entitlements.xml) are created and LiveContainer allocates them randomly to each container of the same app. So you can create 128 container with different keychain access groups.\n\n## Limitations\n- Entitlements from the guest app are not applied to the host app. This isn't a big deal since sideloaded apps requires only basic entitlements.\n- App Permissions are globally applied.\n- Guest app containers are not sandboxed. This means one guest app can access other guest apps' data.\n- App extensions aren't supported. they cannot be registered because: LiveContainer is sandboxed, SpringBoard doesn't know what apps are installed in LiveContainer, and they take up App ID.\n- Multitasking can be achieved by using multiple LiveContainer and the multitasking feature. However, while we were able to fix physical keyboard input issue on iPadOS (https://github.com/LiveContainer/LiveContainer/issues/524), iPhone Mirroring uses different checks which still broke it (https://github.com/LiveContainer/LiveContainer/issues/793).\n- Remote push notification will not work\n- Querying custom URL schemes might not work(?)\n\n## TODO\n- Use ChOma instead of custom MachO parser\n\n## License\n[GNU Affero General Public License v3.0](https://github.com/LiveContainer/LiveContainer/blob/main/LICENSE)\n\n## Credits\n- [xpn's blogpost: Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n- [LinusHenze's CFastFind](https://github.com/pinauten/PatchfinderUtils/blob/master/Sources/CFastFind/CFastFind.c): [MIT license](https://github.com/pinauten/PatchfinderUtils/blob/master/LICENSE)\n- [litehook](https://github.com/opa334/litehook): [MIT license](https://github.com/opa334/litehook/blob/main/LICENSE)\n- @haxi0 & @m1337v for icon\n- @Vishram1123 for the initial shortcut implementation.\n- @hugeBlack for SwiftUI contribution\n- @Staubgeborener for automatic AltStore/SideStore source updater\n- @fkunn1326 for improved app hiding\n- @slds1 for dynamic color feature\n- @Vishram1123 for iOS 26+ JIT Script Support\n- @StephenDev0 for AltStore source support\n- @SideStore for P12 pasring code\n- @claration for original Security.framework signer implementation\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.kdt.l%21vecontainer.png",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
       "versions": [
         {
-          "version": "3.8.16",
+          "version": "nightly",
           "date": "2026-10-20",
           "localizedDescription": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
           "size": 22029601,
-          "minOSVersion": "15.0"
+          "minOSVersion": "14.0"
         }
       ],
       "subtitle": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
@@ -6981,36 +7071,6 @@
       "versionDescription": "@blatants | Fitness Coach - Workout Plan • Bundle ID: fitnessworkout.app • Updated to: 2.13.6 • Minimum iOS: 16.4 • Patched • Modifier: Subscription…"
     },
     {
-      "name": "iScreen",
-      "bundleIdentifier": "com.zerone.hidesktop",
-      "developerName": "AppTesters IPA Repo",
-      "version": "5.1.48",
-      "versionDate": "2026-12-16",
-      "size": 371513360,
-      "minOSVersion": "15.0",
-      "localizedDescription": "@blatants | iScreen - Widgets & Wallpaper\n\n• Bundle ID: com.zerone.hidesktop\n• Updated to: 5.1.48\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/iScreen_5.1.48_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "5.1.48",
-          "date": "2026-12-16",
-          "localizedDescription": "@blatants | iScreen - Widgets & Wallpaper • Bundle ID: com.zerone.hidesktop • Updated to: 5.1.48 • Minimum iOS: 15.0 • Patched • Modifier…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/iScreen_5.1.48_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 371513360,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
-      "bundleID": "com.zerone.hidesktop",
-      "fullDate": "20261216000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | iScreen - Widgets & Wallpaper • Bundle ID: com.zerone.hidesktop • Updated to: 5.1.48 • Minimum iOS: 15.0 • Patched • Modifier…"
-    },
-    {
       "name": "GentlerStreak",
       "bundleIdentifier": "app.gentler.activity",
       "developerName": "AppTesters IPA Repo",
@@ -7369,36 +7429,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "@blatants | Simply Guitar - Learn Guitar • Bundle ID: com.joytunes.SimplyGuitar • Updated to: 10.33.1 • Minimum iOS: 15.0 • Patched • Modifier…"
-    },
-    {
-      "name": "SimplyDraw",
-      "bundleIdentifier": "com.joytunes.Draw",
-      "developerName": "AppTesters IPA Repo",
-      "version": "1.30.0",
-      "versionDate": "2026-12-16",
-      "size": 70860591,
-      "minOSVersion": "15.2",
-      "localizedDescription": "@blatants | Simply Draw: Learn to Draw\n\n• Bundle ID: com.joytunes.Draw\n• Updated to: 1.30.0\n• Minimum iOS: 15.2\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLogin with your account and restart the app once to activate the subscription.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/SimplyDraw_1.30.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "1.30.0",
-          "date": "2026-12-16",
-          "localizedDescription": "@blatants | Simply Draw: Learn to Draw • Bundle ID: com.joytunes.Draw • Updated to: 1.30.0 • Minimum iOS: 15.2 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/SimplyDraw_1.30.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 70860591,
-          "minOSVersion": "15.2"
-        }
-      ],
-      "subtitle": "Subscription unlocked. Login with your account and restart the app once to activate the subscription",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
-      "bundleID": "com.joytunes.Draw",
-      "fullDate": "20261216000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Simply Draw: Learn to Draw • Bundle ID: com.joytunes.Draw • Updated to: 1.30.0 • Minimum iOS: 15.2 • Patched • Modifier: Subscription…"
     },
     {
       "name": "ZhihuMinusMinus",
@@ -9169,36 +9199,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "@kamohacks | Travel Town - Merge Adventure 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Freeze Energy 📄Buy Your Own Certificate Tap Here 🛒Apple ID With Paid Games Tap…"
-    },
-    {
-      "name": "WhatsApp",
-      "bundleIdentifier": "net.whatsapp.WhatsApp",
-      "developerName": "@spyg_vault",
-      "version": "26.47.74",
-      "versionDate": "2026-12-14",
-      "size": 189611358,
-      "minOSVersion": "15.5",
-      "localizedDescription": "Tweaks: Watusi\n\n@spyg_vault | Watusi 1.2 cracked.\nOG cracke made by billie, ported for ipa by me.\nShould work.\n❤️Support my work\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/spyg-vault/288.png",
-      "downloadURL": "https://fastsign.dev/d/pb75pqza/spyg-vault/288-Watusi_1.2_patched_spyg.ipa",
-      "versions": [
-        {
-          "version": "26.47.74",
-          "date": "2026-12-14",
-          "localizedDescription": "Tweaks: Watusi\n\n@spyg_vault | Watusi 1.2 cracked. OG cracke made by billie, ported for ipa by me. Should work. ❤️Support my work",
-          "downloadURL": "https://fastsign.dev/d/pb75pqza/spyg-vault/288-Watusi_1.2_patched_spyg.ipa",
-          "size": 189611358,
-          "minOSVersion": "15.5"
-        }
-      ],
-      "subtitle": "Tweaks: Watusi",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/spyg-vault/288.png",
-      "bundleID": "net.whatsapp.WhatsApp",
-      "fullDate": "20261214195245",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tweaks: Watusi\n\n@spyg_vault | Watusi 1.2 cracked. OG cracke made by billie, ported for ipa by me. Should work. ❤️Support my work"
     },
     {
       "name": "Balance",
@@ -16318,57 +16318,27 @@
       "versionDate": "2026-12-01",
       "size": 25073464,
       "minOSVersion": "16.0",
-      "localizedDescription": "iTorrent is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp",
+      "localizedDescription": "iTorrent officially in the AltStore!\n\nIt is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Show progress in Dynamic Island\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n• ???\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "versions": [
         {
           "version": "2.3.0",
           "date": "2026-12-01",
-          "localizedDescription": "iTorrent is an ordinary torrent client for iOS with Files app support and much more. What can this app do: • Download in the background • Live…",
+          "localizedDescription": "iTorrent officially in the AltStore! It is an ordinary torrent client for iOS with Files app support and much more. What can this app do: • Download…",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
           "size": 25073464,
           "minOSVersion": "16.0"
         }
       ],
-      "subtitle": "iTorrent is an ordinary torrent client for iOS with Files app support and much more. What can this app do: • Download in the background • Live…",
+      "subtitle": "iTorrent officially in the AltStore! It is an ordinary torrent client for iOS with Files app support and much more. What can this app do: • Download…",
       "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp",
+      "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "bundleID": "com.xitrix.iTorrent2",
       "fullDate": "20261201000000",
       "type": 1,
       "screenshotURLs": [],
-      "versionDescription": "iTorrent is an ordinary torrent client for iOS with Files app support and much more. What can this app do: • Download in the background • Live…"
-    },
-    {
-      "name": "iTorrent",
-      "bundleIdentifier": "ru.nonamedude.iTorrent",
-      "developerName": "XITRIX",
-      "version": "2.3.0",
-      "versionDate": "2026-12-01",
-      "size": 25073464,
-      "minOSVersion": "16.0",
-      "localizedDescription": "iTorrent - a torrent client for iOS with Files app support.\n\nWhat this app can do:\n\n• Download in the background\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app (iOS 11+)\n• File sharing directly from app\n• Download torrent by link\n• Download torrent by magnet\n• Send notification on torrent downloaded\n• WebDAV Server\n• Select files to download or not\n• Change UI to dark theme\n• RSS Feed\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png",
-      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-01",
-          "localizedDescription": "iTorrent - a torrent client for iOS with Files app support. What this app can do: • Download in the background • Sequential download (use VLC to…",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
-          "size": 25073464,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "iTorrent - a torrent client for iOS with Files app support. What this app can do: • Download in the background • Sequential download (use VLC to…",
-      "tintColor": "000000",
-      "icon": "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png",
-      "bundleID": "ru.nonamedude.iTorrent",
-      "fullDate": "20261201000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "iTorrent - a torrent client for iOS with Files app support. What this app can do: • Download in the background • Sequential download (use VLC to…"
+      "versionDescription": "iTorrent officially in the AltStore! It is an ordinary torrent client for iOS with Files app support and much more. What can this app do: • Download…"
     },
     {
       "name": "Unblink",
@@ -19854,21 +19824,21 @@
       "name": "UTM",
       "bundleIdentifier": "com.utmapp.UTM",
       "developerName": "osy",
-      "version": "5.0.9",
+      "version": "5.0.9-2",
       "versionDate": "2026-11-18",
       "size": 150730029,
-      "minOSVersion": "15.0",
+      "minOSVersion": "14.0",
       "localizedDescription": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad.\n\nThis version requires using AltJIT. Install UTM SE for slower emulation without JIT.\n\nMore information at https://getutm.app/\n\nFeatures:\n\n• Emulate any Processor\n30+ processors supported by qemu including x86_64, ARM64, and RISC-V\n• Run any Operating System\nWindows, Linux, and more natively and securely on iOS within an App\n• Fast Emulation\nPara-virtualization with SPICE and JIT compilation with TCG\n• High Compatibility\niOS 14+ supported. Works on iPhone and iPad. No jailbreak needed\n• Free and Open Source\nUTM and its dependencies are all free and open source\n• Easy to Use\nConfigure and customize your VM in a native UI\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp",
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
       "versions": [
         {
-          "version": "5.0.9",
+          "version": "5.0.9-2",
           "date": "2026-11-18",
           "localizedDescription": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad. This version…",
           "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
           "size": 150730029,
-          "minOSVersion": "15.0"
+          "minOSVersion": "14.0"
         }
       ],
       "subtitle": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad. This version…",
@@ -81771,6 +81741,36 @@
       "versionDescription": "Browser - visionOS Style Browser Built with SwiftUI and WebView"
     },
     {
+      "name": "iTorrent",
+      "bundleIdentifier": "ru.nonamedude.iTorrent",
+      "developerName": "XITRIX",
+      "version": "2.0.13",
+      "versionDate": "2024-11-28",
+      "size": 7025619,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Probably the best Torrent client for iOS 9.3 and up.\nLast updated: 07-30-2024\nStatus: ✅ 👍 ⭐\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/ru.nonamedude.iTorrent.png",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-28-2024/iTorrent-2.0.13-2.ipa",
+      "versions": [
+        {
+          "version": "2.0.13",
+          "date": "2024-11-28",
+          "localizedDescription": "Probably the best Torrent client for iOS 9.3 and up. Last updated: 07-30-2024 Status: ✅ 👍 ⭐",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-28-2024/iTorrent-2.0.13-2.ipa",
+          "size": 7025619,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Probably the best Torrent client for iOS 9.3 and up. Last updated: 07-30-2024 Status: ✅ 👍 ⭐",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/ru.nonamedude.iTorrent.png",
+      "bundleID": "ru.nonamedude.iTorrent",
+      "fullDate": "20241128000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Probably the best Torrent client for iOS 9.3 and up. Last updated: 07-30-2024 Status: ✅ 👍 ⭐"
+    },
+    {
       "name": "CarTube",
       "bundleIdentifier": "com.avangelista.CarTube",
       "developerName": "Avangelista",
@@ -87174,21 +87174,21 @@
       "name": "OldOS",
       "bundleIdentifier": "com.zurac.OldOS",
       "developerName": "zzanehip",
-      "version": "1.0",
+      "version": "1.0.0",
       "versionDate": "2024-09-26",
-      "size": 88173533,
-      "minOSVersion": "14.1",
+      "size": 195238232,
+      "minOSVersion": "14.0",
       "localizedDescription": "An interesting project, emulating iOS 4 on new iPhones!\n\nStatus: ✅\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://cdn.omnidev.org/D_Gy5_hww_400x400-aK.png",
       "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
       "versions": [
         {
-          "version": "1.0",
+          "version": "1.0.0",
           "date": "2024-09-26",
           "localizedDescription": "An interesting project, emulating iOS 4 on new iPhones! Status: ✅",
           "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
-          "size": 88173533,
-          "minOSVersion": "14.1"
+          "size": 195238232,
+          "minOSVersion": "14.0"
         }
       ],
       "subtitle": "An interesting project, emulating iOS 4 on new iPhones! Status: ✅",
