@@ -111,6 +111,186 @@
       "versionDescription": "Tweaks: SpotifyAudioProbe, spotifyglass\n\nThis is a modded version of Spotify. The Open-Sourced, Human-Made, Awesome Tweak for Spotify that grants Free Premium and Liquid Glass UI. Read more…"
     },
     {
+      "name": "BitChord (1.7.0) Not Patched - Karthik",
+      "bundleIdentifier": "com.music.bitchord",
+      "developerName": "TubeVault",
+      "version": "1.7.0",
+      "versionDate": "2026-12-21",
+      "size": 54487180,
+      "minOSVersion": "17.0",
+      "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+      "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.0.ipa",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-21",
+          "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
+          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.0.ipa",
+          "size": 54487180,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "tintColor": "000000",
+      "icon": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+      "bundleID": "com.music.bitchord",
+      "fullDate": "20261221123137",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
+    },
+    {
+      "name": "Ketoapp",
+      "bundleIdentifier": "com.lappir.keto",
+      "developerName": "AppTesters IPA Repo",
+      "version": "10.2",
+      "versionDate": "2026-12-21",
+      "size": 82749494,
+      "minOSVersion": "16.0",
+      "localizedDescription": "@blatants | Keto diet app－Low carb manager\n\n• Bundle ID: com.lappir.keto\n• Updated to: 10.2\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lappir.keto.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "10.2",
+          "date": "2026-12-21",
+          "localizedDescription": "@blatants | Keto diet app－Low carb manager • Bundle ID: com.lappir.keto • Updated to: 10.2 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 82749494,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Subscription unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lappir.keto.png",
+      "bundleID": "com.lappir.keto",
+      "fullDate": "20261221091628",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "@blatants | Keto diet app－Low carb manager • Bundle ID: com.lappir.keto • Updated to: 10.2 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…"
+    },
+    {
+      "name": "FlightTracker",
+      "bundleIdentifier": "com.iaftt.flightplusfree",
+      "developerName": "AppTesters IPA Repo",
+      "version": "8.9.0",
+      "versionDate": "2026-12-21",
+      "size": 120856453,
+      "minOSVersion": "16.0",
+      "localizedDescription": "@blatants | Flight Tracker +\n\n• Bundle ID: com.iaftt.flightplusfree\n• Updated to: 8.9.0\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/FlightTracker_8.9.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "8.9.0",
+          "date": "2026-12-21",
+          "localizedDescription": "@blatants | Flight Tracker + • Bundle ID: com.iaftt.flightplusfree • Updated to: 8.9.0 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/FlightTracker_8.9.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 120856453,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Subscription unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
+      "bundleID": "com.iaftt.flightplusfree",
+      "fullDate": "20261221091628",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "@blatants | Flight Tracker + • Bundle ID: com.iaftt.flightplusfree • Updated to: 8.9.0 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…"
+    },
+    {
+      "name": "Discord (astral 0.35.0 slim)",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "@ipavault",
+      "version": "360.0_0.35.0",
+      "versionDate": "2026-12-21",
+      "size": 103615486,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.35.0)\n\nBuilds:\n💰 Astral (full)\n💰 Astral (slim)\n⚠ The slim IPA leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account\nInstructions to access astral Settings:\n\n1.) Open Discord 💰\n2.) Tap your Profile Picture on the bottom\n3.) Tap Settings ⚙️ on the tab bar\n4.) Astral settings are at the top of the Settings page\n✅ OpenInDiscord Safari Extension\n✅ Patched\nMore Info\n💰 astral by Astral Team\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2030.png",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2030-Discord%20360.0%20TF%20%28astral%200.35.0%20slim%29%20%5B@ipavault%5D.ipa",
+      "versions": [
+        {
+          "version": "360.0_0.35.0",
+          "date": "2026-12-21",
+          "localizedDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.35.0) Builds: 💰 Astral (full) 💰 Astral (slim) ⚠ The slim IPA leaves out React Native and Hermes because…",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2030-Discord%20360.0%20TF%20%28astral%200.35.0%20slim%29%20%5B@ipavault%5D.ipa",
+          "size": 103615486,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Tweaks: astral",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2030.png",
+      "bundleID": "com.hammerandchisel.discord",
+      "fullDate": "20261221091628",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.35.0) Builds: 💰 Astral (full) 💰 Astral (slim) ⚠ The slim IPA leaves out React Native and Hermes because…"
+    },
+    {
+      "name": "Car Parking",
+      "bundleIdentifier": "com.aidana.cardriving.ios",
+      "developerName": "@kamohacks",
+      "version": "4.10.0",
+      "versionDate": "2026-12-21",
+      "size": 2147483647,
+      "minOSVersion": "10.0",
+      "localizedDescription": "@kamohacks | Car Parking Multiplayer 🆕⬆️⬆️\n\n🔩Hack Features🔩\n✅Unlock All Cars → access the full garage without buying anything\n✅Make All Cars Police → turn any vehicle into a police car for police mode\n✅Unlock Police Lights & Sirens → equip police lights and sirens on your ride\n✅Unlock Homes, Horns, Rims & Characters → more cosmetic options for your car and character\n✅No Crash Fail → keep driving after a crash\n✅Freeze Timer → stop the countdown clock\n✅Engine Power Multiplier → boost how hard your engine pulls\n✅No Speeding Fines → drive over the limit without penalties\n✅No Race Time Penalty → race without time penalties slowing you down\n✅No Rewind Cooldown → rewind again without waiting for the timer\n✅Unlimited Drone Range → fly the drone farther from your car\n✅Drone Speed Multiplier → speed up the drone for faster exploring\n✅Infinite Currencies → unlimited coins and in-game currency\n✅Premium → unlock premium features at no cost\n\n📄Buy Your Own Certificate Tap Here\n🛒Apple ID With Paid Games Tap here\n💬Group Chat Tap Here \n🎬YouTube Channel Tap Here \n📱TikTok Channel Tap Here \n🏪KamoShop Tap Here\n\n🛒👍🔥🔥🔥🔥🔥🔥✅\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17162.png",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17162-Car%20Parking%20-%20KamoHacks%20%5B4.10.0%5D.ipa",
+      "versions": [
+        {
+          "version": "4.10.0",
+          "date": "2026-12-21",
+          "localizedDescription": "@kamohacks | Car Parking Multiplayer 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Unlock All Cars → access the full garage without buying anything ✅Make All Cars Police →…",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17162-Car%20Parking%20-%20KamoHacks%20%5B4.10.0%5D.ipa",
+          "size": 2147483647,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "@kamohacks | Car Parking Multiplayer 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Unlock All Cars → access the full garage without buying anything ✅Make All Cars Police →…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17162.png",
+      "bundleID": "com.aidana.cardriving.ios",
+      "fullDate": "20261221100142",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "@kamohacks | Car Parking Multiplayer 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Unlock All Cars → access the full garage without buying anything ✅Make All Cars Police →…"
+    },
+    {
+      "name": "扫描全能王",
+      "bundleIdentifier": "com.intsig.CamScannerLite",
+      "developerName": "@blatants",
+      "version": "7.32.0",
+      "versionDate": "2026-12-21",
+      "size": 225311301,
+      "minOSVersion": "15.0",
+      "localizedDescription": "@blatants | CamScanner - PDF Scanner App\n\n• Bundle ID: com.intsig.CamScannerLite\n• Updated to: 7.32.0\n• Minimum iOS: 15.0\n• Patched\n• Modifier: VIP Unlocked\n• Tweaked by @blatants\n\n• Note:\nMay or may NOT work on iOS 18 and 26.\nSome features are server-sided and cannot be unlocked.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14321.png",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/blatants/14321-CamScanner_PDF_Scanner_App_v7_32_0_VIP_Unlocked_blatant_Patched.ipa",
+      "versions": [
+        {
+          "version": "7.32.0",
+          "date": "2026-12-21",
+          "localizedDescription": "@blatants | CamScanner - PDF Scanner App • Bundle ID: com.intsig.CamScannerLite • Updated to: 7.32.0 • Minimum iOS: 15.0 • Patched • Modifier: VIP…",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/blatants/14321-CamScanner_PDF_Scanner_App_v7_32_0_VIP_Unlocked_blatant_Patched.ipa",
+          "size": 225311301,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "VIP unlocked. May or may NOT work on iOS 18 and 26",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14321.png",
+      "bundleID": "com.intsig.CamScannerLite",
+      "fullDate": "20261221093127",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "@blatants | CamScanner - PDF Scanner App • Bundle ID: com.intsig.CamScannerLite • Updated to: 7.32.0 • Minimum iOS: 15.0 • Patched • Modifier: VIP…"
+    },
+    {
       "name": "Renovate AI",
       "bundleIdentifier": "app.renovateai",
       "developerName": "@ipavault",
@@ -171,34 +351,634 @@
       "versionDescription": "@blatants | WPS Office-AI Doc, PDF, Sheet • Bundle ID: com.kingsoft.office.g.wpsoffice • Updated to: 26.12.1 • Minimum iOS: 16.0 • Patched •…"
     },
     {
-      "name": "Astral Slim 0.34.0 (Discord 360.0 TF) - IPAVault - Patched",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "TubeVault",
-      "version": "360.0_0.34.0",
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "version": "0.4.9",
       "versionDate": "2026-12-21",
-      "size": 104353301,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.34.0)\n\nBuilds:\n💰 Astral (full)\n💰 Astral (slim)\n⚠ The slim IPA leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account\nInstructions to access astral Settings:\n\n1.) Open Discord 💰\n2.) Tap your Profile Picture on the bottom\n3.) Tap Settings ⚙️ on the tab bar\n4.) Astral settings are at the top of the Settings page\n✅ OpenInDiscord Safari Extension\n✅ Patched\nMore Info\n💰 astral by Astral Team\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20360.0%20TF%20%28astral%200.34.0%20slim%29%20%5B@ipavault%5D.ipa",
+      "size": 20554617,
+      "minOSVersion": "17.0",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
       "versions": [
         {
-          "version": "360.0_0.34.0",
+          "version": "0.4.9",
           "date": "2026-12-21",
-          "localizedDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.34.0) Builds: 💰 Astral (full) 💰 Astral (slim) ⚠ The slim IPA leaves out React Native and Hermes because…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20360.0%20TF%20%28astral%200.34.0%20slim%29%20%5B@ipavault%5D.ipa",
-          "size": 104353301,
+          "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
+          "size": 20554617,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "bundleID": "dev.margbug.mydouyin.ios",
+      "fullDate": "20261221144627",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。"
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "version": "2.5.1",
+      "versionDate": "2026-12-21",
+      "size": 31561544,
+      "minOSVersion": "15.0",
+      "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。\n\n其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-21",
+          "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
+      "bundleID": "com.example.kazumi",
+      "fullDate": "20261221144627",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。"
+    },
+    {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "developerName": "Altria",
+      "version": "1.30.2",
+      "versionDate": "2026-12-21",
+      "size": 21904553,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2+158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.30.2",
+          "date": "2026-12-21",
+          "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2+158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
+          "size": 21904553,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "bundleID": "app.altriayu.jellume",
+      "fullDate": "20261221144627",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。"
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "version": "3.9.2",
+      "versionDate": "2026-12-21",
+      "size": 8202814,
+      "minOSVersion": "15.0",
+      "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+      "versions": [
+        {
+          "version": "3.9.2",
+          "date": "2026-12-21",
+          "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+          "size": 8202814,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "bundleID": "com.hghubx.app",
+      "fullDate": "20261221144627",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "version": "3.1.1",
+      "versionDate": "2026-12-21",
+      "size": 24542189,
+      "minOSVersion": "26.0",
+      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "date": "2026-12-21",
+          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+          "size": 24542189,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "bundleID": "me.rrmm.douduo",
+      "fullDate": "20261221144627",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "version": "4.6",
+      "versionDate": "2026-12-21",
+      "size": 12673417,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.6/Antunes-4.6.ipa",
+      "versions": [
+        {
+          "version": "4.6",
+          "date": "2026-12-21",
+          "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.6/Antunes-4.6.ipa",
+          "size": 12673417,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "bundleID": "com.antunes.app",
+      "fullDate": "20261221144627",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。"
+    },
+    {
+      "name": "Endel",
+      "bundleIdentifier": "com.endel.endel",
+      "developerName": "AppTesters IPA Repo",
+      "version": "4.49.380",
+      "versionDate": "2026-12-21",
+      "size": 187324427,
+      "minOSVersion": "26.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Endel_4.49.380_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "4.49.380",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Endel_4.49.380_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 187324427,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+      "bundleID": "com.endel.endel",
+      "fullDate": "20261221123137",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "SCRL",
+      "bundleIdentifier": "com.dopedevelopment.Panels",
+      "developerName": "AppTesters IPA Repo",
+      "version": "9.70",
+      "versionDate": "2026-12-21",
+      "size": 116115463,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SCRL_9.70_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "9.70",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SCRL_9.70_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 116115463,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+      "bundleID": "com.dopedevelopment.Panels",
+      "fullDate": "20261221123137",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "ScannerPro",
+      "bundleIdentifier": "com.readdle.Scanner",
+      "developerName": "AppTesters IPA Repo",
+      "version": "9.1.2",
+      "versionDate": "2026-12-21",
+      "size": 163193973,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ScannerPro_9.1.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "9.1.2",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ScannerPro_9.1.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 163193973,
           "minOSVersion": "18.0"
         }
       ],
-      "subtitle": "Tweaks: astral",
+      "subtitle": "Injected with Subscription Unlocked",
       "tintColor": "000000",
-      "icon": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20261221014704",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
+      "bundleID": "com.readdle.Scanner",
+      "fullDate": "20261221111632",
       "type": 1,
       "screenshotURLs": [],
-      "versionDescription": "Tweaks: astral\n\n@ipavault | 💰 Discord 360.0 TF (Astral 0.34.0) Builds: 💰 Astral (full) 💰 Astral (slim) ⚠ The slim IPA leaves out React Native and Hermes because…"
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "PREQUEL",
+      "bundleIdentifier": "com.aiarlabs.prequel",
+      "developerName": "AppTesters IPA Repo",
+      "version": "2.107.0",
+      "versionDate": "2026-12-21",
+      "size": 328496450,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiarlabs.prequel.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/PREQUEL_2.107.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "2.107.0",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/PREQUEL_2.107.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 328496450,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiarlabs.prequel.png",
+      "bundleID": "com.aiarlabs.prequel",
+      "fullDate": "20261221110131",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "Stndrd",
+      "bundleIdentifier": "uni.cbum",
+      "developerName": "AppTesters IPA Repo",
+      "version": "4.2.0",
+      "versionDate": "2026-12-21",
+      "size": 100302879,
+      "minOSVersion": "15.6",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Stndrd_4.2.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "4.2.0",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Stndrd_4.2.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 100302879,
+          "minOSVersion": "15.6"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+      "bundleID": "uni.cbum",
+      "fullDate": "20261221110131",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "edjingMix",
+      "bundleIdentifier": "com.edjing.edjingdjturntable",
+      "developerName": "AppTesters IPA Repo",
+      "version": "9.4.14",
+      "versionDate": "2026-12-21",
+      "size": 219751748,
+      "minOSVersion": "18.6",
+      "localizedDescription": "Tweaks: DJMixer\n\nInjected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/edjingMix_9.4.14_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "9.4.14",
+          "date": "2026-12-21",
+          "localizedDescription": "Tweaks: DJMixer\n\nInjected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/edjingMix_9.4.14_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 219751748,
+          "minOSVersion": "18.6"
+        }
+      ],
+      "subtitle": "Tweaks: DJMixer",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
+      "bundleID": "com.edjing.edjingdjturntable",
+      "fullDate": "20261221104632",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Tweaks: DJMixer\n\nInjected with Subscription Unlocked"
+    },
+    {
+      "name": "Scanner",
+      "bundleIdentifier": "com.apalonapps.pdffree",
+      "developerName": "AppTesters IPA Repo",
+      "version": "2.12.15",
+      "versionDate": "2026-12-21",
+      "size": 130376876,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Injected with Premium\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdffree.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Scanner_2.12.15_Premium_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "2.12.15",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Scanner_2.12.15_Premium_@thisismanpreets_apptesters.org.ipa",
+          "size": 130376876,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Injected with Premium",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdffree.png",
+      "bundleID": "com.apalonapps.pdffree",
+      "fullDate": "20261221103129",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Premium"
+    },
+    {
+      "name": "Buddy",
+      "bundleIdentifier": "com.iPwners.Plonkan",
+      "developerName": "AppTesters IPA Repo",
+      "version": "13.57",
+      "versionDate": "2026-12-21",
+      "size": 109127052,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Injected with Premium\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Buddy_13.57_Premium_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "13.57",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Buddy_13.57_Premium_@thisismanpreets_apptesters.org.ipa",
+          "size": 109127052,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Injected with Premium",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png",
+      "bundleID": "com.iPwners.Plonkan",
+      "fullDate": "20261221100142",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Premium"
+    },
+    {
+      "name": "GOWOD",
+      "bundleIdentifier": "eu.gowod",
+      "developerName": "AppTesters IPA Repo",
+      "version": "5.13.2",
+      "versionDate": "2026-12-21",
+      "size": 70638805,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/GOWOD_5.13.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "5.13.2",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/GOWOD_5.13.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 70638805,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
+      "bundleID": "eu.gowod",
+      "fullDate": "20261221094629",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "VideoEditor",
+      "bundleIdentifier": "videoeditor.app",
+      "developerName": "AppTesters IPA Repo",
+      "version": "3.22.2",
+      "versionDate": "2026-12-21",
+      "size": 150058783,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/VideoEditor_3.22.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "3.22.2",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/VideoEditor_3.22.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 150058783,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png",
+      "bundleID": "videoeditor.app",
+      "fullDate": "20261221094629",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "iLovePDF",
+      "bundleIdentifier": "com.ilovepdf.www",
+      "developerName": "AppTesters IPA Repo",
+      "version": "4.5.0",
+      "versionDate": "2026-12-21",
+      "size": 138604226,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Injected with Premium\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ilovepdf.www.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/iLovePDF_4.5.0_Premium_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/iLovePDF_4.5.0_Premium_@thisismanpreets_apptesters.org.ipa",
+          "size": 138604226,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Injected with Premium",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ilovepdf.www.png",
+      "bundleID": "com.ilovepdf.www",
+      "fullDate": "20261221090128",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Premium"
+    },
+    {
+      "name": "Phocus",
+      "bundleIdentifier": "com.ahmetserdarkaradeniz.Phocus",
+      "developerName": "AppTesters IPA Repo",
+      "version": "3.6.4",
+      "versionDate": "2026-12-21",
+      "size": 258663583,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ahmetserdarkaradeniz.Phocus.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Phocus_3.6.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "3.6.4",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Phocus_3.6.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 258663583,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ahmetserdarkaradeniz.Phocus.png",
+      "bundleID": "com.ahmetserdarkaradeniz.Phocus",
+      "fullDate": "20261221080128",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "SimplySing",
+      "bundleIdentifier": "com.joytunes.Sing",
+      "developerName": "AppTesters IPA Repo",
+      "version": "3.3.3",
+      "versionDate": "2026-12-21",
+      "size": 153410283,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Sing.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SimplySing_3.3.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "3.3.3",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SimplySing_3.3.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 153410283,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Sing.png",
+      "bundleID": "com.joytunes.Sing",
+      "fullDate": "20261221080128",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Subscription Unlocked"
+    },
+    {
+      "name": "CollaNote",
+      "bundleIdentifier": "net.quochuywdm.collanote496",
+      "developerName": "AppTesters IPA Repo",
+      "version": "5.1.4",
+      "versionDate": "2026-12-21",
+      "size": 125517435,
+      "minOSVersion": "18.6",
+      "localizedDescription": "Injected with Pro\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.quochuywdm.collanote496.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/CollaNote_5.1.4_Pro_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "5.1.4",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/CollaNote_5.1.4_Pro_@thisismanpreets_apptesters.org.ipa",
+          "size": 125517435,
+          "minOSVersion": "18.6"
+        }
+      ],
+      "subtitle": "Injected with Pro",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.quochuywdm.collanote496.png",
+      "bundleID": "net.quochuywdm.collanote496",
+      "fullDate": "20261221071628",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Pro"
+    },
+    {
+      "name": "Flightradar24",
+      "bundleIdentifier": "se.resenatverket.FlightRadar24-Free",
+      "developerName": "AppTesters IPA Repo",
+      "version": "11.18.0",
+      "versionDate": "2026-12-21",
+      "size": 239842823,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Injected with Gold\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/se.resenatverket.FlightRadar24-Free.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Flightradar24_11.18.0_Gold_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "11.18.0",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Gold",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Flightradar24_11.18.0_Gold_@thisismanpreets_apptesters.org.ipa",
+          "size": 239842823,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Injected with Gold",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/se.resenatverket.FlightRadar24-Free.png",
+      "bundleID": "se.resenatverket.FlightRadar24-Free",
+      "fullDate": "20261221071628",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Gold"
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -1011,6 +1791,36 @@
       "versionDescription": "Tweaks: iQTele, iqKeepDeleted\n\n@ipavault | ✅ Builds of Nagram 13.5 Builds: ✅ iQTele 1.6-v2 ✅ Lead 2.0.4 To enable iQTele: 1.) Go to Telegram Settings 2.) Tap the iQ logo at the…"
     },
     {
+      "name": "CarCanvas",
+      "bundleIdentifier": "com.carcanvas.wq",
+      "developerName": "LinkPass",
+      "version": "3.0.4",
+      "versionDate": "2026-12-20",
+      "size": 890438,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Replace CarPlay wallpapers with your own photos, with original-cache backup and restore. Requires iOS 16.0–27.3 RC; later versions are not blocked.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
+      "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-20",
+          "localizedDescription": "Replace CarPlay wallpapers with your own photos, with original-cache backup and restore. Requires iOS 16.0–27.3 RC; later versions are not blocked.",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+          "size": 890438,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Replace CarPlay wallpapers with your own photos, with original-cache backup and restore. Requires iOS 16.0–27.3 RC; later versions are not blocked.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
+      "bundleID": "com.carcanvas.wq",
+      "fullDate": "20261220000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Replace CarPlay wallpapers with your own photos, with original-cache backup and restore. Requires iOS 16.0–27.3 RC; later versions are not blocked."
+    },
+    {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
@@ -1281,36 +2091,6 @@
       "versionDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit…"
     },
     {
-      "name": "MyDouyin",
-      "bundleIdentifier": "dev.margbug.mydouyin.ios",
-      "developerName": "margbug01",
-      "version": "0.4.7",
-      "versionDate": "2026-12-20",
-      "size": 19513768,
-      "minOSVersion": "17.0",
-      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.4.7",
-          "date": "2026-12-20",
-          "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
-          "size": 19513768,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "bundleID": "dev.margbug.mydouyin.ios",
-      "fullDate": "20261220170312",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。"
-    },
-    {
       "name": "Getipa",
       "bundleIdentifier": "com.sngx.getipa",
       "developerName": "公众号少年歌行pro",
@@ -1339,36 +2119,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "version": "4.5",
-      "versionDate": "2026-12-20",
-      "size": 12599017,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
-      "versions": [
-        {
-          "version": "4.5",
-          "date": "2026-12-20",
-          "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
-          "size": 12599017,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "bundleID": "com.antunes.app",
-      "fullDate": "20261220170312",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。"
     },
     {
       "name": "iScreen",
@@ -1429,36 +2179,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management…"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "version": "3.1.0",
-      "versionDate": "2026-12-20",
-      "size": 24535315,
-      "minOSVersion": "26.0",
-      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-20",
-          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-          "size": 24535315,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "bundleID": "me.rrmm.douduo",
-      "fullDate": "20261220115630",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。"
     },
     {
       "name": "BiliSail",
@@ -1759,36 +2479,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Tweaks: PathRedirect, YTMACE\n\nTweaked YouTube Music - YTMace Features: • Coming Soon Instructions to Download Music: 1.) Play any song 2.) Scroll from right-to-left on the…"
-    },
-    {
-      "name": "BitChord (1.6.0) Not Patched - Karthik",
-      "bundleIdentifier": "com.music.bitchord",
-      "developerName": "TubeVault",
-      "version": "1.6.0",
-      "versionDate": "2026-12-19",
-      "size": 54302615,
-      "minOSVersion": "17.0",
-      "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.6.0.ipa",
-      "versions": [
-        {
-          "version": "1.6.0",
-          "date": "2026-12-19",
-          "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
-          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.6.0.ipa",
-          "size": 54302615,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
-      "tintColor": "000000",
-      "icon": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
-      "bundleID": "com.music.bitchord",
-      "fullDate": "20261219214129",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
     },
     {
       "name": "AdobeExpress",
@@ -2511,6 +3201,36 @@
       "versionDescription": "Tweaks: MoesReddit\n\n@ipavault | 📱 Reddit 2026.50.0 (RedditFilter 4.9.5) Follow these instructions if having issues logging in: https://t.me/ipavault/149 Instructions…"
     },
     {
+      "name": "LiquidGlassHelper",
+      "bundleIdentifier": "com.zhosix.glass",
+      "developerName": "zhosix",
+      "version": "1.0.5",
+      "versionDate": "2026-12-19",
+      "size": 1938883,
+      "minOSVersion": "17.0",
+      "localizedDescription": "在非 iPhone Duo 的直板 iPhone 上，以数据层方式为微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评和 TikTok 开启液态玻璃界面。仅修改应用本地的实验/灰度配置，不注入、不重签、不越狱；需 iOS 26 或更新版本。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/icon.webp",
+      "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-19",
+          "localizedDescription": "在非 iPhone Duo 的直板 iPhone 上，以数据层方式为微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评和 TikTok 开启液态玻璃界面。仅修改应用本地的实验/灰度配置，不注入、不重签、不越狱；需 iOS 26 或更新版本。",
+          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
+          "size": 1938883,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "在非 iPhone Duo 的直板 iPhone 上，以数据层方式为微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评和 TikTok 开启液态玻璃界面。仅修改应用本地的实验/灰度配置，不注入、不重签、不越狱；需 iOS 26 或更新版本。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/icon.webp",
+      "bundleID": "com.zhosix.glass",
+      "fullDate": "20261219000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "在非 iPhone Duo 的直板 iPhone 上，以数据层方式为微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评和 TikTok 开启液态玻璃界面。仅修改应用本地的实验/灰度配置，不注入、不重签、不越狱；需 iOS 26 或更新版本。"
+    },
+    {
       "name": "Pikapika",
       "bundleIdentifier": "opensource.pikapika",
       "developerName": "ComicSparks",
@@ -2539,36 +3259,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and…"
-    },
-    {
-      "name": "Jellume",
-      "bundleIdentifier": "app.altriayu.jellume",
-      "developerName": "Altria",
-      "version": "1.30.1",
-      "versionDate": "2026-12-19",
-      "size": 21904389,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1+157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.30.1",
-          "date": "2026-12-19",
-          "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1+157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
-          "size": 21904389,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "bundleID": "app.altriayu.jellume",
-      "fullDate": "20261219165147",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。"
     },
     {
       "name": "BCD",
@@ -7551,36 +8241,6 @@
       "versionDescription": "@blatants | Color Pop: AI Coloring Book • Bundle ID: com.mwm.procolor • Updated to: 2.72.01 • Minimum iOS: 17.5 • Patched • Modifier: Subscription…"
     },
     {
-      "name": "SCRL",
-      "bundleIdentifier": "com.dopedevelopment.Panels",
-      "developerName": "AppTesters IPA Repo",
-      "version": "9.69",
-      "versionDate": "2026-12-16",
-      "size": 114694003,
-      "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | SCRL: Photo Collage Maker\n\n• Bundle ID: com.dopedevelopment.Panels\n• Updated to: 9.69\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/SCRL_9.69_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "9.69",
-          "date": "2026-12-16",
-          "localizedDescription": "@blatants | SCRL: Photo Collage Maker • Bundle ID: com.dopedevelopment.Panels • Updated to: 9.69 • Minimum iOS: 16.0 • Patched • Modifier…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/SCRL_9.69_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 114694003,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
-      "bundleID": "com.dopedevelopment.Panels",
-      "fullDate": "20261216000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | SCRL: Photo Collage Maker • Bundle ID: com.dopedevelopment.Panels • Updated to: 9.69 • Minimum iOS: 16.0 • Patched • Modifier…"
-    },
-    {
       "name": "FitnessCoach",
       "bundleIdentifier": "fitnessworkout.app",
       "developerName": "AppTesters IPA Repo",
@@ -8781,36 +9441,6 @@
       "versionDescription": "@blatants | Detail: AI Video Editor • Bundle ID: co.detail.duo • Updated to: 6.1.4 • Minimum iOS: 18.0 • Patched • Modifier: Subscription Unlocked •…"
     },
     {
-      "name": "edjingMix",
-      "bundleIdentifier": "com.edjing.edjingdjturntable",
-      "developerName": "AppTesters IPA Repo",
-      "version": "9.4.13",
-      "versionDate": "2026-12-15",
-      "size": 218839059,
-      "minOSVersion": "18.6",
-      "localizedDescription": "Tweaks: DJMixer\n\n@blatants | Edjing Mix: DJ Music Mixer App\n\n• Bundle ID: com.edjing.edjingdjturntable\n• Updated to: 9.4.13\n• Minimum iOS: 18.6\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/edjingMix_9.4.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "9.4.13",
-          "date": "2026-12-15",
-          "localizedDescription": "Tweaks: DJMixer\n\n@blatants | Edjing Mix: DJ Music Mixer App • Bundle ID: com.edjing.edjingdjturntable • Updated to: 9.4.13 • Minimum iOS: 18.6 • Patched • Modifier…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/edjingMix_9.4.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 218839059,
-          "minOSVersion": "18.6"
-        }
-      ],
-      "subtitle": "Tweaks: DJMixer",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
-      "bundleID": "com.edjing.edjingdjturntable",
-      "fullDate": "20261215000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tweaks: DJMixer\n\n@blatants | Edjing Mix: DJ Music Mixer App • Bundle ID: com.edjing.edjingdjturntable • Updated to: 9.4.13 • Minimum iOS: 18.6 • Patched • Modifier…"
-    },
-    {
       "name": "Max",
       "bundleIdentifier": "ru.teens.app",
       "developerName": "@ipa_dark",
@@ -8929,36 +9559,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "@blatants | Structured: Daily Planner Todo • Bundle ID: com.leomehlig.today • Updated to: 5.0.2 • Minimum iOS: 18.0 • Patched • Modifier…"
-    },
-    {
-      "name": "SimplySing",
-      "bundleIdentifier": "com.joytunes.Sing",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.3.2",
-      "versionDate": "2026-12-15",
-      "size": 121958328,
-      "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | Simply Sing: My Singing App\n\n• Bundle ID: com.joytunes.Sing\n• Updated to: 3.3.2\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLogin with your account and restart the app once to activate the subscription.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Sing.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/SimplySing_3.3.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "3.3.2",
-          "date": "2026-12-15",
-          "localizedDescription": "@blatants | Simply Sing: My Singing App • Bundle ID: com.joytunes.Sing • Updated to: 3.3.2 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/SimplySing_3.3.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 121958328,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked. Login with your account and restart the app once to activate the subscription",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Sing.png",
-      "bundleID": "com.joytunes.Sing",
-      "fullDate": "20261215000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Simply Sing: My Singing App • Bundle ID: com.joytunes.Sing • Updated to: 3.3.2 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…"
     },
     {
       "name": "Picsart",
@@ -9951,36 +10551,6 @@
       "versionDescription": "@compiledipas | Appstore link : SoundCloud Updated to : 9.3.0. Packaged by : @woomc Features: • Go+ unlocked • HQ audio streaming • No ads (audio &…"
     },
     {
-      "name": "FlightTracker",
-      "bundleIdentifier": "com.iaftt.flightplusfree",
-      "developerName": "AppTesters IPA Repo",
-      "version": "8.8.9",
-      "versionDate": "2026-12-14",
-      "size": 120855962,
-      "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | Flight Tracker +\n\n• Bundle ID: com.iaftt.flightplusfree\n• Updated to: 8.8.9\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/FlightTracker_8.8.9_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "8.8.9",
-          "date": "2026-12-14",
-          "localizedDescription": "@blatants | Flight Tracker + • Bundle ID: com.iaftt.flightplusfree • Updated to: 8.8.9 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/FlightTracker_8.8.9_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 120855962,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
-      "bundleID": "com.iaftt.flightplusfree",
-      "fullDate": "20261214000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | Flight Tracker + • Bundle ID: com.iaftt.flightplusfree • Updated to: 8.8.9 • Minimum iOS: 16.0 • Patched • Modifier: Subscription…"
-    },
-    {
       "name": "Tiny Decisions",
       "bundleIdentifier": "com.nixwang.decision",
       "developerName": "@blatants",
@@ -10339,36 +10909,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Variant: tg@glesign"
-    },
-    {
-      "name": "Stndrd",
-      "bundleIdentifier": "uni.cbum",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.1.69",
-      "versionDate": "2026-12-14",
-      "size": 100503255,
-      "minOSVersion": "15.6",
-      "localizedDescription": "@blatants | STNDRD Workout & Fitness Plans\n\n• Bundle ID: uni.cbum\n• Updated to: 4.1.69\n• Minimum iOS: 15.6\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Stndrd_4.1.69_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.1.69",
-          "date": "2026-12-14",
-          "localizedDescription": "@blatants | STNDRD Workout & Fitness Plans • Bundle ID: uni.cbum • Updated to: 4.1.69 • Minimum iOS: 15.6 • Patched • Modifier: Subscription…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Stndrd_4.1.69_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 100503255,
-          "minOSVersion": "15.6"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
-      "bundleID": "uni.cbum",
-      "fullDate": "20261214000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | STNDRD Workout & Fitness Plans • Bundle ID: uni.cbum • Updated to: 4.1.69 • Minimum iOS: 15.6 • Patched • Modifier: Subscription…"
     },
     {
       "name": "AdGuard",
@@ -10731,36 +11271,6 @@
       "versionDescription": "@blatants | LUT Studio: Color Grading App • Bundle ID: com.solveit.lut-studio • Updated to: 4.1.6 • Minimum iOS: 17.0 • Patched • Modifier: Pro…"
     },
     {
-      "name": "扫描全能王",
-      "bundleIdentifier": "com.intsig.CamScannerLite",
-      "developerName": "@blatants",
-      "version": "7.31.5",
-      "versionDate": "2026-12-14",
-      "size": 223253762,
-      "minOSVersion": "15.0",
-      "localizedDescription": "@blatants | CamScanner - PDF Scanner App\n\n• Bundle ID: com.intsig.CamScannerLite\n• Updated to: 7.31.5\n• Minimum iOS: 15.0\n• Patched\n• Modifier: VIP Unlocked\n• Tweaked by @blatants\n\n• Note:\nMay or may NOT work on iOS 18 and 26.\nSome features are server-sided and cannot be unlocked.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/14140.png",
-      "downloadURL": "https://fastsign.dev/d/9esg0fvt/blatants/14140-CamScanner_PDF_Scanner_App_v7_31_5_VIP_Unlocked_blatant_Patched.ipa",
-      "versions": [
-        {
-          "version": "7.31.5",
-          "date": "2026-12-14",
-          "localizedDescription": "@blatants | CamScanner - PDF Scanner App • Bundle ID: com.intsig.CamScannerLite • Updated to: 7.31.5 • Minimum iOS: 15.0 • Patched • Modifier: VIP…",
-          "downloadURL": "https://fastsign.dev/d/9esg0fvt/blatants/14140-CamScanner_PDF_Scanner_App_v7_31_5_VIP_Unlocked_blatant_Patched.ipa",
-          "size": 223253762,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "VIP unlocked. May or may NOT work on iOS 18 and 26",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/blatants/14140.png",
-      "bundleID": "com.intsig.CamScannerLite",
-      "fullDate": "20261214034737",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "@blatants | CamScanner - PDF Scanner App • Bundle ID: com.intsig.CamScannerLite • Updated to: 7.31.5 • Minimum iOS: 15.0 • Patched • Modifier: VIP…"
-    },
-    {
       "name": "WQGuard",
       "bundleIdentifier": "com.wqguard.app",
       "developerName": "Kianuni",
@@ -10905,36 +11415,6 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dajiu.stay.pro.png",
       "bundleID": "com.dajiu.stay.pro",
-      "fullDate": "20261214040212",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Pro"
-    },
-    {
-      "name": "CollaNote",
-      "bundleIdentifier": "net.quochuywdm.collanote496",
-      "developerName": "AppTesters IPA Repo",
-      "version": "5.1.3",
-      "versionDate": "2026-12-14",
-      "size": 125106380,
-      "minOSVersion": "18.6",
-      "localizedDescription": "Injected with Pro\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.quochuywdm.collanote496.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/CollaNote_5.1.3_Pro_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "5.1.3",
-          "date": "2026-12-14",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/CollaNote_5.1.3_Pro_@thisismanpreets_apptesters.org.ipa",
-          "size": 125106380,
-          "minOSVersion": "18.6"
-        }
-      ],
-      "subtitle": "Injected with Pro",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.quochuywdm.collanote496.png",
-      "bundleID": "net.quochuywdm.collanote496",
       "fullDate": "20261214040212",
       "type": 1,
       "screenshotURLs": [],
@@ -11239,36 +11719,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Transforms legal Nintendo Switch game containers (.nsp/.xci) into standalone native iOS/iPadOS apps directly on-device — ARM64 game code runs…"
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "version": "2.5.0",
-      "versionDate": "2026-12-13",
-      "size": 30666036,
-      "minOSVersion": "15.0",
-      "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。\n\n其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-13",
-          "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
-      "bundleID": "com.example.kazumi",
-      "fullDate": "20261213000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。"
     },
     {
       "name": "Shapr3D",
@@ -12261,36 +12711,6 @@
       "versionDescription": "Injected with Pro"
     },
     {
-      "name": "Endel",
-      "bundleIdentifier": "com.endel.endel",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.49.366",
-      "versionDate": "2026-12-12",
-      "size": 186785932,
-      "minOSVersion": "26.0",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Endel_4.49.366_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.49.366",
-          "date": "2026-12-12",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Endel_4.49.366_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 186785932,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "Injected with Subscription Unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
-      "bundleID": "com.endel.endel",
-      "fullDate": "20261212000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Subscription Unlocked"
-    },
-    {
       "name": "Uplens",
       "bundleIdentifier": "app.uplens",
       "developerName": "AppTesters IPA Repo",
@@ -12591,36 +13011,6 @@
       "versionDescription": "@Sa1y0miii | Plant Identifier, Care: Planty 🧸 Min.iOS: [16.0+] 🧀 App version: [1.24.7] !upd 🪼 App Store: https://apps.apple.com/app/id1603599822 📮…"
     },
     {
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "version": "3.8.2",
-      "versionDate": "2026-12-11",
-      "size": 8061957,
-      "minOSVersion": "15.0",
-      "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-      "versions": [
-        {
-          "version": "3.8.2",
-          "date": "2026-12-11",
-          "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-          "size": 8061957,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
-      "bundleID": "com.hghubx.app",
-      "fullDate": "20261211000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。"
-    },
-    {
       "name": "Regram (Duplicate)",
       "bundleIdentifier": "com.fouadraheb.regram",
       "developerName": "Fouad Raheb",
@@ -12649,36 +13039,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "This is a duplicated app, it can be installed alongside original Instagram (Bundle ID com.fouadraheb.regram). Regram is your all-in-one tweak for…"
-    },
-    {
-      "name": "GOWOD",
-      "bundleIdentifier": "eu.gowod",
-      "developerName": "AppTesters IPA Repo",
-      "version": "5.13.1",
-      "versionDate": "2026-12-11",
-      "size": 70627946,
-      "minOSVersion": "16.4",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/GOWOD_5.13.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "5.13.1",
-          "date": "2026-12-11",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/GOWOD_5.13.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 70627946,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "Injected with Subscription Unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
-      "bundleID": "eu.gowod",
-      "fullDate": "20261211000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Subscription Unlocked"
     },
     {
       "name": "SimplyPiano",
@@ -13461,36 +13821,6 @@
       "versionDescription": "Injected with Subscription Unlocked"
     },
     {
-      "name": "Buddy",
-      "bundleIdentifier": "com.iPwners.Plonkan",
-      "developerName": "AppTesters IPA Repo",
-      "version": "13.56",
-      "versionDate": "2026-12-10",
-      "size": 166349087,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Injected with Premium\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Buddy_13.56_Premium_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "13.56",
-          "date": "2026-12-10",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Buddy_13.56_Premium_@thisismanpreets_apptesters.org.ipa",
-          "size": 166349087,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Injected with Premium",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png",
-      "bundleID": "com.iPwners.Plonkan",
-      "fullDate": "20261210000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Premium"
-    },
-    {
       "name": "Dropshare",
       "bundleIdentifier": "net.mkswap.Dropshare-iOS",
       "developerName": "AppTesters IPA Repo",
@@ -13575,36 +13905,6 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.orange.telephone.png",
       "bundleID": "com.orange.telephone",
-      "fullDate": "20261210000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Subscription Unlocked"
-    },
-    {
-      "name": "ScannerPro",
-      "bundleIdentifier": "com.readdle.Scanner",
-      "developerName": "AppTesters IPA Repo",
-      "version": "9.1.1",
-      "versionDate": "2026-12-10",
-      "size": 161001457,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/ScannerPro_9.1.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "9.1.1",
-          "date": "2026-12-10",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/ScannerPro_9.1.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 161001457,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Injected with Subscription Unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
-      "bundleID": "com.readdle.Scanner",
       "fullDate": "20261210000000",
       "type": 1,
       "screenshotURLs": [],
@@ -14361,36 +14661,6 @@
       "versionDescription": "Musly is a free Navidrome client and Subsonic music player with an Apple Music-inspired interface. Stream your self-hosted library from Navidrome…"
     },
     {
-      "name": "Phocus",
-      "bundleIdentifier": "com.ahmetserdarkaradeniz.Phocus",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.6.3",
-      "versionDate": "2026-12-08",
-      "size": 252492519,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ahmetserdarkaradeniz.Phocus.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Phocus_3.6.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "3.6.3",
-          "date": "2026-12-08",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Phocus_3.6.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 252492519,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Injected with Subscription Unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ahmetserdarkaradeniz.Phocus.png",
-      "bundleID": "com.ahmetserdarkaradeniz.Phocus",
-      "fullDate": "20261208000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Subscription Unlocked"
-    },
-    {
       "name": "Aloha",
       "bundleIdentifier": "com.alohabrowser.alohabrowser",
       "developerName": "AppTesters IPA Repo",
@@ -14475,36 +14745,6 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Enlight-Video.png",
       "bundleID": "com.lightricks.Enlight-Video",
-      "fullDate": "20261208000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Subscription Unlocked"
-    },
-    {
-      "name": "VideoStudio",
-      "bundleIdentifier": "videoeditor.app",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.22.1",
-      "versionDate": "2026-12-08",
-      "size": 149060334,
-      "minOSVersion": "16.4",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/VideoStudio_3.22.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "3.22.1",
-          "date": "2026-12-08",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/VideoStudio_3.22.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 149060334,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "Injected with Subscription Unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png",
-      "bundleID": "videoeditor.app",
       "fullDate": "20261208000000",
       "type": 1,
       "screenshotURLs": [],
@@ -14689,66 +14929,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Injected with Subscription Unlocked"
-    },
-    {
-      "name": "ScannerforMe",
-      "bundleIdentifier": "com.apalonapps.pdffree",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.24.37",
-      "versionDate": "2026-12-07",
-      "size": 151603459,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Tweaks: ScanHero\n\nInjected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdffree.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/ScannerforMe_4.24.37_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.24.37",
-          "date": "2026-12-07",
-          "localizedDescription": "Tweaks: ScanHero\n\nInjected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/ScannerforMe_4.24.37_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 151603459,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: ScanHero",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdffree.png",
-      "bundleID": "com.apalonapps.pdffree",
-      "fullDate": "20261207155538",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tweaks: ScanHero\n\nInjected with Subscription Unlocked"
-    },
-    {
-      "name": "Flightradar24",
-      "bundleIdentifier": "se.resenatverket.FlightRadar24-Free",
-      "developerName": "AppTesters IPA Repo",
-      "version": "11.17.0",
-      "versionDate": "2026-12-07",
-      "size": 239184987,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Injected with Gold\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/se.resenatverket.FlightRadar24-Free.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Flightradar24_11.17.0_Gold_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "11.17.0",
-          "date": "2026-12-07",
-          "localizedDescription": "Injected with Gold",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Flightradar24_11.17.0_Gold_@thisismanpreets_apptesters.org.ipa",
-          "size": 239184987,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Injected with Gold",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/se.resenatverket.FlightRadar24-Free.png",
-      "bundleID": "se.resenatverket.FlightRadar24-Free",
-      "fullDate": "20261207155538",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Gold"
     },
     {
       "name": "Widgetsmith",
@@ -15439,66 +15619,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "基于 MoviePilot 的 Flutter 跨端客户端，对接 MoviePilot v2 API，在手机上完成订阅、搜索、下载、整理与系统运维等常用操作。"
-    },
-    {
-      "name": "iLovePDF",
-      "bundleIdentifier": "com.ilovepdf.www",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.4.0",
-      "versionDate": "2026-12-04",
-      "size": 138469548,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Injected with Premium\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ilovepdf.www.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/iLovePDF_4.4.0_Premium_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.4.0",
-          "date": "2026-12-04",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/iLovePDF_4.4.0_Premium_@thisismanpreets_apptesters.org.ipa",
-          "size": 138469548,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Injected with Premium",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ilovepdf.www.png",
-      "bundleID": "com.ilovepdf.www",
-      "fullDate": "20261204000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Premium"
-    },
-    {
-      "name": "PREQUEL",
-      "bundleIdentifier": "com.aiarlabs.prequel",
-      "developerName": "AppTesters IPA Repo",
-      "version": "2.106.0",
-      "versionDate": "2026-12-04",
-      "size": 310312317,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiarlabs.prequel.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PREQUEL_2.106.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "2.106.0",
-          "date": "2026-12-04",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PREQUEL_2.106.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 310312317,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Injected with Subscription Unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiarlabs.prequel.png",
-      "bundleID": "com.aiarlabs.prequel",
-      "fullDate": "20261204000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Subscription Unlocked"
     },
     {
       "name": "HeavyBagPro",
@@ -25759,36 +25879,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Injected with Nothing"
-    },
-    {
-      "name": "Ketoapp",
-      "bundleIdentifier": "com.lappir.keto",
-      "developerName": "AppTesters IPA Repo",
-      "version": "10.1",
-      "versionDate": "2026-10-22",
-      "size": 78256060,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lappir.keto.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Ketoapp_10.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "10.1",
-          "date": "2026-10-22",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Ketoapp_10.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 78256060,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Injected with Subscription Unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lappir.keto.png",
-      "bundleID": "com.lappir.keto",
-      "fullDate": "20261022030044",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Injected with Subscription Unlocked"
     },
     {
       "name": "Pigment",
@@ -58009,36 +58099,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Tweaks: iGameGod\n\nInjected with IGG"
-    },
-    {
-      "name": "CarParking",
-      "bundleIdentifier": "com.aidana.cardriving.ios",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.9.8",
-      "versionDate": "2026-04-09",
-      "size": 1929173378,
-      "minOSVersion": "13.0",
-      "localizedDescription": "Tweaks: SatellaJailed\n\nInjected with IAP\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aidana.cardriving.ios.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-04-2026/CarParking_4.9.8_IAP_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.9.8",
-          "date": "2026-04-09",
-          "localizedDescription": "Tweaks: SatellaJailed\n\nInjected with IAP",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-04-2026/CarParking_4.9.8_IAP_@thisismanpreets_apptesters.org.ipa",
-          "size": 1929173378,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "subtitle": "Tweaks: SatellaJailed",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aidana.cardriving.ios.png",
-      "bundleID": "com.aidana.cardriving.ios",
-      "fullDate": "20260409000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tweaks: SatellaJailed\n\nInjected with IAP"
     },
     {
       "name": "Sand Loop",
