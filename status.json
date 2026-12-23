@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T23:01:42.281304+00:00",
-  "appCount": 3429,
+  "updatedAt": "2026-12-23T05:57:45.876841+00:00",
+  "appCount": 3427,
   "sources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "name": "Alan's Gigantic Repo",
-      "apps": 16419
+      "apps": 16408
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
@@ -75,7 +75,7 @@
     {
       "url": "https://repo.owo.network/",
       "name": "OwO Source",
-      "apps": 183
+      "apps": 154
     },
     {
       "url": "https://raw.githubusercontent.com/Balackburn/YTLitePlusAltstore/main/apps.json",
@@ -128,7 +128,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "Expecting value: line 29 column 13 (char 3558)"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://repos.gabrx.eu.org/esign.json",
