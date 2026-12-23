@@ -111,64 +111,454 @@
       "versionDescription": "Vitrine is a modified Spotify build with a Liquid Glass look, adding Clover's custom animated shaders to the player, full-screen lyrics and Lock…"
     },
     {
-      "name": "Discord",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "@ipavault",
-      "version": "359.1_0.38.0",
+      "name": "Tiny Decisions",
+      "bundleIdentifier": "com.nixwang.decision",
+      "developerName": "@blatants",
+      "version": "26.17",
       "versionDate": "2026-12-23",
-      "size": 119983476,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2093.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2093-Discord%20359.1%20%28astral%200.38.0%29%20%5B@ipavault%5D.ipa",
+      "size": 150845038,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build unlocks the subscription, and it requires TrollStore or a jailbreak to install.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14383.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14383-Tiny_Decisions_Spin_Wheel_v26_17_Subscription_Unlocked_blatant_Patched.ipa",
       "versions": [
         {
-          "version": "359.1_0.38.0",
+          "version": "26.17",
           "date": "2026-12-23",
-          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2093-Discord%20359.1%20%28astral%200.38.0%29%20%5B@ipavault%5D.ipa",
-          "size": 119983476,
-          "minOSVersion": "16.0"
+          "localizedDescription": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14383-Tiny_Decisions_Spin_Wheel_v26_17_Subscription_Unlocked_blatant_Patched.ipa",
+          "size": 150845038,
+          "minOSVersion": "17.0"
         }
       ],
-      "subtitle": "Tweaks: astral",
+      "subtitle": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…",
       "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2093.png",
-      "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20261223021751",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14383.png",
+      "bundleID": "com.nixwang.decision",
+      "fullDate": "20261223125955",
       "type": 1,
       "screenshotURLs": [],
-      "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+      "versionDescription": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…"
     },
     {
-      "name": "Twitter",
+      "name": "Bounty",
+      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0297",
+      "developerName": "@kamohacks",
+      "version": "95200",
+      "versionDate": "2026-12-23",
+      "size": 233965048,
+      "minOSVersion": "10.0",
+      "localizedDescription": "One Piece Bounty Rush is a 4v4 real-time battle arena game where you loot treasure as your favorite Straw Hat pirates. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus no skill cooldowns and a move speed multiplier.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17170.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17170-Bounty%20-%20KamoHacks%20%5B95200%5D.ipa",
+      "versions": [
+        {
+          "version": "95200",
+          "date": "2026-12-23",
+          "localizedDescription": "One Piece Bounty Rush is a 4v4 real-time battle arena game where you loot treasure as your favorite Straw Hat pirates. This build adds an iGameGod…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17170-Bounty%20-%20KamoHacks%20%5B95200%5D.ipa",
+          "size": 233965048,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Tweaks: iGameGod",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17170.png",
+      "bundleID": "jp.co.bandainamcoent.BNEI0297",
+      "fullDate": "20261223125955",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "One Piece Bounty Rush is a 4v4 real-time battle arena game where you loot treasure as your favorite Straw Hat pirates. This build adds an iGameGod…"
+    },
+    {
+      "name": "Grim Soul",
+      "bundleIdentifier": "fantasy.survival.game.rpg",
+      "developerName": "@kamohacks",
+      "version": "8.8.2",
+      "versionDate": "2026-12-23",
+      "size": 437179007,
+      "minOSVersion": "10.0",
+      "localizedDescription": "Grim Soul is a dark survival RPG set in a cursed, plague-ridden land where you scavenge ruins, craft gear, and fight to stay alive. This build adds the iGameGod overlay, letting you edit and lock game memory, change game speed, and record touches.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17169.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17169-Grim%20Soul%20-%20KamoHacks%20%5B8.8.2%5D.ipa",
+      "versions": [
+        {
+          "version": "8.8.2",
+          "date": "2026-12-23",
+          "localizedDescription": "Grim Soul is a dark survival RPG set in a cursed, plague-ridden land where you scavenge ruins, craft gear, and fight to stay alive. This build adds…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17169-Grim%20Soul%20-%20KamoHacks%20%5B8.8.2%5D.ipa",
+          "size": 437179007,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Tweaks: iGameGod",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17169.png",
+      "bundleID": "fantasy.survival.game.rpg",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Grim Soul is a dark survival RPG set in a cursed, plague-ridden land where you scavenge ruins, craft gear, and fight to stay alive. This build adds…"
+    },
+    {
+      "name": "Homescapes",
+      "bundleIdentifier": "com.playrix.gardenscapes-sweethome",
+      "developerName": "@kamohacks",
+      "version": "9.4.100",
+      "versionDate": "2026-12-23",
+      "size": 200800883,
+      "minOSVersion": "10.0",
+      "localizedDescription": "A cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and lives plus an unlocked Season Pass, which appears after you tap the purchase button, leave the Season Pass area and return.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17168.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17168-Homescapes%20-%20KamoHacks%20%5B9.4.100%5D.ipa",
+      "versions": [
+        {
+          "version": "9.4.100",
+          "date": "2026-12-23",
+          "localizedDescription": "A cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17168-Homescapes%20-%20KamoHacks%20%5B9.4.100%5D.ipa",
+          "size": 200800883,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Tweaks: iGameGod",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17168.png",
+      "bundleID": "com.playrix.gardenscapes-sweethome",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and…"
+    },
+    {
+      "name": "PAKO Forever",
+      "bundleIdentifier": "com.treemengames.pakoforever",
+      "developerName": "@kamohacks",
+      "version": "1.2.5",
+      "versionDate": "2026-12-23",
+      "size": 48840367,
+      "minOSVersion": "10.0",
+      "localizedDescription": "PAKO Forever is a top-down driving game where you outrun police in endless car chases. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats for never dying, unlocked content and no ads.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17167.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17167-PAKO%20Forever%20-%20KamoHacks%20%5B1.2.5%5D.ipa",
+      "versions": [
+        {
+          "version": "1.2.5",
+          "date": "2026-12-23",
+          "localizedDescription": "PAKO Forever is a top-down driving game where you outrun police in endless car chases. This build adds an iGameGod overlay for memory editing, speed…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17167-PAKO%20Forever%20-%20KamoHacks%20%5B1.2.5%5D.ipa",
+          "size": 48840367,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Tweaks: iGameGod",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17167.png",
+      "bundleID": "com.treemengames.pakoforever",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "PAKO Forever is a top-down driving game where you outrun police in endless car chases. This build adds an iGameGod overlay for memory editing, speed…"
+    },
+    {
+      "name": "Doner Days",
+      "bundleIdentifier": "com.mfoworks.resto-sprite-kit",
+      "developerName": "@kamohacks",
+      "version": "1.8.1",
+      "versionDate": "2026-12-23",
+      "size": 184691051,
+      "minOSVersion": "10.0",
+      "localizedDescription": "Doner Days is a casual cooking game where you run a Turkish kebab shop, taking orders, packing food while it's hot, and serving customers as your menu and traffic grow. This build adds unlimited cash so you can expand and upgrade freely.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17166.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17166-Doner%20Days%20-%20KamoHacks%20%5B1.8.1%5D.ipa",
+      "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-23",
+          "localizedDescription": "Doner Days is a casual cooking game where you run a Turkish kebab shop, taking orders, packing food while it's hot, and serving customers as your…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17166-Doner%20Days%20-%20KamoHacks%20%5B1.8.1%5D.ipa",
+          "size": 184691051,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Doner Days is a casual cooking game where you run a Turkish kebab shop, taking orders, packing food while it's hot, and serving customers as your…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17166.png",
+      "bundleID": "com.mfoworks.resto-sprite-kit",
+      "fullDate": "20261223113926",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Doner Days is a casual cooking game where you run a Turkish kebab shop, taking orders, packing food while it's hot, and serving customers as your…"
+    },
+    {
+      "name": "Vlogger Go Viral",
+      "bundleIdentifier": "br.com.tapps.vloggergoviral",
+      "developerName": "@kamohacks",
+      "version": "2.43.89",
+      "versionDate": "2026-12-23",
+      "size": 126415729,
+      "minOSVersion": "10.0",
+      "localizedDescription": "Vlogger Go Viral is a tycoon game where you build a video channel from scratch, upgrading gear and growing an audience. This build adds an iGameGod overlay with currency freezing and boosting, free in-app purchases, tap and view multipliers, instant video production, unlimited video offers, and game speed control.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17165.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17165-Vlogger%20Go%20Viral%20-%20KamoHacks%20%5B2.43.89%5D.ipa",
+      "versions": [
+        {
+          "version": "2.43.89",
+          "date": "2026-12-23",
+          "localizedDescription": "Vlogger Go Viral is a tycoon game where you build a video channel from scratch, upgrading gear and growing an audience. This build adds an iGameGod…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17165-Vlogger%20Go%20Viral%20-%20KamoHacks%20%5B2.43.89%5D.ipa",
+          "size": 126415729,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Tweaks: iGameGod",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17165.png",
+      "bundleID": "br.com.tapps.vloggergoviral",
+      "fullDate": "20261223113926",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Vlogger Go Viral is a tycoon game where you build a video channel from scratch, upgrading gear and growing an audience. This build adds an iGameGod…"
+    },
+    {
+      "name": "Block Blast!",
+      "bundleIdentifier": "com.blockpuzzle.us.ios",
+      "developerName": "@kamohacks",
+      "version": "7.7.6",
+      "versionDate": "2026-12-23",
+      "size": 118942979,
+      "minOSVersion": "10.0",
+      "localizedDescription": "Block Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score multiplier, and auto win.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17164.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17164-Block%20Blast%21%20-%20KamoHacks%20%5B7.7.6%5D.ipa",
+      "versions": [
+        {
+          "version": "7.7.6",
+          "date": "2026-12-23",
+          "localizedDescription": "Block Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17164-Block%20Blast%21%20-%20KamoHacks%20%5B7.7.6%5D.ipa",
+          "size": 118942979,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Block Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17164.png",
+      "bundleID": "com.blockpuzzle.us.ios",
+      "fullDate": "20261223113926",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Block Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score…"
+    },
+    {
+      "name": "X (NFB 7.5.0)",
       "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "scholars lounge",
+      "developerName": "@ipavault",
       "version": "12.54.1",
       "versionDate": "2026-12-23",
-      "size": 327884374,
+      "size": 300978581,
       "minOSVersion": "15.4",
       "localizedDescription": "A modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features, themes and custom tab bar options. To open the NeoFreeBird settings, hold the Twitter/X icon at the top of the main feed.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93021.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/scholars-lounge/93021-Twitter_12.54.1-NeoFreeBird_7.5.0.ipa",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2095.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2095-X%2012.54.1%20NFB%207.5.0%20%5B@ipavault%5D.ipa",
       "versions": [
         {
           "version": "12.54.1",
           "date": "2026-12-23",
           "localizedDescription": "A modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/scholars-lounge/93021-Twitter_12.54.1-NeoFreeBird_7.5.0.ipa",
-          "size": 327884374,
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2095-X%2012.54.1%20NFB%207.5.0%20%5B@ipavault%5D.ipa",
+          "size": 300978581,
           "minOSVersion": "15.4"
         }
       ],
       "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit",
       "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93021.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2095.png",
       "bundleID": "com.atebits.Tweetie2",
-      "fullDate": "20261223013255",
+      "fullDate": "20261223105357",
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "A modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…"
+    },
+    {
+      "name": "SCRL",
+      "bundleIdentifier": "com.dopedevelopment.Panels",
+      "developerName": "AppTesters IPA Repo",
+      "version": "9.70.1",
+      "versionDate": "2026-12-23",
+      "size": 91395502,
+      "minOSVersion": "16.0",
+      "localizedDescription": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the premium subscription features.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/SCRL_9.70.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "9.70.1",
+          "date": "2026-12-23",
+          "localizedDescription": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/SCRL_9.70.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 91395502,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+      "bundleID": "com.dopedevelopment.Panels",
+      "fullDate": "20261223101544",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the…"
+    },
+    {
+      "name": "Discord",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "@ipavault",
+      "version": "359.1_0.43.0",
+      "versionDate": "2026-12-23",
+      "size": 120122802,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2094.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2094-Discord%20359.1%20%28astral%200.43.0%29%20%5B@ipavault%5D.ipa",
+      "versions": [
+        {
+          "version": "359.1_0.43.0",
+          "date": "2026-12-23",
+          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/ipavault/2094-Discord%20359.1%20%28astral%200.43.0%29%20%5B@ipavault%5D.ipa",
+          "size": 120122802,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Tweaks: astral",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2094.png",
+      "bundleID": "com.hammerandchisel.discord",
+      "fullDate": "20261223101544",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+    },
+    {
+      "name": "Structured",
+      "bundleIdentifier": "com.leomehlig.today",
+      "developerName": "@blatants",
+      "version": "5.0.3",
+      "versionDate": "2026-12-23",
+      "size": 159758550,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks the premium subscription features. It is for TrollStore or jailbroken devices only, so install the App Store version first, then force-install this IPA over it.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14379.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14379-Structured_Daily_Planner_Todo_v5_0_3_Subscription_Unlocked_blatant.ipa",
+      "versions": [
+        {
+          "version": "5.0.3",
+          "date": "2026-12-23",
+          "localizedDescription": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14379-Structured_Daily_Planner_Todo_v5_0_3_Subscription_Unlocked_blatant.ipa",
+          "size": 159758550,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14379.png",
+      "bundleID": "com.leomehlig.today",
+      "fullDate": "20261223101544",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…"
+    },
+    {
+      "name": "INCY",
+      "bundleIdentifier": "llc.itdev.incy",
+      "developerName": "@ipa_dark",
+      "version": "2.8.0",
+      "versionDate": "2026-12-23",
+      "size": 88493895,
+      "minOSVersion": "15.0",
+      "localizedDescription": "INCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in the Russian App Store, so installing it requires a developer certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1921.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/ipa-dark/1921-INCY%20%5Bv2.8.0%5D%28tg@ipa_dark%29.ipa",
+      "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-23",
+          "localizedDescription": "INCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/ipa-dark/1921-INCY%20%5Bv2.8.0%5D%28tg@ipa_dark%29.ipa",
+          "size": 88493895,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "INCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipa-dark/1921.png",
+      "bundleID": "llc.itdev.incy",
+      "fullDate": "20261223101544",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "INCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in…"
+    },
+    {
+      "name": "LINE Camera",
+      "bundleIdentifier": "jp.naver.linecamera",
+      "developerName": "@blatants",
+      "version": "18.7.6",
+      "versionDate": "2026-12-23",
+      "size": 206031306,
+      "minOSVersion": "16.0",
+      "localizedDescription": "LINE Camera is a photo editing and camera app with filters, stickers, and beauty tools. This build has the subscription unlocked, giving you access to the premium features.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14377.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14377-LINE_Camera_Photo_editor_v18_7_6_Subscription_Unlocked_blatant_Patched.ipa",
+      "versions": [
+        {
+          "version": "18.7.6",
+          "date": "2026-12-23",
+          "localizedDescription": "LINE Camera is a photo editing and camera app with filters, stickers, and beauty tools. This build has the subscription unlocked, giving you access…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14377-LINE_Camera_Photo_editor_v18_7_6_Subscription_Unlocked_blatant_Patched.ipa",
+          "size": 206031306,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "LINE Camera is a photo editing and camera app with filters, stickers, and beauty tools. This build has the subscription unlocked, giving you access…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14377.png",
+      "bundleID": "jp.naver.linecamera",
+      "fullDate": "20261223083253",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "LINE Camera is a photo editing and camera app with filters, stickers, and beauty tools. This build has the subscription unlocked, giving you access…"
+    },
+    {
+      "name": "FitnessOnline",
+      "bundleIdentifier": "com.aiti.FitnessOnline",
+      "developerName": "@blatants",
+      "version": "1.35.0",
+      "versionDate": "2026-12-23",
+      "size": 130119635,
+      "minOSVersion": "15.0",
+      "localizedDescription": "FitnessOnline offers full body workout plans with 3D exercise demonstrations and champion-style diet guides for weight loss, muscle gain, or abs. This build has the subscription unlocked, so the paid plans and features are available without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14376.png",
+      "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14376-Fitness_App_Gym_Workout_Plan_v1_35_0_Subscription_Unlocked_blatant.ipa",
+      "versions": [
+        {
+          "version": "1.35.0",
+          "date": "2026-12-23",
+          "localizedDescription": "FitnessOnline offers full body workout plans with 3D exercise demonstrations and champion-style diet guides for weight loss, muscle gain, or abs…",
+          "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14376-Fitness_App_Gym_Workout_Plan_v1_35_0_Subscription_Unlocked_blatant.ipa",
+          "size": 130119635,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "FitnessOnline offers full body workout plans with 3D exercise demonstrations and champion-style diet guides for weight loss, muscle gain, or abs…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14376.png",
+      "bundleID": "com.aiti.FitnessOnline",
+      "fullDate": "20261223083253",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "FitnessOnline offers full body workout plans with 3D exercise demonstrations and champion-style diet guides for weight loss, muscle gain, or abs…"
     },
     {
       "name": "Recon Bolt Revived",
@@ -199,6 +589,696 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "version": "0.7.3",
+      "versionDate": "2026-12-23",
+      "size": 1885247,
+      "minOSVersion": "16.0",
+      "localizedDescription": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears cache and temporary files for a single app. Everything runs on device with no account, analytics, or cloud.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+      "versions": [
+        {
+          "version": "0.7.3",
+          "date": "2026-12-23",
+          "localizedDescription": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+          "size": 1885247,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
+      "bundleID": "mumu.pduola.WQManager",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…"
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "version": "1.4.1",
+      "versionDate": "2026-12-23",
+      "size": 2983702,
+      "minOSVersion": "16.0",
+      "localizedDescription": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2 and later, including iOS 27.x, and runs with no external dependencies.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.1/WQGuard_v1.4.1.ipa",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-23",
+          "localizedDescription": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.1/WQGuard_v1.4.1.ipa",
+          "size": 2983702,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
+      "bundleID": "com.wqguard.app",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…"
+    },
+    {
+      "name": "NusaNX",
+      "bundleIdentifier": "com.nusanx.studio",
+      "developerName": "optimalabsistem",
+      "version": "0.5",
+      "versionDate": "2026-12-23",
+      "size": 12739643,
+      "minOSVersion": "26.0",
+      "localizedDescription": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game code natively with Switch graphics translated to Metal. It requires an M1 iPad or A17 Pro iPhone on iOS/iPadOS 26 or newer.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
+      "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
+      "versions": [
+        {
+          "version": "0.5",
+          "date": "2026-12-23",
+          "localizedDescription": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
+          "size": 12739643,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
+      "bundleID": "com.nusanx.studio",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…"
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "version": "0.4.13",
+      "versionDate": "2026-12-23",
+      "size": 17674596,
+      "minOSVersion": "15.0",
+      "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.4.13",
+          "date": "2026-12-23",
+          "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
+          "size": 17674596,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "bundleID": "dev.margbug.mydouyin.ios",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "version": "1.0.38",
+      "versionDate": "2026-12-23",
+      "size": 55813536,
+      "minOSVersion": "16.0",
+      "localizedDescription": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through plugins, TVBox configs, local novels, and Telegram channel imports, then watch video, read comics, or listen to novels.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.0.38",
+          "date": "2026-12-23",
+          "localizedDescription": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "size": 55813536,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
+      "bundleID": "com.local.STV",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…"
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "deretame",
+      "version": "3.1.5",
+      "versionDate": "2026-12-23",
+      "size": 29619872,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also supports local and cloud favorites for keeping track of what you read.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+      "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-12-23",
+          "localizedDescription": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "size": 29619872,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
+      "bundleID": "com.zephyr.breeze",
+      "fullDate": "20261223132434",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…"
+    },
+    {
+      "name": "APL TV",
+      "bundleIdentifier": "com.knikt.apltv",
+      "developerName": "Knikt",
+      "version": "2.5.2",
+      "versionDate": "2026-12-23",
+      "size": 21600705,
+      "minOSVersion": "16.0",
+      "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
+      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.5.2/apl-tv-ios.ipa",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-23",
+          "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.5.2/apl-tv-ios.ipa",
+          "size": 21600705,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
+      "bundleID": "com.knikt.apltv",
+      "fullDate": "20261223132404",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
+    },
+    {
+      "name": "osu!",
+      "bundleIdentifier": "sh.ppy.osulazer",
+      "developerName": "ppy",
+      "version": "1.0",
+      "versionDate": "2026-12-23",
+      "size": 269844589,
+      "minOSVersion": "15.0",
+      "localizedDescription": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks or modifications documented.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/ppy/osu/6d791db98645502b3a3a5239bcf10f32a138e04a/assets/lazer.png",
+      "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1223.1-lazer/osu.iOS.ipa",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-23",
+          "localizedDescription": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks…",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1223.1-lazer/osu.iOS.ipa",
+          "size": 269844589,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/ppy/osu/6d791db98645502b3a3a5239bcf10f32a138e04a/assets/lazer.png",
+      "bundleID": "sh.ppy.osulazer",
+      "fullDate": "20261223122425",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks…"
+    },
+    {
+      "name": "WaterAir",
+      "bundleIdentifier": "co.airapps.waterreminder",
+      "developerName": "AppTesters IPA Repo",
+      "version": "2026.12.3",
+      "versionDate": "2026-12-23",
+      "size": 70526052,
+      "minOSVersion": "17.0",
+      "localizedDescription": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake. This build unlocks the premium subscription features.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/WaterAir_2026.12.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "2026.12.3",
+          "date": "2026-12-23",
+          "localizedDescription": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/WaterAir_2026.12.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 70526052,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png",
+      "bundleID": "co.airapps.waterreminder",
+      "fullDate": "20261223122425",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake…"
+    },
+    {
+      "name": "Fingrom",
+      "bundleIdentifier": "com.tercad.fingrom",
+      "developerName": "lyskouski",
+      "version": "8.8.1",
+      "versionDate": "2026-12-23",
+      "size": 35445413,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/lyskouski/app-finance/releases/download/v8.8.1/fingrom_iOS.ipa",
+      "versions": [
+        {
+          "version": "8.8.1",
+          "date": "2026-12-23",
+          "localizedDescription": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build.",
+          "downloadURL": "https://github.com/lyskouski/app-finance/releases/download/v8.8.1/fingrom_iOS.ipa",
+          "size": 35445413,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "com.tercad.fingrom",
+      "fullDate": "20261223115427",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build."
+    },
+    {
+      "name": "DictionaryAir",
+      "bundleIdentifier": "co.airapps.dictionary",
+      "developerName": "AppTesters IPA Repo",
+      "version": "2026.12.3",
+      "versionDate": "2026-12-23",
+      "size": 70610700,
+      "minOSVersion": "17.0",
+      "localizedDescription": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium subscription, so ignore the purchase page and restart the app if the subscription doesn't unlock right away.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/DictionaryAir_2026.12.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "2026.12.3",
+          "date": "2026-12-23",
+          "localizedDescription": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/DictionaryAir_2026.12.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 70610700,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
+      "bundleID": "co.airapps.dictionary",
+      "fullDate": "20261223115427",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium…"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "version": "4.9",
+      "versionDate": "2026-12-23",
+      "size": 12758097,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.9/Antunes-4.9.ipa",
+      "versions": [
+        {
+          "version": "4.9",
+          "date": "2026-12-23",
+          "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.9/Antunes-4.9.ipa",
+          "size": 12758097,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "bundleID": "com.antunes.app",
+      "fullDate": "20261223113926",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
+    },
+    {
+      "name": "Bluebox",
+      "bundleIdentifier": "app.bluebox.Bluebox",
+      "developerName": "aloosely",
+      "version": "1.4.1",
+      "versionDate": "2026-12-23",
+      "size": 44374628,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.1/Bluebox-1.4.1.ipa",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-23",
+          "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
+          "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.1/Bluebox-1.4.1.ipa",
+          "size": 44374628,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
+      "bundleID": "app.bluebox.Bluebox",
+      "fullDate": "20261223105357",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files."
+    },
+    {
+      "name": "OneXray",
+      "bundleIdentifier": "net.yuandev.onexray",
+      "developerName": "YuanDevTeam",
+      "version": "26.12.4",
+      "versionDate": "2026-12-23",
+      "size": 93104471,
+      "minOSVersion": "16.0",
+      "localizedDescription": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
+      "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.4/OneXray-ios.ipa",
+      "versions": [
+        {
+          "version": "26.12.4",
+          "date": "2026-12-23",
+          "localizedDescription": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
+          "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.4/OneXray-ios.ipa",
+          "size": 93104471,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
+      "bundleID": "net.yuandev.onexray",
+      "fullDate": "20261223101544",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
+    },
+    {
+      "name": "BiliMusic",
+      "bundleIdentifier": "app.bilimusic.ios",
+      "developerName": "licpp",
+      "version": "0.6.4",
+      "versionDate": "2026-12-23",
+      "size": 14146975,
+      "minOSVersion": "15.0",
+      "localizedDescription": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across devices.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
+      "downloadURL": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.4/BiliMusic_0.6.4_build1-all_iOS_arm64-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.6.4",
+          "date": "2026-12-23",
+          "localizedDescription": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
+          "downloadURL": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.4/BiliMusic_0.6.4_build1-all_iOS_arm64-unsigned.ipa",
+          "size": 14146975,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
+      "bundleID": "app.bilimusic.ios",
+      "fullDate": "20261223101544",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…"
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "version": "1.0.0",
+      "versionDate": "2026-12-23",
+      "size": 111861017,
+      "minOSVersion": "17.4",
+      "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution rendering, fast-forward, slow motion, and customizable controls. This early build is optimized for both iOS and tvOS devices.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798018269/iFly-1.0.0-1798018269.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-23",
+          "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798018269/iFly-1.0.0-1798018269.ipa",
+          "size": 111861017,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
+      "tintColor": "000000",
+      "icon": "https://ifly-emu.com/icon-1024.png",
+      "bundleID": "com.joemattiello.iFly",
+      "fullDate": "20261223101544",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
+    },
+    {
+      "name": "PDFExpert",
+      "bundleIdentifier": "com.readdle.PDFExpert5",
+      "developerName": "AppTesters IPA Repo",
+      "version": "7.26.6",
+      "versionDate": "2026-12-23",
+      "size": 208219078,
+      "minOSVersion": "16.0",
+      "localizedDescription": "PDF Expert is a PDF app for reading, annotating, filling and signing forms, and converting, merging, splitting or compressing documents. This build comes with Premium unlocked.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.PDFExpert5.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PDFExpert_7.26.6_Premium_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "7.26.6",
+          "date": "2026-12-23",
+          "localizedDescription": "PDF Expert is a PDF app for reading, annotating, filling and signing forms, and converting, merging, splitting or compressing documents. This build…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PDFExpert_7.26.6_Premium_@thisismanpreets_apptesters.org.ipa",
+          "size": 208219078,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "PDF Expert is a PDF app for reading, annotating, filling and signing forms, and converting, merging, splitting or compressing documents. This build…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.PDFExpert5.png",
+      "bundleID": "com.readdle.PDFExpert5",
+      "fullDate": "20261223094754",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "PDF Expert is a PDF app for reading, annotating, filling and signing forms, and converting, merging, splitting or compressing documents. This build…"
+    },
+    {
+      "name": "Mojo",
+      "bundleIdentifier": "archery.storify",
+      "developerName": "AppTesters IPA Repo",
+      "version": "1.287.0",
+      "versionDate": "2026-12-23",
+      "size": 183651111,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Mojo is a video editor for making short social clips from templates. This build unlocks the subscription, giving you the full template library and premium editing features without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/archery.storify.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Mojo_1.287.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "1.287.0",
+          "date": "2026-12-23",
+          "localizedDescription": "Mojo is a video editor for making short social clips from templates. This build unlocks the subscription, giving you the full template library and…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Mojo_1.287.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 183651111,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Mojo is a video editor for making short social clips from templates. This build unlocks the subscription, giving you the full template library and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/archery.storify.png",
+      "bundleID": "archery.storify",
+      "fullDate": "20261223091754",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Mojo is a video editor for making short social clips from templates. This build unlocks the subscription, giving you the full template library and…"
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "version": "1.0.0",
+      "versionDate": "2026-12-23",
+      "size": 146677708,
+      "minOSVersion": "17.0",
+      "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation, and Xbox controllers, save states, high-resolution rendering, fast-forward, and custom controls.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1611.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-23",
+          "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1611.ipa",
+          "size": 146677708,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
+      "tintColor": "000000",
+      "icon": "https://icube-emu.com/icon-1024.png",
+      "bundleID": "com.joemattiello.iCube",
+      "fullDate": "20261223090253",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
+    },
+    {
+      "name": "Aether",
+      "bundleIdentifier": "com.liuyu.aether.aether",
+      "developerName": "AetherKiri",
+      "version": "1.2.7",
+      "versionDate": "2026-12-23",
+      "size": 458165477,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/AetherKiri/Aether/releases/download/1.2.7/AetherKiri-1.2.7-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.2.7",
+          "date": "2026-12-23",
+          "localizedDescription": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.",
+          "downloadURL": "https://github.com/AetherKiri/Aether/releases/download/1.2.7/AetherKiri-1.2.7-ios-unsigned.ipa",
+          "size": 458165477,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "bundleID": "com.liuyu.aether.aether",
+      "fullDate": "20261223084754",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash."
+    },
+    {
+      "name": "Plozz",
+      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
+      "developerName": "brandomoore",
+      "version": "2026.12.23",
+      "versionDate": "2026-12-23",
+      "size": 85835349,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
+      "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/081/Plozz-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2026.12.23",
+          "date": "2026-12-23",
+          "localizedDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/081/Plozz-ios-unsigned.ipa",
+          "size": 85835349,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
+      "bundleID": "com.thatcube.Plozz.selfbuild",
+      "fullDate": "20261223074753",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection."
+    },
+    {
+      "name": "RawLab",
+      "bundleIdentifier": "com.example.RawLab",
+      "developerName": "dancancer",
+      "version": "0.18.3",
+      "versionDate": "2026-12-23",
+      "size": 144784246,
+      "minOSVersion": "18.0",
+      "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
+      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.18.3/RawLab-iOS-0.18.3-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.18.3",
+          "date": "2026-12-23",
+          "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
+          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.18.3/RawLab-iOS-0.18.3-unsigned.ipa",
+          "size": 144784246,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
+      "bundleID": "com.example.RawLab",
+      "fullDate": "20261223061753",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
+    },
+    {
+      "name": "BeatBoss",
+      "bundleIdentifier": "com.beatboss.beatboss",
+      "developerName": "TheVolecitor",
+      "version": "2.0.9",
+      "versionDate": "2026-12-23",
+      "size": 25853287,
+      "minOSVersion": "15.0",
+      "localizedDescription": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/TheVolecitor/BeatBoss/9e22f88de8ab286c044977f3f9057a77eaca9a73/assets/icon.png",
+      "downloadURL": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.0.9/BeatBoss-iOS-Unsigned-2.0.9.ipa",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "date": "2026-12-23",
+          "localizedDescription": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
+          "downloadURL": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.0.9/BeatBoss-iOS-Unsigned-2.0.9.ipa",
+          "size": 25853287,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/TheVolecitor/BeatBoss/9e22f88de8ab286c044977f3f9057a77eaca9a73/assets/icon.png",
+      "bundleID": "com.beatboss.beatboss",
+      "fullDate": "20261223061753",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources."
     },
     {
       "name": "RewindBox",
@@ -379,36 +1459,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "StressWatch turns your Apple Watch into a stress monitor, using HRV and health data to track stress, sleep, and habits that feed into a Bio Age…"
-    },
-    {
-      "name": "osu!",
-      "bundleIdentifier": "sh.ppy.osulazer",
-      "developerName": "ppy",
-      "version": "1.0",
-      "versionDate": "2026-12-23",
-      "size": 269848663,
-      "minOSVersion": "15.0",
-      "localizedDescription": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks or modifications documented.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/ppy/osu/6d791db98645502b3a3a5239bcf10f32a138e04a/assets/lazer.png",
-      "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1223.0-tachyon/osu.iOS.ipa",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-23",
-          "localizedDescription": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks…",
-          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1223.0-tachyon/osu.iOS.ipa",
-          "size": 269848663,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/ppy/osu/6d791db98645502b3a3a5239bcf10f32a138e04a/assets/lazer.png",
-      "bundleID": "sh.ppy.osulazer",
-      "fullDate": "20261223041751",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks…"
     },
     {
       "name": "EPIK",
@@ -1671,36 +2721,6 @@
       "versionDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified."
     },
     {
-      "name": "WQGuard",
-      "bundleIdentifier": "com.wqguard.app",
-      "developerName": "Kianuni",
-      "version": "1.4.0",
-      "versionDate": "2026-12-22",
-      "size": 2952060,
-      "minOSVersion": "16.0",
-      "localizedDescription": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2 and later, including iOS 27.x, and runs with no external dependencies.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
-      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
-      "versions": [
-        {
-          "version": "1.4.0",
-          "date": "2026-12-22",
-          "localizedDescription": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…",
-          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
-          "size": 2952060,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
-      "bundleID": "com.wqguard.app",
-      "fullDate": "20261222230252",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…"
-    },
-    {
       "name": "VRCM",
       "bundleIdentifier": "io.github.vrcmteam.vrcm",
       "developerName": "vrcm-team",
@@ -1759,36 +2779,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
-    },
-    {
-      "name": "MyDouyin",
-      "bundleIdentifier": "dev.margbug.mydouyin.ios",
-      "developerName": "margbug01",
-      "version": "0.4.12",
-      "versionDate": "2026-12-22",
-      "size": 17582469,
-      "minOSVersion": "15.0",
-      "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.4.12",
-          "date": "2026-12-22",
-          "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa",
-          "size": 17582469,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "bundleID": "dev.margbug.mydouyin.ios",
-      "fullDate": "20261222230252",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
     },
     {
       "name": "BiliSail",
@@ -2271,66 +3261,6 @@
       "versionDescription": "Enji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese."
     },
     {
-      "name": "APL TV",
-      "bundleIdentifier": "com.knikt.apltv",
-      "developerName": "Knikt",
-      "version": "2.4.9",
-      "versionDate": "2026-12-22",
-      "size": 18160730,
-      "minOSVersion": "16.0",
-      "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
-      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.4.9/apl-tv-ios.ipa",
-      "versions": [
-        {
-          "version": "2.4.9",
-          "date": "2026-12-22",
-          "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.4.9/apl-tv-ios.ipa",
-          "size": 18160730,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
-      "bundleID": "com.knikt.apltv",
-      "fullDate": "20261222182143",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "version": "4.8",
-      "versionDate": "2026-12-22",
-      "size": 12722291,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.8/Antunes-4.8.ipa",
-      "versions": [
-        {
-          "version": "4.8",
-          "date": "2026-12-22",
-          "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.8/Antunes-4.8.ipa",
-          "size": 12722291,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "bundleID": "com.antunes.app",
-      "fullDate": "20261222182143",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
-    },
-    {
       "name": "AliceHub",
       "bundleIdentifier": "io.github.alicehub",
       "developerName": "TomorrowX6",
@@ -2781,36 +3711,6 @@
       "versionDescription": "ProFit is a workout planner that guides you through strength, weight loss, and performance training. This build unlocks the premium subscription, so…"
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "version": "1.0.0",
-      "versionDate": "2026-12-22",
-      "size": 146570543,
-      "minOSVersion": "17.0",
-      "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation, and Xbox controllers, save states, high-resolution rendering, fast-forward, and custom controls.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1576.ipa",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-22",
-          "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1576.ipa",
-          "size": 146570543,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-      "tintColor": "000000",
-      "icon": "https://icube-emu.com/icon-1024.png",
-      "bundleID": "com.joemattiello.iCube",
-      "fullDate": "20261222080046",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
-    },
-    {
       "name": "SimplyDraw",
       "bundleIdentifier": "com.joytunes.Draw",
       "developerName": "AppTesters IPA Repo",
@@ -2839,36 +3739,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you…"
-    },
-    {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "version": "0.7.2",
-      "versionDate": "2026-12-22",
-      "size": 1852373,
-      "minOSVersion": "16.0",
-      "localizedDescription": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears cache and temporary files for a single app. Everything runs on device with no account, analytics, or cloud.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-      "versions": [
-        {
-          "version": "0.7.2",
-          "date": "2026-12-22",
-          "localizedDescription": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-          "size": 1852373,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
-      "bundleID": "mumu.pduola.WQManager",
-      "fullDate": "20261222061544",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…"
     },
     {
       "name": "Swift C001APK",
@@ -3079,36 +3949,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Lyfta is a gym and workout tracker for logging exercises, routines, and progress. This build has the subscription unlocked, so premium features are…"
-    },
-    {
-      "name": "LINECamera",
-      "bundleIdentifier": "jp.naver.linecamera",
-      "developerName": "AppTesters IPA Repo",
-      "version": "18.7.5",
-      "versionDate": "2026-12-22",
-      "size": 206039901,
-      "minOSVersion": "16.0",
-      "localizedDescription": "LINE Camera is a photo editing and camera app with filters, stickers, and beauty tools. This build has the subscription unlocked, giving you access to the premium features.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/LINECamera_18.7.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "18.7.5",
-          "date": "2026-12-22",
-          "localizedDescription": "LINE Camera is a photo editing and camera app with filters, stickers, and beauty tools. This build has the subscription unlocked, giving you access…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/LINECamera_18.7.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 206039901,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "LINE Camera is a photo editing and camera app with filters, stickers, and beauty tools. This build has the subscription unlocked, giving you access…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png",
-      "bundleID": "jp.naver.linecamera",
-      "fullDate": "20261222024545",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "LINE Camera is a photo editing and camera app with filters, stickers, and beauty tools. This build has the subscription unlocked, giving you access…"
     },
     {
       "name": "Mercury",
@@ -3801,36 +4641,6 @@
       "versionDescription": "WPS Office is an all in one productivity suite for editing Word, Excel, and PowerPoint files and working with PDFs, with AI tools for summarizing…"
     },
     {
-      "name": "BeatBoss",
-      "bundleIdentifier": "com.beatboss.beatboss",
-      "developerName": "TheVolecitor",
-      "version": "2.0.8",
-      "versionDate": "2026-12-21",
-      "size": 25853076,
-      "minOSVersion": "15.0",
-      "localizedDescription": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/TheVolecitor/BeatBoss/9e22f88de8ab286c044977f3f9057a77eaca9a73/assets/icon.png",
-      "downloadURL": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.0.8/BeatBoss-iOS-Unsigned-2.0.8.ipa",
-      "versions": [
-        {
-          "version": "2.0.8",
-          "date": "2026-12-21",
-          "localizedDescription": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
-          "downloadURL": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.0.8/BeatBoss-iOS-Unsigned-2.0.8.ipa",
-          "size": 25853076,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/TheVolecitor/BeatBoss/9e22f88de8ab286c044977f3f9057a77eaca9a73/assets/icon.png",
-      "bundleID": "com.beatboss.beatboss",
-      "fullDate": "20261221000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources."
-    },
-    {
       "name": "Voxel",
       "bundleIdentifier": "dev.voxel.game",
       "developerName": "@Voxel_MC_IOS",
@@ -3949,66 +4759,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…"
-    },
-    {
-      "name": "RawLab",
-      "bundleIdentifier": "com.example.RawLab",
-      "developerName": "dancancer",
-      "version": "0.18.1",
-      "versionDate": "2026-12-21",
-      "size": 144459086,
-      "minOSVersion": "18.0",
-      "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
-      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.18.1/RawLab-iOS-0.18.1-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.18.1",
-          "date": "2026-12-21",
-          "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
-          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.18.1/RawLab-iOS-0.18.1-unsigned.ipa",
-          "size": 144459086,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
-      "bundleID": "com.example.RawLab",
-      "fullDate": "20261221000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
-    },
-    {
-      "name": "Plozz",
-      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
-      "developerName": "brandomoore",
-      "version": "2026.12.20",
-      "versionDate": "2026-12-21",
-      "size": 96464014,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
-      "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/080/Plozz-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2026.12.20",
-          "date": "2026-12-21",
-          "localizedDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/080/Plozz-ios-unsigned.ipa",
-          "size": 96464014,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
-      "bundleID": "com.thatcube.Plozz.selfbuild",
-      "fullDate": "20261221000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection."
     },
     {
       "name": "Piko",
@@ -4609,36 +5359,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Endel generates personalized soundscapes designed to help you focus, relax, or sleep, adapting to your time of day and environment. This build has…"
-    },
-    {
-      "name": "SCRL",
-      "bundleIdentifier": "com.dopedevelopment.Panels",
-      "developerName": "AppTesters IPA Repo",
-      "version": "9.70",
-      "versionDate": "2026-12-21",
-      "size": 116115463,
-      "minOSVersion": "16.0",
-      "localizedDescription": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the premium subscription features.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SCRL_9.70_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "9.70",
-          "date": "2026-12-21",
-          "localizedDescription": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SCRL_9.70_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 116115463,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
-      "bundleID": "com.dopedevelopment.Panels",
-      "fullDate": "20261221123137",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the…"
     },
     {
       "name": "ScannerPro",
@@ -5871,36 +6591,6 @@
       "versionDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
     },
     {
-      "name": "Fingrom",
-      "bundleIdentifier": "com.tercad.fingrom",
-      "developerName": "lyskouski",
-      "version": "8.8.0",
-      "versionDate": "2026-12-20",
-      "size": 35445402,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/lyskouski/app-finance/releases/download/v8.8.0/fingrom_iOS.ipa",
-      "versions": [
-        {
-          "version": "8.8.0",
-          "date": "2026-12-20",
-          "localizedDescription": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build.",
-          "downloadURL": "https://github.com/lyskouski/app-finance/releases/download/v8.8.0/fingrom_iOS.ipa",
-          "size": 35445402,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "com.tercad.fingrom",
-      "fullDate": "20261220000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build."
-    },
-    {
       "name": "Cosmos",
       "bundleIdentifier": "dev.clq.Cosmos-Music-Player",
       "developerName": "clquwu",
@@ -5929,66 +6619,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Cosmos is a music player for audio files stored locally on your device or in iCloud Drive. It plays your own library without needing a streaming…"
-    },
-    {
-      "name": "Bluebox",
-      "bundleIdentifier": "app.bluebox.Bluebox",
-      "developerName": "BCYAYAY14",
-      "version": "1.4.0",
-      "versionDate": "2026-12-20",
-      "size": 44364527,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
-      "downloadURL": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.4.0/Bluebox-1.4.0.ipa",
-      "versions": [
-        {
-          "version": "1.4.0",
-          "date": "2026-12-20",
-          "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
-          "downloadURL": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.4.0/Bluebox-1.4.0.ipa",
-          "size": 44364527,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
-      "bundleID": "app.bluebox.Bluebox",
-      "fullDate": "20261220000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files."
-    },
-    {
-      "name": "BiliMusic",
-      "bundleIdentifier": "app.bilimusic.ios",
-      "developerName": "licpp",
-      "version": "0.6.3",
-      "versionDate": "2026-12-20",
-      "size": 14068035,
-      "minOSVersion": "15.0",
-      "localizedDescription": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across devices.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
-      "downloadURL": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.3/BiliMusic_0.6.3_build1-all_iOS_arm64-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.6.3",
-          "date": "2026-12-20",
-          "localizedDescription": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
-          "downloadURL": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.3/BiliMusic_0.6.3_build1-all_iOS_arm64-unsigned.ipa",
-          "size": 14068035,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
-      "bundleID": "app.bilimusic.ios",
-      "fullDate": "20261220000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…"
     },
     {
       "name": "BiliMusic",
@@ -6139,36 +6769,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "CarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It…"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "version": "1.0.37",
-      "versionDate": "2026-12-20",
-      "size": 55802529,
-      "minOSVersion": "16.0",
-      "localizedDescription": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through plugins, TVBox configs, local novels, and Telegram channel imports, then watch video, read comics, or listen to novels.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.0.37",
-          "date": "2026-12-20",
-          "localizedDescription": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-          "size": 55802529,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
-      "bundleID": "com.local.STV",
-      "fullDate": "20261220211812",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…"
     },
     {
       "name": "Facet",
@@ -8511,36 +9111,6 @@
       "versionDescription": "Last Day on Earth: Survival is a zombie apocalypse action game built around base building, crafting and combat in the Wastelands. This build adds…"
     },
     {
-      "name": "Grim Soul",
-      "bundleIdentifier": "fantasy.survival.game.rpg",
-      "developerName": "@kamohacks",
-      "version": "8.8.1",
-      "versionDate": "2026-12-18",
-      "size": 437626271,
-      "minOSVersion": "10.0",
-      "localizedDescription": "Grim Soul is a dark survival RPG set in a cursed, plague-ridden land where you scavenge ruins, craft gear, and fight to stay alive. This build adds the iGameGod overlay, letting you edit and lock game memory, change game speed, and record touches.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17154.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17154-Grim%20Soul%20-%20KamoHacks%20%5B8.8.1%5D.ipa",
-      "versions": [
-        {
-          "version": "8.8.1",
-          "date": "2026-12-18",
-          "localizedDescription": "Grim Soul is a dark survival RPG set in a cursed, plague-ridden land where you scavenge ruins, craft gear, and fight to stay alive. This build adds…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17154-Grim%20Soul%20-%20KamoHacks%20%5B8.8.1%5D.ipa",
-          "size": 437626271,
-          "minOSVersion": "10.0"
-        }
-      ],
-      "subtitle": "Tweaks: iGameGod",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/kamohacks/17154.png",
-      "bundleID": "fantasy.survival.game.rpg",
-      "fullDate": "20261218134406",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Grim Soul is a dark survival RPG set in a cursed, plague-ridden land where you scavenge ruins, craft gear, and fight to stay alive. This build adds…"
-    },
-    {
       "name": "Viastamp",
       "bundleIdentifier": "com.sipidikou.carryon",
       "developerName": "@kamohacks",
@@ -8989,36 +9559,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Onside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider."
-    },
-    {
-      "name": "OneXray",
-      "bundleIdentifier": "net.yuandev.onexray",
-      "developerName": "YuanDevTeam",
-      "version": "26.12.3",
-      "versionDate": "2026-12-18",
-      "size": 92512933,
-      "minOSVersion": "16.0",
-      "localizedDescription": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
-      "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.3/OneXray-ios.ipa",
-      "versions": [
-        {
-          "version": "26.12.3",
-          "date": "2026-12-18",
-          "localizedDescription": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
-          "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.3/OneXray-ios.ipa",
-          "size": 92512933,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
-      "bundleID": "net.yuandev.onexray",
-      "fullDate": "20261218000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
     },
     {
       "name": "Metrolist",
@@ -13221,36 +13761,6 @@
       "versionDescription": "Max is a Russian messaging app that was pulled from the App Store, so this build renames it to Teens and swaps in a different icon for convenience…"
     },
     {
-      "name": "Structured",
-      "bundleIdentifier": "com.leomehlig.today",
-      "developerName": "@blatants",
-      "version": "5.0.2",
-      "versionDate": "2026-12-15",
-      "size": 159269956,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks the premium subscription features. It is for TrollStore or jailbroken devices only, so install the App Store version first, then force-install this IPA over it.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/14188.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14188-Structured_Daily_Planner_Todo_v5_0_2_Subscription_Unlocked_blatant.ipa",
-      "versions": [
-        {
-          "version": "5.0.2",
-          "date": "2026-12-15",
-          "localizedDescription": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14188-Structured_Daily_Planner_Todo_v5_0_2_Subscription_Unlocked_blatant.ipa",
-          "size": 159269956,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/blatants/14188.png",
-      "bundleID": "com.leomehlig.today",
-      "fullDate": "20261215092758",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…"
-    },
-    {
       "name": "Switchboard",
       "bundleIdentifier": "com.garfiec.librechat.ios",
       "developerName": "garfiec",
@@ -13339,36 +13849,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "CrisperWeaver transcribes audio and reads text aloud entirely on your device using local models, so your recordings and documents stay private. No…"
-    },
-    {
-      "name": "Aether",
-      "bundleIdentifier": "com.liuyu.aether.aether",
-      "developerName": "AetherKiri",
-      "version": "1.2.6",
-      "versionDate": "2026-12-15",
-      "size": 455781229,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "downloadURL": "https://github.com/AetherKiri/Aether/releases/download/1.2.6/AetherKiri-1.2.6-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.2.6",
-          "date": "2026-12-15",
-          "localizedDescription": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.",
-          "downloadURL": "https://github.com/AetherKiri/Aether/releases/download/1.2.6/AetherKiri-1.2.6-ios-unsigned.ipa",
-          "size": 455781229,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "bundleID": "com.liuyu.aether.aether",
-      "fullDate": "20261215000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash."
     },
     {
       "name": "RyukSign",
@@ -13519,66 +13999,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Picsart is an all-in-one photo and video editor with AI tools for editing, design, and art creation. This build unlocks the premium subscription…"
-    },
-    {
-      "name": "DictionaryAir",
-      "bundleIdentifier": "co.airapps.dictionary",
-      "developerName": "AppTesters IPA Repo",
-      "version": "2026.12.2",
-      "versionDate": "2026-12-15",
-      "size": 67896372,
-      "minOSVersion": "17.0",
-      "localizedDescription": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium subscription, so ignore the purchase page and restart the app if the subscription doesn't unlock right away.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/DictionaryAir_2026.12.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "2026.12.2",
-          "date": "2026-12-15",
-          "localizedDescription": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/DictionaryAir_2026.12.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 67896372,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
-      "bundleID": "co.airapps.dictionary",
-      "fullDate": "20261215000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium…"
-    },
-    {
-      "name": "WaterAir",
-      "bundleIdentifier": "co.airapps.waterreminder",
-      "developerName": "AppTesters IPA Repo",
-      "version": "2026.12.2",
-      "versionDate": "2026-12-15",
-      "size": 67816344,
-      "minOSVersion": "17.0",
-      "localizedDescription": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake. This build unlocks the premium subscription features.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/WaterAir_2026.12.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "2026.12.2",
-          "date": "2026-12-15",
-          "localizedDescription": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/WaterAir_2026.12.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 67816344,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png",
-      "bundleID": "co.airapps.waterreminder",
-      "fullDate": "20261215000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake…"
     },
     {
       "name": "Sleepzy",
@@ -14181,36 +14601,6 @@
       "versionDescription": "SoundCloud is a music streaming app for discovering and sharing tracks from emerging artists. This build unlocks Go+ features, enables HQ audio…"
     },
     {
-      "name": "Tiny Decisions",
-      "bundleIdentifier": "com.nixwang.decision",
-      "developerName": "@blatants",
-      "version": "26.16",
-      "versionDate": "2026-12-14",
-      "size": 152208588,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build unlocks the subscription, and it requires TrollStore or a jailbreak to install.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/14161.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14161-Tiny_Decisions_Spin_Wheel_v26_16_Subscription_Unlocked_blatant_Patched.ipa",
-      "versions": [
-        {
-          "version": "26.16",
-          "date": "2026-12-14",
-          "localizedDescription": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/blatants/14161-Tiny_Decisions_Spin_Wheel_v26_16_Subscription_Unlocked_blatant_Patched.ipa",
-          "size": 152208588,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/blatants/14161.png",
-      "bundleID": "com.nixwang.decision",
-      "fullDate": "20261214131910",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…"
-    },
-    {
       "name": "The Calculator",
       "bundleIdentifier": "com.itwcalculator.calculatorforipadfree",
       "developerName": "@blatants",
@@ -14781,36 +15171,6 @@
       "versionDescription": "Airclone is a graphical front end for rclone, letting you browse, copy and sync files across a wide range of cloud storage services from one…"
     },
     {
-      "name": "Breeze",
-      "bundleIdentifier": "com.zephyr.breeze",
-      "developerName": "deretame",
-      "version": "3.1.4",
-      "versionDate": "2026-12-14",
-      "size": 29177806,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also supports local and cloud favorites for keeping track of what you read.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
-      "versions": [
-        {
-          "version": "3.1.4",
-          "date": "2026-12-14",
-          "localizedDescription": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
-          "size": 29177806,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
-      "bundleID": "com.zephyr.breeze",
-      "fullDate": "20261214000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…"
-    },
-    {
       "name": "LUTStudio",
       "bundleIdentifier": "com.solveit.lut-studio",
       "developerName": "AppTesters IPA Repo",
@@ -15051,36 +15411,6 @@
       "versionDescription": "AdGuard blocks ads and trackers in Safari, including on YouTube, and adds DNS filtering for extra privacy. This build has the premium subscription…"
     },
     {
-      "name": "PDFExpert",
-      "bundleIdentifier": "com.readdle.PDFExpert5",
-      "developerName": "AppTesters IPA Repo",
-      "version": "7.26.5",
-      "versionDate": "2026-12-14",
-      "size": 208086115,
-      "minOSVersion": "16.0",
-      "localizedDescription": "PDF Expert is a PDF app for reading, annotating, filling and signing forms, and converting, merging, splitting or compressing documents. This build comes with Premium unlocked.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.PDFExpert5.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/PDFExpert_7.26.5_Premium_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "7.26.5",
-          "date": "2026-12-14",
-          "localizedDescription": "PDF Expert is a PDF app for reading, annotating, filling and signing forms, and converting, merging, splitting or compressing documents. This build…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/PDFExpert_7.26.5_Premium_@thisismanpreets_apptesters.org.ipa",
-          "size": 208086115,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "PDF Expert is a PDF app for reading, annotating, filling and signing forms, and converting, merging, splitting or compressing documents. This build…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.PDFExpert5.png",
-      "bundleID": "com.readdle.PDFExpert5",
-      "fullDate": "20261214000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "PDF Expert is a PDF app for reading, annotating, filling and signing forms, and converting, merging, splitting or compressing documents. This build…"
-    },
-    {
       "name": "Pillow",
       "bundleIdentifier": "com.neybox.Pillow",
       "developerName": "AppTesters IPA Repo",
@@ -15199,36 +15529,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Productive is a habit tracker that helps you set personal goals, build routines, and follow your progress over time. This build unlocks the…"
-    },
-    {
-      "name": "FitnessOnline",
-      "bundleIdentifier": "com.aiti.FitnessOnline",
-      "developerName": "AppTesters IPA Repo",
-      "version": "1.34.0",
-      "versionDate": "2026-12-14",
-      "size": 125382624,
-      "minOSVersion": "15.0",
-      "localizedDescription": "FitnessOnline offers full body workout plans with 3D exercise demonstrations and champion-style diet guides for weight loss, muscle gain, or abs. This build has the subscription unlocked, so the paid plans and features are available without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/FitnessOnline_1.34.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "1.34.0",
-          "date": "2026-12-14",
-          "localizedDescription": "FitnessOnline offers full body workout plans with 3D exercise demonstrations and champion-style diet guides for weight loss, muscle gain, or abs…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/FitnessOnline_1.34.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 125382624,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "FitnessOnline offers full body workout plans with 3D exercise demonstrations and champion-style diet guides for weight loss, muscle gain, or abs…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
-      "bundleID": "com.aiti.FitnessOnline",
-      "fullDate": "20261214040212",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "FitnessOnline offers full body workout plans with 3D exercise demonstrations and champion-style diet guides for weight loss, muscle gain, or abs…"
     },
     {
       "name": "Tachimanga",
@@ -15411,36 +15711,6 @@
       "versionDescription": "Time Left is a minimalist countdown app that shows how many days, months, and years you likely have left, with no ads, notifications, or sign-up…"
     },
     {
-      "name": "INCY",
-      "bundleIdentifier": "llc.itdev.incy",
-      "developerName": "@ipa_dark",
-      "version": "2.7.8",
-      "versionDate": "2026-12-13",
-      "size": 87627437,
-      "minOSVersion": "15.0",
-      "localizedDescription": "INCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in the Russian App Store, so installing it requires a developer certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1911.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/ipa-dark/1911-INCY%20%5Bv2.7.8%5D%28tg@ipa_dark%29.ipa",
-      "versions": [
-        {
-          "version": "2.7.8",
-          "date": "2026-12-13",
-          "localizedDescription": "INCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/ipa-dark/1911-INCY%20%5Bv2.7.8%5D%28tg@ipa_dark%29.ipa",
-          "size": 87627437,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "INCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipa-dark/1911.png",
-      "bundleID": "llc.itdev.incy",
-      "fullDate": "20261213124537",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "INCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in…"
-    },
-    {
       "name": "Yana",
       "bundleIdentifier": "com.yana.yanapp",
       "developerName": "@Sa1y0miii",
@@ -15499,36 +15769,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Free Fire is a battle royale shooter where you drop onto an island, scavenge weapons, and fight to be the last player standing. This build is a…"
-    },
-    {
-      "name": "Homescapes ✨",
-      "bundleIdentifier": "com.playrix.gardenscapes-sweethome",
-      "developerName": "@ipa_dark",
-      "version": "9.3.601",
-      "versionDate": "2026-12-13",
-      "size": 192662780,
-      "minOSVersion": "13.0",
-      "localizedDescription": "A match-3 puzzle game where you renovate a grand mansion and fill it with cozy decor. This build adds unlimited moves, lives and boosters, plus a seasonal pass unlock that appears after you tap Buy, exit the pass area and return.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1910.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/ipa-dark/1910-Homescapes%20%20%20%5Bv9.3.601%5D%28tg@ipa_dark%29.ipa",
-      "versions": [
-        {
-          "version": "9.3.601",
-          "date": "2026-12-13",
-          "localizedDescription": "A match-3 puzzle game where you renovate a grand mansion and fill it with cozy decor. This build adds unlimited moves, lives and boosters, plus a…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/ipa-dark/1910-Homescapes%20%20%20%5Bv9.3.601%5D%28tg@ipa_dark%29.ipa",
-          "size": 192662780,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "subtitle": "Tweaks: iGameGod",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipa-dark/1910.png",
-      "bundleID": "com.playrix.gardenscapes-sweethome",
-      "fullDate": "20261213002547",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A match-3 puzzle game where you renovate a grand mansion and fill it with cozy decor. This build adds unlimited moves, lives and boosters, plus a…"
     },
     {
       "name": "OpenStrap Edge",
@@ -15619,36 +15859,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Open Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard…"
-    },
-    {
-      "name": "NusaNX",
-      "bundleIdentifier": "com.nusanx.studio",
-      "developerName": "optimalabsistem",
-      "version": "0.4",
-      "versionDate": "2026-12-13",
-      "size": 12293158,
-      "minOSVersion": "26.0",
-      "localizedDescription": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game code natively with Switch graphics translated to Metal. It requires an M1 iPad or A17 Pro iPhone on iOS/iPadOS 26 or newer.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
-      "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
-      "versions": [
-        {
-          "version": "0.4",
-          "date": "2026-12-13",
-          "localizedDescription": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
-          "size": 12293158,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
-      "bundleID": "com.nusanx.studio",
-      "fullDate": "20261213000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…"
     },
     {
       "name": "Shapr3D",
@@ -19101,36 +19311,6 @@
       "versionDescription": "ByeTunes is a native iOS tool that injects your own music files, including MP3, M4A, FLAC, WAV and Opus, straight into the device's media library…"
     },
     {
-      "name": "Mojo",
-      "bundleIdentifier": "archery.storify",
-      "developerName": "AppTesters IPA Repo",
-      "version": "1.286.0",
-      "versionDate": "2026-12-07",
-      "size": 182570024,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Mojo is a video editor for making short social clips from templates. This build unlocks the subscription, giving you the full template library and premium editing features without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/archery.storify.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Mojo_1.286.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "1.286.0",
-          "date": "2026-12-07",
-          "localizedDescription": "Mojo is a video editor for making short social clips from templates. This build unlocks the subscription, giving you the full template library and…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Mojo_1.286.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 182570024,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Mojo is a video editor for making short social clips from templates. This build unlocks the subscription, giving you the full template library and…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/archery.storify.png",
-      "bundleID": "archery.storify",
-      "fullDate": "20261207155538",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Mojo is a video editor for making short social clips from templates. This build unlocks the subscription, giving you the full template library and…"
-    },
-    {
       "name": "Widgetsmith",
       "bundleIdentifier": "com.crossforward.WidgetSmith",
       "developerName": "AppTesters IPA Repo",
@@ -21589,36 +21769,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "NagramiX is an alternative Telegram client with extra privacy controls for read receipts, online status and activity indicators, plus story hiding…"
-    },
-    {
-      "name": "Bounty",
-      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0297",
-      "developerName": "@kamohacks",
-      "version": "95100",
-      "versionDate": "2026-11-29",
-      "size": 233169849,
-      "minOSVersion": "10.0",
-      "localizedDescription": "One Piece Bounty Rush is a 4v4 real-time battle arena game where you loot treasure as your favorite Straw Hat pirates. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus no skill cooldowns and a move speed multiplier.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17050.png",
-      "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17050-Bounty%20-%20KamoHacks%20%5B95100%5D.ipa",
-      "versions": [
-        {
-          "version": "95100",
-          "date": "2026-11-29",
-          "localizedDescription": "One Piece Bounty Rush is a 4v4 real-time battle arena game where you loot treasure as your favorite Straw Hat pirates. This build adds an iGameGod…",
-          "downloadURL": "https://fastsign.dev/d/obzn6aln/kamohacks/17050-Bounty%20-%20KamoHacks%20%5B95100%5D.ipa",
-          "size": 233169849,
-          "minOSVersion": "10.0"
-        }
-      ],
-      "subtitle": "Tweaks: iGameGod",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/kamohacks/17050.png",
-      "bundleID": "jp.co.bandainamcoent.BNEI0297",
-      "fullDate": "20261129171703",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "One Piece Bounty Rush is a 4v4 real-time battle arena game where you loot treasure as your favorite Straw Hat pirates. This build adds an iGameGod…"
     },
     {
       "name": "Soul Stealer",
@@ -38001,36 +38151,6 @@
       "versionDescription": "Scrcpy Remote lets you control Linux, Windows, or macOS desktops from your iPhone or iPad, with built-in VNC server support for remote work and…"
     },
     {
-      "name": "AIFengYue",
-      "bundleIdentifier": "com.aiporn.aichat",
-      "developerName": "OwO Source",
-      "version": "1.2.8",
-      "versionDate": "2026-09-08",
-      "size": 71675169,
-      "minOSVersion": "16.6",
-      "localizedDescription": "AIFengYue is an AI roleplay and writing app where you build custom characters, set their personality and tone, and chat with them across multiple AI models. It also includes a worldbook system that triggers extra lore and events from keywords.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.aiporn.aichat.png",
-      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/AIFengYue_1.2.8/AIFengYue_1.2.8_Nothing_@repo.owo.network.ipa",
-      "versions": [
-        {
-          "version": "1.2.8",
-          "date": "2026-09-08",
-          "localizedDescription": "AIFengYue is an AI roleplay and writing app where you build custom characters, set their personality and tone, and chat with them across multiple AI…",
-          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/AIFengYue_1.2.8/AIFengYue_1.2.8_Nothing_@repo.owo.network.ipa",
-          "size": 71675169,
-          "minOSVersion": "16.6"
-        }
-      ],
-      "subtitle": "Tweaks: jjjky",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.aiporn.aichat.png",
-      "bundleID": "com.aiporn.aichat",
-      "fullDate": "20260908000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "AIFengYue is an AI roleplay and writing app where you build custom characters, set their personality and tone, and chat with them across multiple AI…"
-    },
-    {
       "name": "VK Video",
       "bundleIdentifier": "com.vk.vkvideo.prod",
       "developerName": "@ipa_dark",
@@ -46369,36 +46489,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Muslim Pro helps you keep a daily prayer routine, read and listen to the Quran, and find the Qibla anywhere. This build adds personalized learning…"
-    },
-    {
-      "name": "BlockBlast",
-      "bundleIdentifier": "com.blockpuzzle.us.ios",
-      "developerName": "AppTesters IPA Repo",
-      "version": "7.1.1",
-      "versionDate": "2026-05-31",
-      "size": 79629885,
-      "minOSVersion": "13.0",
-      "localizedDescription": "Block Blast is a colorful block puzzle game where you place pieces on an 8x8 board and clear rows or columns to score. This build strips out the ads for uninterrupted play.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.blockpuzzle.us.ios.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-05-2026/BlockBlast_7.1.1_noads_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "7.1.1",
-          "date": "2026-05-31",
-          "localizedDescription": "Block Blast is a colorful block puzzle game where you place pieces on an 8x8 board and clear rows or columns to score. This build strips out the ads…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-05-2026/BlockBlast_7.1.1_noads_@thisismanpreets_apptesters.org.ipa",
-          "size": 79629885,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "subtitle": "Tweaks: Adblock, ADsBlocker",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.blockpuzzle.us.ios.png",
-      "bundleID": "com.blockpuzzle.us.ios",
-      "fullDate": "20260531100556",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Block Blast is a colorful block puzzle game where you place pieces on an 8x8 board and clear rows or columns to score. This build strips out the ads…"
     },
     {
       "name": "MagicTiles3",
