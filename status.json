@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T22:53:55.895458+00:00",
+  "updatedAt": "2026-12-24T05:59:13.506485+00:00",
   "appCount": 3431,
   "sources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "name": "Alan's Gigantic Repo",
-      "apps": 16473
+      "apps": 16488
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
@@ -20,7 +20,7 @@
     {
       "url": "https://repos.gabrx.eu.org/cypwn.json",
       "name": "CyPwn IPA Library",
-      "apps": 210
+      "apps": 209
     },
     {
       "url": "https://wuxu1.github.io/wuxu-complete-plus.json",
