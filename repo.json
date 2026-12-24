@@ -23,21 +23,21 @@
       },
       "versions": [
         {
-          "version": "1.3.2",
-          "buildVersion": "16",
+          "version": "1.3.3",
+          "buildVersion": "18",
           "date": "2026-12-24",
-          "localizedDescription": "Fixes uYouEnhanced and some other tweaked apps closing as soon as they open.",
-          "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.3.2-16.ipa",
-          "size": 5408096,
+          "localizedDescription": "Some apps were wrongly refused as encrypted, and some tweaked apps failed the signature check. Both install now. Sources of any size can be added, even with tens of thousands of apps.",
+          "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.3.3-18.ipa",
+          "size": 5328749,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.3.2",
+      "version": "1.3.3",
       "versionDate": "2026-12-24",
-      "versionDescription": "Fixes uYouEnhanced and some other tweaked apps closing as soon as they open.",
-      "size": 5408096,
+      "versionDescription": "Some apps were wrongly refused as encrypted, and some tweaked apps failed the signature check. Both install now. Sources of any size can be added, even with tens of thousands of apps.",
+      "size": 5328749,
       "minOSVersion": "17.0",
-      "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.3.2-16.ipa",
+      "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.3.3-18.ipa",
       "screenshotURLs": [
         "https://fastsign.dev/news/fastsign-app-1-2026-12-v11.jpg",
         "https://fastsign.dev/news/fastsign-app-2-2026-12-v11.jpg",
@@ -109,6 +109,66 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Spotify with Vitrine, which unlocks Premium, blocks ads and gives the app a Liquid Glass look on iOS 26. Clover adds animated shaders to the player…"
+    },
+    {
+      "name": "Apollo",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "scholars lounge",
+      "version": "4.3.0",
+      "versionDate": "2026-12-24",
+      "size": 138390526,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
+      "downloadURL": "https://fastsign.dev/d/amc7h5zs/scholars-lounge/93278-Apollo-Reborn-4.3.0.ipa",
+      "versions": [
+        {
+          "version": "4.3.0",
+          "date": "2026-12-24",
+          "localizedDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
+          "downloadURL": "https://fastsign.dev/d/amc7h5zs/scholars-lounge/93278-Apollo-Reborn-4.3.0.ipa",
+          "size": 138390526,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
+      "bundleID": "com.christianselig.Apollo",
+      "fullDate": "20261224221303",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
+    },
+    {
+      "name": "Astral 0.55.1 (Discord 359.1 App Store) - IPAVault - Patched",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "TubeVault",
+      "version": "359.1_0.55.1",
+      "versionDate": "2026-12-24",
+      "size": 113696438,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20359.1%20%28astral%200.55.1%29%20%5B@ipavault%5D.ipa",
+      "versions": [
+        {
+          "version": "359.1_0.55.1",
+          "date": "2026-12-24",
+          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20359.1%20%28astral%200.55.1%29%20%5B@ipavault%5D.ipa",
+          "size": 113696438,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Tweaks: astral",
+      "tintColor": "000000",
+      "icon": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+      "bundleID": "com.hammerandchisel.discord",
+      "fullDate": "20261224145804",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
     },
     {
       "name": "Slopes",
@@ -231,34 +291,604 @@
       "versionDescription": "An open-world street racing game where you tune cars and race through Sunset City. This build adds an iGameGod overlay with cheat options including…"
     },
     {
-      "name": "Astral 0.49.1 (Discord 359.1 App Store) - IPAVault - Patched",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "TubeVault",
-      "version": "359.1_0.49.1",
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "version": "3.0.1",
       "versionDate": "2026-12-24",
-      "size": 113410077,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20359.1%20%28astral%200.49.1%29%20%5B@ipavault%5D.ipa",
+      "size": 29896885,
+      "minOSVersion": "26.0",
+      "localizedDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI translation, privacy filtering and local reading statistics.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
       "versions": [
         {
-          "version": "359.1_0.49.1",
+          "version": "3.0.1",
           "date": "2026-12-24",
-          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20359.1%20%28astral%200.49.1%29%20%5B@ipavault%5D.ipa",
-          "size": 113410077,
+          "localizedDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
+          "size": 29896885,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+      "bundleID": "com.duke486.pixez.ipad",
+      "fullDate": "20261224224303",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "version": "0.4.15",
+      "versionDate": "2026-12-24",
+      "size": 18209190,
+      "minOSVersion": "15.0",
+      "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.4.15",
+          "date": "2026-12-24",
+          "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
+          "size": 18209190,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "bundleID": "dev.margbug.mydouyin.ios",
+      "fullDate": "20261224224303",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "Will Faust",
+      "version": "0.3.4",
+      "versionDate": "2026-12-24",
+      "size": 426374210,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+      "versions": [
+        {
+          "version": "0.3.4",
+          "date": "2026-12-24",
+          "localizedDescription": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+          "size": 426374210,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
+      "bundleID": "com.willfaust.madeora",
+      "fullDate": "20261224224303",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "version": "2.1",
+      "versionDate": "2026-12-24",
+      "size": 16441690,
+      "minOSVersion": "18.4",
+      "localizedDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and regular iPhones. The IPA is unsigned, so you need to sign it with your own certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-24",
+          "localizedDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
+          "size": 16441690,
+          "minOSVersion": "18.4"
+        }
+      ],
+      "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "bundleID": "me.rrmm.hongguo",
+      "fullDate": "20261224224303",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
+    },
+    {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "公众号少年歌行pro",
+      "version": "1.5.9",
+      "versionDate": "2026-12-24",
+      "size": 3355627,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update monitoring. Download links can be sent straight to LCSign for signing and installing with your own certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.5.9",
+          "date": "2026-12-24",
+          "localizedDescription": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+          "size": 3355627,
           "minOSVersion": "16.0"
         }
       ],
-      "subtitle": "Tweaks: astral",
+      "subtitle": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
       "tintColor": "000000",
-      "icon": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20261224013437",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+      "bundleID": "com.sngx.getipa",
+      "fullDate": "20261224224303",
       "type": 1,
       "screenshotURLs": [],
-      "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+      "versionDescription": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "version": "3.2.0",
+      "versionDate": "2026-12-24",
+      "size": 25280361,
+      "minOSVersion": "26.0",
+      "localizedDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and standard iPhones. The IPA is unsigned, so you need to sign it with your own certificate before installing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-24",
+          "localizedDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+          "size": 25280361,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "bundleID": "me.rrmm.douduo",
+      "fullDate": "20261224224303",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
+    },
+    {
+      "name": "RyukGram (No Plugins, iOS 15)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Ryuk",
+      "version": "460.0.0",
+      "versionDate": "2026-12-24",
+      "size": 341018693,
+      "minOSVersion": "15.0",
+      "localizedDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD downloads, feed filters, ad and suggested content blocking, privacy options, and a private media library, and is backported to run on iOS 15.0 and up.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "downloadURL": "https://source.ryuksign.com/ipas/bacc32d320c774c5f06c.ipa",
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2026-12-24",
+          "localizedDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…",
+          "downloadURL": "https://source.ryuksign.com/ipas/bacc32d320c774c5f06c.ipa",
+          "size": 341018693,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Tweaks: RyukGram, FLEXing",
+      "tintColor": "000000",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "bundleID": "com.burbn.instagram",
+      "fullDate": "20261224224303",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…"
+    },
+    {
+      "name": "CodeNomad",
+      "bundleIdentifier": "ai.neuralnomads.codenomad",
+      "developerName": "NeuralNomadsAI",
+      "version": "2.1.0",
+      "versionDate": "2026-12-24",
+      "size": 39577476,
+      "minOSVersion": "16.0",
+      "localizedDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
+      "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.0/CodeNomad-ios-2.1.0-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-24",
+          "localizedDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
+          "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.0/CodeNomad-ios-2.1.0-unsigned.ipa",
+          "size": 39577476,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
+      "bundleID": "ai.neuralnomads.codenomad",
+      "fullDate": "20261224224236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified."
+    },
+    {
+      "name": "RyukGram (Duplicate, iOS 16)",
+      "bundleIdentifier": "com.ryuk.ryukgram",
+      "developerName": "Ryuk",
+      "version": "460.0.0",
+      "versionDate": "2026-12-24",
+      "size": 338197039,
+      "minOSVersion": "16.0",
+      "localizedDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "downloadURL": "https://source.ryuksign.com/ipas/2616ac539486ba4f9605.ipa",
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2026-12-24",
+          "localizedDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
+          "downloadURL": "https://source.ryuksign.com/ipas/2616ac539486ba4f9605.ipa",
+          "size": 338197039,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Tweaks: FLEXing",
+      "tintColor": "000000",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "bundleID": "com.ryuk.ryukgram",
+      "fullDate": "20261224222804",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once."
+    },
+    {
+      "name": "M3U TV",
+      "bundleIdentifier": "dev.sparkison.tv",
+      "developerName": "m3ue",
+      "version": "1.5.0",
+      "versionDate": "2026-12-24",
+      "size": 30289852,
+      "minOSVersion": "15.0",
+      "localizedDescription": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.5.0/m3u-tv-v1.5.0-ios.ipa",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-24",
+          "localizedDescription": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.",
+          "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.5.0/m3u-tv-v1.5.0-ios.ipa",
+          "size": 30289852,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "dev.sparkison.tv",
+      "fullDate": "20261224222736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad."
+    },
+    {
+      "name": "Flectar Mail",
+      "bundleIdentifier": "com.flectar.mail",
+      "developerName": "flectar",
+      "version": "0.1.0",
+      "versionDate": "2026-12-24",
+      "size": 111280352,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.2/flectar-mail-0.1.0-beta.2-ios-arm64.ipa",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-24",
+          "localizedDescription": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.",
+          "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.2/flectar-mail-0.1.0-beta.2-ios-arm64.ipa",
+          "size": 111280352,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "bundleID": "com.flectar.mail",
+      "fullDate": "20261224204236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place."
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "version": "1.0.0",
+      "versionDate": "2026-12-24",
+      "size": 146765568,
+      "minOSVersion": "17.0",
+      "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation, and Xbox controllers, save states, high-resolution rendering, fast-forward, and custom controls.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1656.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24",
+          "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1656.ipa",
+          "size": 146765568,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
+      "tintColor": "000000",
+      "icon": "https://icube-emu.com/icon-1024.png",
+      "bundleID": "com.joemattiello.iCube",
+      "fullDate": "20261224202803",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
+    },
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "vcmi",
+      "version": "1.8",
+      "versionDate": "2026-12-24",
+      "size": 33501373,
+      "minOSVersion": "12.0",
+      "localizedDescription": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you must copy the files from your own copy of the original game before playing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/vcmi/vcmi/5f7a0bcededbbf955621cc11ca6fbaba3aeb191c/clientapp/ios/Images.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-iOS.ipa",
+      "versions": [
+        {
+          "version": "1.8",
+          "date": "2026-12-24",
+          "localizedDescription": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-iOS.ipa",
+          "size": 33501373,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "subtitle": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/vcmi/vcmi/5f7a0bcededbbf955621cc11ca6fbaba3aeb191c/clientapp/ios/Images.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "eu.vcmi.vcmiclient",
+      "fullDate": "20261224194236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "version": "5.0",
+      "versionDate": "2026-12-24",
+      "size": 12961940,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.0/Antunes-5.0.ipa",
+      "versions": [
+        {
+          "version": "5.0",
+          "date": "2026-12-24",
+          "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.0/Antunes-5.0.ipa",
+          "size": 12961940,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "bundleID": "com.antunes.app",
+      "fullDate": "20261224191236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
+    },
+    {
+      "name": "Fitia",
+      "bundleIdentifier": "com.ulisesolave.Fitia",
+      "developerName": "AppTesters IPA Repo",
+      "version": "25.5.2",
+      "versionDate": "2026-12-24",
+      "size": 124592093,
+      "minOSVersion": "16",
+      "localizedDescription": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features, and sign-in can take up to a minute, so be patient.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Fitia_25.5.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "25.5.2",
+          "date": "2026-12-24",
+          "localizedDescription": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Fitia_25.5.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 124592093,
+          "minOSVersion": "16"
+        }
+      ],
+      "subtitle": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+      "bundleID": "com.ulisesolave.Fitia",
+      "fullDate": "20261224165804",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…"
+    },
+    {
+      "name": "Resonus",
+      "bundleIdentifier": "com.juananzzz.resonus",
+      "developerName": "juananzzz",
+      "version": "0.8.14",
+      "versionDate": "2026-12-24",
+      "size": 24094908,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
+      "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.14/resonus-v0.8.14.ipa",
+      "versions": [
+        {
+          "version": "0.8.14",
+          "date": "2026-12-24",
+          "localizedDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
+          "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.14/resonus-v0.8.14.ipa",
+          "size": 24094908,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
+      "bundleID": "com.juananzzz.resonus",
+      "fullDate": "20261224161236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files."
+    },
+    {
+      "name": "Flux",
+      "bundleIdentifier": "org.omarchy.flux.ios",
+      "developerName": "bjarneo",
+      "version": "0.22.0",
+      "versionDate": "2026-12-24",
+      "size": 10643471,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback, and use the phone's camera from the desktop.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+      "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.22.0/flux-ios-0.22.0.ipa",
+      "versions": [
+        {
+          "version": "0.22.0",
+          "date": "2026-12-24",
+          "localizedDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
+          "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.22.0/flux-ios-0.22.0.ipa",
+          "size": 10643471,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+      "bundleID": "org.omarchy.flux.ios",
+      "fullDate": "20261224155737",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
+    },
+    {
+      "name": "Koloro",
+      "bundleIdentifier": "org.skydomain.foodcamera",
+      "developerName": "AppTesters IPA Repo",
+      "version": "4.6.1",
+      "versionDate": "2026-12-24",
+      "size": 104826105,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the subscription features, so ignore the purchase pages and everything should work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "4.6.1",
+          "date": "2026-12-24",
+          "localizedDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 104826105,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+      "bundleID": "org.skydomain.foodcamera",
+      "fullDate": "20261224154305",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…"
+    },
+    {
+      "name": "Trop",
+      "bundleIdentifier": "com.686udjie.Trop",
+      "developerName": "SwiftyMedia",
+      "version": "0.0.8",
+      "versionDate": "2026-12-24",
+      "size": 40542835,
+      "minOSVersion": "26.0",
+      "localizedDescription": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/SwiftyMedia/Trop/aee71aae3e83ebd0216e0ccef3198453f3b928c3/Trop/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/SwiftyMedia/Trop/releases/download/v0.0.8/Trop.ipa",
+      "versions": [
+        {
+          "version": "0.0.8",
+          "date": "2026-12-24",
+          "localizedDescription": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync.",
+          "downloadURL": "https://github.com/SwiftyMedia/Trop/releases/download/v0.0.8/Trop.ipa",
+          "size": 40542835,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/SwiftyMedia/Trop/aee71aae3e83ebd0216e0ccef3198453f3b928c3/Trop/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "bundleID": "com.686udjie.Trop",
+      "fullDate": "20261224152736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync."
+    },
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "me.ssus.gestaltedit1",
+      "developerName": "frs0n",
+      "version": "3.0.4",
+      "versionDate": "2026-12-24",
+      "size": 6031105,
+      "minOSVersion": "26.0",
+      "localizedDescription": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can revert changes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
+      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-24",
+          "localizedDescription": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+          "size": 6031105,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
+      "bundleID": "me.ssus.gestaltedit1",
+      "fullDate": "20261224145736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…"
     },
     {
       "name": "WQ Files",
@@ -319,36 +949,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "ServerBox is an open source toolbox for monitoring and managing Linux, Unix, and Windows servers from your phone. It combines live metrics, SSH and…"
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "Will Faust",
-      "version": "0.3.3",
-      "versionDate": "2026-12-24",
-      "size": 413401883,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
-      "versions": [
-        {
-          "version": "0.3.3",
-          "date": "2026-12-24",
-          "localizedDescription": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
-          "size": 413401883,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
-      "bundleID": "com.willfaust.madeora",
-      "fullDate": "20261224132910",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
     },
     {
       "name": "Ghost Remote",
@@ -561,36 +1161,6 @@
       "versionDescription": "Drafts is a quick-capture notes app and writing automation tool that turns text into action and sends it to other apps. This build unlocks the…"
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "version": "1.0.0",
-      "versionDate": "2026-12-24",
-      "size": 146765987,
-      "minOSVersion": "17.0",
-      "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation, and Xbox controllers, save states, high-resolution rendering, fast-forward, and custom controls.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1654.ipa",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-24",
-          "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1654.ipa",
-          "size": 146765987,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-      "tintColor": "000000",
-      "icon": "https://icube-emu.com/icon-1024.png",
-      "bundleID": "com.joemattiello.iCube",
-      "fullDate": "20261224121413",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
-    },
-    {
       "name": "DiamondFinder",
       "bundleIdentifier": "com.mcdiamondfinder.app",
       "developerName": "AppTesters IPA Repo",
@@ -654,20 +1224,20 @@
       "name": "APL TV",
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
-      "version": "2.5.8",
+      "version": "2.5.9",
       "versionDate": "2026-12-24",
-      "size": 21776373,
+      "size": 21784263,
       "minOSVersion": "16.0",
       "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
-      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.5.8/apl-tv-ios.ipa",
+      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.5.9/apl-tv-ios.ipa",
       "versions": [
         {
-          "version": "2.5.8",
+          "version": "2.5.9",
           "date": "2026-12-24",
           "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.5.8/apl-tv-ios.ipa",
-          "size": 21776373,
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.5.9/apl-tv-ios.ipa",
+          "size": 21784263,
           "minOSVersion": "16.0"
         }
       ],
@@ -834,20 +1404,20 @@
       "name": "pokerecomp",
       "bundleIdentifier": "io.github.decryptu.pokerecomp",
       "developerName": "Decryptu",
-      "version": "0.1.89",
+      "version": "0.1.90",
       "versionDate": "2026-12-24",
-      "size": 29619899,
+      "size": 29855406,
       "minOSVersion": "15.0",
       "localizedDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own cartridge dump to play.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
-      "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.89/pokerecomp-0.1.89-ios.ipa",
+      "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.90/pokerecomp-0.1.90-ios.ipa",
       "versions": [
         {
-          "version": "0.1.89",
+          "version": "0.1.90",
           "date": "2026-12-24",
           "localizedDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
-          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.89/pokerecomp-0.1.89-ios.ipa",
-          "size": 29619899,
+          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.90/pokerecomp-0.1.90-ios.ipa",
+          "size": 29855406,
           "minOSVersion": "15.0"
         }
       ],
@@ -1191,36 +1761,6 @@
       "versionDescription": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…"
     },
     {
-      "name": "MyDouyin",
-      "bundleIdentifier": "dev.margbug.mydouyin.ios",
-      "developerName": "margbug01",
-      "version": "0.4.14",
-      "versionDate": "2026-12-24",
-      "size": 17778910,
-      "minOSVersion": "15.0",
-      "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.14/mydouyin-ios-0.4.14-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.4.14",
-          "date": "2026-12-24",
-          "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.14/mydouyin-ios-0.4.14-unsigned.ipa",
-          "size": 17778910,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "bundleID": "dev.margbug.mydouyin.ios",
-      "fullDate": "20261224053436",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
-    },
-    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -1309,36 +1849,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "iScreen is a home screen customization app offering widgets, themes, and wallpapers to personalize your phone. This build unlocks the premium…"
-    },
-    {
-      "name": "Instagram (RyukGram)",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Ryuk",
-      "version": "460.0.0",
-      "versionDate": "2026-12-24",
-      "size": 340460049,
-      "minOSVersion": "15.0",
-      "localizedDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous live viewing, and a private media library.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
-      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/bce4ba7f-9b48-424c-bfe9-a9d137dbd60R.ipa",
-      "versions": [
-        {
-          "version": "460.0.0",
-          "date": "2026-12-24",
-          "localizedDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…",
-          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/bce4ba7f-9b48-424c-bfe9-a9d137dbd60R.ipa",
-          "size": 340460049,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: RyukGram",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
-      "bundleID": "com.burbn.instagram",
-      "fullDate": "20261224024937",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…"
     },
     {
       "name": "LEMOFM",
@@ -2121,6 +2631,66 @@
       "versionDescription": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
     },
     {
+      "name": "Bluebox",
+      "bundleIdentifier": "app.bluebox.Bluebox",
+      "developerName": "aloosely",
+      "version": "1.4.1",
+      "versionDate": "2026-12-23",
+      "size": 44374628,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.1/Bluebox-1.4.1.ipa",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-23",
+          "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
+          "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.1/Bluebox-1.4.1.ipa",
+          "size": 44374628,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
+      "bundleID": "app.bluebox.Bluebox",
+      "fullDate": "20261223000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files."
+    },
+    {
+      "name": "AIOStreams",
+      "bundleIdentifier": "io.github.aiostreams-ios.app",
+      "developerName": "aiostreams-ios",
+      "version": "1.5.8",
+      "versionDate": "2026-12-23",
+      "size": 25546408,
+      "minOSVersion": "17.4",
+      "localizedDescription": "AIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos support, trailers, Picture in Picture and downloads. It is not affiliated with AIOStreams or AetherEngine.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/wizaarddlabs/aiostreams-applebuilds/main/AIOStreams/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.8/AIOStreams.ipa",
+      "versions": [
+        {
+          "version": "1.5.8",
+          "date": "2026-12-23",
+          "localizedDescription": "AIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.8/AIOStreams.ipa",
+          "size": 25546408,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "AIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/wizaarddlabs/aiostreams-applebuilds/main/AIOStreams/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "bundleID": "io.github.aiostreams-ios.app",
+      "fullDate": "20261223000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "AIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…"
+    },
+    {
       "name": "Airclone",
       "bundleIdentifier": "com.gigaionllc.airclone",
       "developerName": "GigaionLLC",
@@ -2749,66 +3319,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium…"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "version": "4.9",
-      "versionDate": "2026-12-23",
-      "size": 12758097,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.9/Antunes-4.9.ipa",
-      "versions": [
-        {
-          "version": "4.9",
-          "date": "2026-12-23",
-          "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.9/Antunes-4.9.ipa",
-          "size": 12758097,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "bundleID": "com.antunes.app",
-      "fullDate": "20261223113926",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
-    },
-    {
-      "name": "Bluebox",
-      "bundleIdentifier": "app.bluebox.Bluebox",
-      "developerName": "aloosely",
-      "version": "1.4.1",
-      "versionDate": "2026-12-23",
-      "size": 44374628,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
-      "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.1/Bluebox-1.4.1.ipa",
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2026-12-23",
-          "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
-          "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.1/Bluebox-1.4.1.ipa",
-          "size": 44374628,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
-      "bundleID": "app.bluebox.Bluebox",
-      "fullDate": "20261223105357",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files."
     },
     {
       "name": "OneXray",
@@ -4071,36 +4581,6 @@
       "versionDescription": "GoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…"
     },
     {
-      "name": "CodeNomad",
-      "bundleIdentifier": "ai.neuralnomads.codenomad",
-      "developerName": "NeuralNomadsAI",
-      "version": "2.0.7",
-      "versionDate": "2026-12-22",
-      "size": 38146131,
-      "minOSVersion": "16.0",
-      "localizedDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
-      "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.0.7/CodeNomad-ios-2.0.7-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.0.7",
-          "date": "2026-12-22",
-          "localizedDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
-          "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.0.7/CodeNomad-ios-2.0.7-unsigned.ipa",
-          "size": 38146131,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
-      "bundleID": "ai.neuralnomads.codenomad",
-      "fullDate": "20261222231752",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified."
-    },
-    {
       "name": "VRCM",
       "bundleIdentifier": "io.github.vrcmteam.vrcm",
       "developerName": "vrcm-team",
@@ -4131,36 +4611,6 @@
       "versionDescription": "VRCM is a companion app for VRChat that helps you keep track of your social circles, remember time spent with friends, and jump from shared links to…"
     },
     {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "version": "3.0.0",
-      "versionDate": "2026-12-22",
-      "size": 18336024,
-      "minOSVersion": "26.0",
-      "localizedDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI translation, privacy filtering and local reading statistics.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
-      "versions": [
-        {
-          "version": "3.0.0",
-          "date": "2026-12-22",
-          "localizedDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
-          "size": 18336024,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
-      "bundleID": "com.duke486.pixez.ipad",
-      "fullDate": "20261222230252",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
-    },
-    {
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
@@ -4189,36 +4639,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…"
-    },
-    {
-      "name": "Resonus",
-      "bundleIdentifier": "com.juananzzz.resonus",
-      "developerName": "juananzzz",
-      "version": "0.8.13",
-      "versionDate": "2026-12-22",
-      "size": 22469724,
-      "minOSVersion": "16.4",
-      "localizedDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
-      "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.13/resonus-v0.8.13.ipa",
-      "versions": [
-        {
-          "version": "0.8.13",
-          "date": "2026-12-22",
-          "localizedDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
-          "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.13/resonus-v0.8.13.ipa",
-          "size": 22469724,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
-      "bundleID": "com.juananzzz.resonus",
-      "fullDate": "20261222214753",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files."
     },
     {
       "name": "Kite",
@@ -4491,36 +4911,6 @@
       "versionDescription": "GestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…"
     },
     {
-      "name": "GestaltEdit",
-      "bundleIdentifier": "me.ssus.gestaltedit1",
-      "developerName": "frs0n",
-      "version": "3.0.2",
-      "versionDate": "2026-12-22",
-      "size": 7280455,
-      "minOSVersion": "26.0",
-      "localizedDescription": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can revert changes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
-      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.2/GestaltEdit-v3.0.2-adhoc.ipa",
-      "versions": [
-        {
-          "version": "3.0.2",
-          "date": "2026-12-22",
-          "localizedDescription": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…",
-          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.2/GestaltEdit-v3.0.2-adhoc.ipa",
-          "size": 7280455,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
-      "bundleID": "me.ssus.gestaltedit1",
-      "fullDate": "20261222182143",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…"
-    },
-    {
       "name": "Fila",
       "bundleIdentifier": "wiki.qaq.fila",
       "developerName": "owngoal-dev",
@@ -4639,36 +5029,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "VeneraNext is a cross-platform comic reader built with Flutter that handles local comic files, WebDAV libraries, and third-party online comic…"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "version": "3.1.2",
-      "versionDate": "2026-12-22",
-      "size": 24562638,
-      "minOSVersion": "26.0",
-      "localizedDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and standard iPhones. The IPA is unsigned, so you need to sign it with your own certificate before installing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
-      "versions": [
-        {
-          "version": "3.1.2",
-          "date": "2026-12-22",
-          "localizedDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
-          "size": 24562638,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "bundleID": "me.rrmm.douduo",
-      "fullDate": "20261222134544",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
     },
     {
       "name": "cilicili",
@@ -6201,36 +6561,6 @@
       "versionDescription": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…"
     },
     {
-      "name": "GuoDuo",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "version": "2.0",
-      "versionDate": "2026-12-21",
-      "size": 15618057,
-      "minOSVersion": "18.4",
-      "localizedDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and regular iPhones. The IPA is unsigned, so you need to sign it with your own certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.0",
-          "date": "2026-12-21",
-          "localizedDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
-          "size": 15618057,
-          "minOSVersion": "18.4"
-        }
-      ],
-      "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
-      "bundleID": "me.rrmm.hongguo",
-      "fullDate": "20261221000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
-    },
-    {
       "name": "EmuPC",
       "bundleIdentifier": "io.github.emupc.EmuPC",
       "developerName": "EmuPC",
@@ -7551,36 +7881,6 @@
       "versionDescription": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support."
     },
     {
-      "name": "Flux",
-      "bundleIdentifier": "org.omarchy.flux.ios",
-      "developerName": "bjarneo",
-      "version": "0.21.1",
-      "versionDate": "2026-12-20",
-      "size": 10643473,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback, and use the phone's camera from the desktop.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
-      "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.21.1/flux-ios-0.21.1.ipa",
-      "versions": [
-        {
-          "version": "0.21.1",
-          "date": "2026-12-20",
-          "localizedDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
-          "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.21.1/flux-ios-0.21.1.ipa",
-          "size": 10643473,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
-      "bundleID": "org.omarchy.flux.ios",
-      "fullDate": "20261220000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
-    },
-    {
       "name": "Cosmos",
       "bundleIdentifier": "dev.clq.Cosmos-Music-Player",
       "developerName": "clquwu",
@@ -7911,36 +8211,6 @@
       "versionDescription": "A duplicate WhatsApp build that installs alongside the original, so you can run a second account on the same device. Watusi adds its own tweaks to…"
     },
     {
-      "name": "Getipa",
-      "bundleIdentifier": "com.sngx.getipa",
-      "developerName": "公众号少年歌行pro",
-      "version": "1.5.7",
-      "versionDate": "2026-12-20",
-      "size": 3251108,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update monitoring. Download links can be sent straight to LCSign for signing and installing with your own certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.5.7",
-          "date": "2026-12-20",
-          "localizedDescription": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
-          "size": 3251108,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-      "bundleID": "com.sngx.getipa",
-      "fullDate": "20261220170312",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…"
-    },
-    {
       "name": "BiliFast",
       "bundleIdentifier": "com.kaichuan.bilifast",
       "developerName": "KaiC",
@@ -8119,36 +8389,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Bazaart is an AI photo and video editor for making product shots, marketing graphics, and social media posts without design skills. This build comes…"
-    },
-    {
-      "name": "RyukGram (Duplicate, iOS 15)",
-      "bundleIdentifier": "com.ryuk.ryukgram",
-      "developerName": "Ryuk",
-      "version": "459.1.0",
-      "versionDate": "2026-12-20",
-      "size": 336561125,
-      "minOSVersion": "15.0",
-      "localizedDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-      "downloadURL": "https://source.ryuksign.com/ipas/67a9abdd811d272d520c.ipa",
-      "versions": [
-        {
-          "version": "459.1.0",
-          "date": "2026-12-20",
-          "localizedDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
-          "downloadURL": "https://source.ryuksign.com/ipas/67a9abdd811d272d520c.ipa",
-          "size": 336561125,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: FLEXing",
-      "tintColor": "000000",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-      "bundleID": "com.ryuk.ryukgram",
-      "fullDate": "20261220064131",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once."
     },
     {
       "name": "AdobeExpress",
@@ -10611,36 +10851,6 @@
       "versionDescription": "Coin ID helps you identify and organize coins, a handy guide for anyone getting into numismatics. This build unlocks the subscription features."
     },
     {
-      "name": "Koloro",
-      "bundleIdentifier": "org.skydomain.foodcamera",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.6.0",
-      "versionDate": "2026-12-17",
-      "size": 104722944,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the subscription features, so ignore the purchase pages and everything should work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.6.0",
-          "date": "2026-12-17",
-          "localizedDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 104722944,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
-      "bundleID": "org.skydomain.foodcamera",
-      "fullDate": "20261217204525",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…"
-    },
-    {
       "name": "ProCCD",
       "bundleIdentifier": "com.yengshine.proccd",
       "developerName": "AppTesters IPA Repo",
@@ -10969,36 +11179,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Jerkgram is a Telegram client with expanded features, including ghost mode, viewing and saving deleted messages, message edit history, and bypassing…"
-    },
-    {
-      "name": "Fitia",
-      "bundleIdentifier": "com.ulisesolave.Fitia",
-      "developerName": "AppTesters IPA Repo",
-      "version": "25.5",
-      "versionDate": "2026-12-17",
-      "size": 124003891,
-      "minOSVersion": "16",
-      "localizedDescription": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features, and sign-in can take up to a minute, so be patient.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "25.5",
-          "date": "2026-12-17",
-          "localizedDescription": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 124003891,
-          "minOSVersion": "16"
-        }
-      ],
-      "subtitle": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
-      "bundleID": "com.ulisesolave.Fitia",
-      "fullDate": "20261217000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…"
     },
     {
       "name": "FilmicPro",
@@ -15411,36 +15591,6 @@
       "versionDescription": "Video Music is a simple editor for adding music to your videos and making quick music videos. This build unlocks the premium subscription features…"
     },
     {
-      "name": "Apollo",
-      "bundleIdentifier": "com.christianselig.Apollo",
-      "developerName": "@ipavault",
-      "version": "4.2.1",
-      "versionDate": "2026-12-14",
-      "size": 125751994,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh. Works with a free certificate too.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1872.png",
-      "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/1872-Apollo%20Reborn%204.2.1%20No%20Plugins.ipa",
-      "versions": [
-        {
-          "version": "4.2.1",
-          "date": "2026-12-14",
-          "localizedDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
-          "downloadURL": "https://fastsign.dev/d/amc7h5zs/ipavault/1872-Apollo%20Reborn%204.2.1%20No%20Plugins.ipa",
-          "size": 125751994,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1872.png",
-      "bundleID": "com.christianselig.Apollo",
-      "fullDate": "20261214020749",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
-    },
-    {
       "name": "OSS Weather",
       "bundleIdentifier": "com.akylas.weather",
       "developerName": "ossappscollective",
@@ -17659,36 +17809,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Yet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone."
-    },
-    {
-      "name": "Trop",
-      "bundleIdentifier": "com.686udjie.Trop",
-      "developerName": "SwiftyMedia",
-      "version": "0.0.7",
-      "versionDate": "2026-12-11",
-      "size": 36868899,
-      "minOSVersion": "26.0",
-      "localizedDescription": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/SwiftyMedia/Trop/aee71aae3e83ebd0216e0ccef3198453f3b928c3/Trop/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "downloadURL": "https://github.com/SwiftyMedia/Trop/releases/download/v0.0.7/Trop.ipa",
-      "versions": [
-        {
-          "version": "0.0.7",
-          "date": "2026-12-11",
-          "localizedDescription": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync.",
-          "downloadURL": "https://github.com/SwiftyMedia/Trop/releases/download/v0.0.7/Trop.ipa",
-          "size": 36868899,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/SwiftyMedia/Trop/aee71aae3e83ebd0216e0ccef3198453f3b928c3/Trop/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "bundleID": "com.686udjie.Trop",
-      "fullDate": "20261211000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync."
     },
     {
       "name": "NoScroll",
@@ -20991,36 +21111,6 @@
       "versionDescription": "A third-party Bilibili client built for studying, stripping out the usual feed distractions so you can watch and browse with fewer interruptions…"
     },
     {
-      "name": "Flectar Mail",
-      "bundleIdentifier": "com.flectar.mail",
-      "developerName": "flectar",
-      "version": "0.1.0",
-      "versionDate": "2026-12-03",
-      "size": 50212147,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-03",
-          "localizedDescription": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.",
-          "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
-          "size": 50212147,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "bundleID": "com.flectar.mail",
-      "fullDate": "20261203000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place."
-    },
-    {
       "name": "UHF",
       "bundleIdentifier": "com.nakiostudio.uhf.ios",
       "developerName": "AppTesters IPA Repo",
@@ -21139,36 +21229,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Musike is a music player that streams from YouTube Music's catalogue, with albums, playlists and background audio, and no account required. This…"
-    },
-    {
-      "name": "M3U TV",
-      "bundleIdentifier": "dev.sparkison.tv",
-      "developerName": "m3ue",
-      "version": "1.4.0",
-      "versionDate": "2026-12-02",
-      "size": 30896883,
-      "minOSVersion": "15.0",
-      "localizedDescription": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.4.0/m3u-tv-v1.4.0-ios.ipa",
-      "versions": [
-        {
-          "version": "1.4.0",
-          "date": "2026-12-02",
-          "localizedDescription": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.",
-          "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.4.0/m3u-tv-v1.4.0-ios.ipa",
-          "size": 30896883,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "dev.sparkison.tv",
-      "fullDate": "20261202000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad."
     },
     {
       "name": "Bangumi",
@@ -40369,36 +40429,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "TeamHouse is a triathlon training app that pulls your swims, rides and runs from your watch, breaks down each session and builds your week around…"
-    },
-    {
-      "name": "VCMI",
-      "bundleIdentifier": "eu.vcmi.vcmiclient",
-      "developerName": "vcmi",
-      "version": "1.7.5",
-      "versionDate": "2026-08-15",
-      "size": 28187923,
-      "minOSVersion": "12.0",
-      "localizedDescription": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you must copy the files from your own copy of the original game before playing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/vcmi/vcmi/5f7a0bcededbbf955621cc11ca6fbaba3aeb191c/clientapp/ios/Images.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-iOS.ipa",
-      "versions": [
-        {
-          "version": "1.7.5",
-          "date": "2026-08-15",
-          "localizedDescription": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-iOS.ipa",
-          "size": 28187923,
-          "minOSVersion": "12.0"
-        }
-      ],
-      "subtitle": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/vcmi/vcmi/5f7a0bcededbbf955621cc11ca6fbaba3aeb191c/clientapp/ios/Images.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "eu.vcmi.vcmiclient",
-      "fullDate": "20260815000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…"
     },
     {
       "name": "Applesauce",
