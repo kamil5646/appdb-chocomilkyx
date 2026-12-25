@@ -85,30 +85,720 @@
       "bundleIdentifier": "com.spotify.client",
       "developerName": "TubeVault",
       "version": "9.2.10",
-      "versionDate": "2026-12-24",
-      "size": 157880309,
+      "versionDate": "2026-12-25",
+      "size": 147120848,
       "minOSVersion": "16.1",
-      "localizedDescription": "Spotify with Vitrine, which unlocks Premium, blocks ads and gives the app a Liquid Glass look on iOS 26. Clover adds animated shaders to the player and lyrics. Turn on No ads when it first opens, or find the switches later in the mod's settings. Needs a paid certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "localizedDescription": "Spotify with Vitrine, which unlocks Premium, blocks ads and gives the app a Liquid Glass look on iOS 26. Clover adds animated shaders to the player and lyrics. Turn on No ads when it first opens, or find the switches later in the mod's settings. Works with a free certificate too.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20%28Vitrine%201.0.0-b26%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20%28Vitrine%201.0.0-b27%29%20No%20Plugins.ipa",
       "versions": [
         {
           "version": "9.2.10",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "localizedDescription": "Spotify with Vitrine, which unlocks Premium, blocks ads and gives the app a Liquid Glass look on iOS 26. Clover adds animated shaders to the player…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20%28Vitrine%201.0.0-b26%29%20%5B@ipavault%5D.ipa",
-          "size": 157880309,
+          "downloadURL": "https://repo.ballermc.com/tubevault/Spotify%209.2.10%20%28Vitrine%201.0.0-b27%29%20No%20Plugins.ipa",
+          "size": 147120848,
           "minOSVersion": "16.1"
         }
       ],
-      "subtitle": "Best pick. Vitrine 1.0.0 Beta 26",
+      "subtitle": "Best pick. Vitrine 1.0.0 Beta 27",
       "tintColor": "000000",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "bundleID": "com.spotify.client",
-      "fullDate": "20261224004939",
+      "fullDate": "20261225125803",
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Spotify with Vitrine, which unlocks Premium, blocks ads and gives the app a Liquid Glass look on iOS 26. Clover adds animated shaders to the player…"
+    },
+    {
+      "name": "Astral 0.64.0 (Discord 359.1 App Store) - IPAVault - Patched",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "TubeVault",
+      "version": "359.1_0.64.0",
+      "versionDate": "2026-12-25",
+      "size": 113969099,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20359.1%20%28astral%200.64.0%29%20%5B@ipavault%5D.ipa",
+      "versions": [
+        {
+          "version": "359.1_0.64.0",
+          "date": "2026-12-25",
+          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20359.1%20%28astral%200.64.0%29%20%5B@ipavault%5D.ipa",
+          "size": 113969099,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Tweaks: astral",
+      "tintColor": "000000",
+      "icon": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+      "bundleID": "com.hammerandchisel.discord",
+      "fullDate": "20261225125803",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+    },
+    {
+      "name": "Apollo",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "scholars lounge",
+      "version": "4.3.0",
+      "versionDate": "2026-12-24",
+      "size": 138390526,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh. Needs a paid certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
+      "downloadURL": "https://fastsign.dev/d/q9k2v85w/scholars-lounge/93278-Apollo-Reborn-4.3.0.ipa",
+      "versions": [
+        {
+          "version": "4.3.0",
+          "date": "2026-12-24",
+          "localizedDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
+          "downloadURL": "https://fastsign.dev/d/q9k2v85w/scholars-lounge/93278-Apollo-Reborn-4.3.0.ipa",
+          "size": 138390526,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
+      "bundleID": "com.christianselig.Apollo",
+      "fullDate": "20261224221303",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
+    },
+    {
+      "name": "Instagram (RyukGram 2.2.0)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "@ipavault",
+      "version": "460.0.0",
+      "versionDate": "2026-12-25",
+      "size": 415584043,
+      "minOSVersion": "15.0",
+      "localizedDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous live viewing, and a private media library. Needs a paid certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2134.png",
+      "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2134-RyukGram%202.2.0%20%28IG%20460.0.0%29%20%5B@ipavault%5D.ipa",
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2026-12-25",
+          "localizedDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…",
+          "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2134-RyukGram%202.2.0%20%28IG%20460.0.0%29%20%5B@ipavault%5D.ipa",
+          "size": 415584043,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Tweaks: RyukGram",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2134.png",
+      "bundleID": "com.burbn.instagram",
+      "fullDate": "20261225072802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…"
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "version": "0.1.29",
+      "versionDate": "2026-12-25",
+      "size": 33499879,
+      "minOSVersion": "15.0",
+      "localizedDescription": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech and RSS. It ships with no sources or online library, so you need to import your own book sources.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.1.29",
+          "date": "2026-12-25",
+          "localizedDescription": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
+          "size": 33499879,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+      "bundleID": "com.epiboly.legado",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…"
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "version": "3.4.2",
+      "versionDate": "2026-12-25",
+      "size": 5762227,
+      "minOSVersion": "16.0",
+      "localizedDescription": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files, clipboard, notifications, sound, camera and remote control over Wi-Fi, USB or Bluetooth. The TwinDesk desktop app is required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
+      "versions": [
+        {
+          "version": "3.4.2",
+          "date": "2026-12-25",
+          "localizedDescription": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
+          "size": 5762227,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
+      "bundleID": "com.twindesk.ios",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…"
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "version": "0.4.17",
+      "versionDate": "2026-12-25",
+      "size": 18383348,
+      "minOSVersion": "15.0",
+      "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.4.17",
+          "date": "2026-12-25",
+          "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
+          "size": 18383348,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "bundleID": "dev.margbug.mydouyin.ios",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "org.moviepilot.app",
+      "developerName": "jxxghp",
+      "version": "2.1.6",
+      "versionDate": "2026-12-25",
+      "size": 31145590,
+      "minOSVersion": "16.0",
+      "localizedDescription": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend pages, dialogs, and plugins. It adds Liquid Glass on iOS 26+, swipe-back, long-press card menus, and background state restore.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.1.6",
+          "date": "2026-12-25",
+          "localizedDescription": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
+          "size": 31145590,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
+      "bundleID": "org.moviepilot.app",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…"
+    },
+    {
+      "name": "MD3Music",
+      "bundleIdentifier": "com.md3music.md3music",
+      "developerName": "EPXiaohua",
+      "version": "6.4.1",
+      "versionDate": "2026-12-25",
+      "size": 59313371,
+      "minOSVersion": "15.0",
+      "localizedDescription": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers Material 3 and Apple Music style player pages, word-by-word lyrics, and several audio output options.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
+      "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1+56/MD3Music-3D-unsigned.ipa",
+      "versions": [
+        {
+          "version": "6.4.1",
+          "date": "2026-12-25",
+          "localizedDescription": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…",
+          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1+56/MD3Music-3D-unsigned.ipa",
+          "size": 59313371,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
+      "bundleID": "com.md3music.md3music",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…"
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "version": "2.2",
+      "versionDate": "2026-12-25",
+      "size": 16519079,
+      "minOSVersion": "18.4",
+      "localizedDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and regular iPhones. The IPA is unsigned, so you need to sign it with your own certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-25",
+          "localizedDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+          "size": 16519079,
+          "minOSVersion": "18.4"
+        }
+      ],
+      "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "bundleID": "me.rrmm.hongguo",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
+    },
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "developerName": "OwnGoal Studio",
+      "version": "1.7.5",
+      "versionDate": "2026-12-25",
+      "size": 7137097,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-474/GhostRemote-1.7.5-474.ipa",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-12-25",
+          "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-474/GhostRemote-1.7.5-474.ipa",
+          "size": 7137097,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "bundleID": "wiki.qaq.GhostRemote",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
+    },
+    {
+      "name": "DSMgr",
+      "bundleIdentifier": "com.iky.dsmgr",
+      "developerName": "kuroyukihime0",
+      "version": "1.8.10",
+      "versionDate": "2026-12-25",
+      "size": 16631154,
+      "minOSVersion": "15.0",
+      "localizedDescription": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology Photos, Docker containers, downloads, storage, packages and virtual machines into one app, plus a built-in AI assistant for operations.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
+      "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.10/DSMgr-1.8.10.ipa",
+      "versions": [
+        {
+          "version": "1.8.10",
+          "date": "2026-12-25",
+          "localizedDescription": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.10/DSMgr-1.8.10.ipa",
+          "size": 16631154,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
+      "bundleID": "com.iky.dsmgr",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "version": "3.3.0",
+      "versionDate": "2026-12-25",
+      "size": 25364557,
+      "minOSVersion": "26.0",
+      "localizedDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and standard iPhones. The IPA is unsigned, so you need to sign it with your own certificate before installing.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-25",
+          "localizedDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+          "size": 25364557,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "bundleID": "me.rrmm.douduo",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "version": "1.3.0",
+      "versionDate": "2026-12-25",
+      "size": 7427485,
+      "minOSVersion": "16.0",
+      "localizedDescription": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on your local network. The browser receiver supports touch input back to the iPhone.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.3.0/CarWithin-1.3.0-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-25",
+          "localizedDescription": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.3.0/CarWithin-1.3.0-unsigned.ipa",
+          "size": 7427485,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
+      "bundleID": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "fullDate": "20261225132802",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…"
+    },
+    {
+      "name": "ReadAware",
+      "bundleIdentifier": "com.readaware.app",
+      "developerName": "ahpxex",
+      "version": "0.7.2",
+      "versionDate": "2026-12-25",
+      "size": 18397705,
+      "minOSVersion": "16.0",
+      "localizedDescription": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/ahpxex/read-aware/646fd4c6babbe6c10c2aef8ddb6a4d042c75dbf8/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.2/ReadAware-ios-arm64.ipa",
+      "versions": [
+        {
+          "version": "0.7.2",
+          "date": "2026-12-25",
+          "localizedDescription": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.2/ReadAware-ios-arm64.ipa",
+          "size": 18397705,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/ahpxex/read-aware/646fd4c6babbe6c10c2aef8ddb6a4d042c75dbf8/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "bundleID": "com.readaware.app",
+      "fullDate": "20261225132736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in."
+    },
+    {
+      "name": "Bluebox",
+      "bundleIdentifier": "app.bluebox.Bluebox",
+      "developerName": "aloosely",
+      "version": "1.4.2",
+      "versionDate": "2026-12-25",
+      "size": 44404803,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.2/Bluebox-1.4.2.ipa",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-25",
+          "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
+          "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.2/Bluebox-1.4.2.ipa",
+          "size": 44404803,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
+      "bundleID": "app.bluebox.Bluebox",
+      "fullDate": "20261225131236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files."
+    },
+    {
+      "name": "S5LBox",
+      "bundleIdentifier": "com.j0shua.S5LBox",
+      "developerName": "j0shua-SYSON",
+      "version": "1.2.0",
+      "versionDate": "2026-12-25",
+      "size": 20065497,
+      "minOSVersion": "13.0",
+      "localizedDescription": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/j0shua-SYSON/S5LBox/df6f4a751da1fe99cd1ddc4729850f62b7068117/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.2.0/S5LBox.ipa",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-25",
+          "localizedDescription": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
+          "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.2.0/S5LBox.ipa",
+          "size": 20065497,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "subtitle": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/j0shua-SYSON/S5LBox/df6f4a751da1fe99cd1ddc4729850f62b7068117/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "bundleID": "com.j0shua.S5LBox",
+      "fullDate": "20261225124236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device."
+    },
+    {
+      "name": "NoScroll",
+      "bundleIdentifier": "com.publikhq.noscroll",
+      "developerName": "Blueturboguy07",
+      "version": "0.1.9",
+      "versionDate": "2026-12-25",
+      "size": 515276,
+      "minOSVersion": "17.0",
+      "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.9/NoScroll-0.1.9.ipa",
+      "versions": [
+        {
+          "version": "0.1.9",
+          "date": "2026-12-25",
+          "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+          "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.9/NoScroll-0.1.9.ipa",
+          "size": 515276,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "bundleID": "com.publikhq.noscroll",
+      "fullDate": "20261225122736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
+    },
+    {
+      "name": "pokerecomp",
+      "bundleIdentifier": "io.github.decryptu.pokerecomp",
+      "developerName": "Decryptu",
+      "version": "0.1.91",
+      "versionDate": "2026-12-25",
+      "size": 29874353,
+      "minOSVersion": "15.0",
+      "localizedDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own cartridge dump to play.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
+      "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.91/pokerecomp-0.1.91-ios.ipa",
+      "versions": [
+        {
+          "version": "0.1.91",
+          "date": "2026-12-25",
+          "localizedDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
+          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.91/pokerecomp-0.1.91-ios.ipa",
+          "size": 29874353,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
+      "bundleID": "io.github.decryptu.pokerecomp",
+      "fullDate": "20261225114236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…"
+    },
+    {
+      "name": "RawLab",
+      "bundleIdentifier": "com.example.RawLab",
+      "developerName": "dancancer",
+      "version": "0.18.5",
+      "versionDate": "2026-12-25",
+      "size": 144791815,
+      "minOSVersion": "18.0",
+      "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
+      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.18.5/RawLab-iOS-0.18.5-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.18.5",
+          "date": "2026-12-25",
+          "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
+          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.18.5/RawLab-iOS-0.18.5-unsigned.ipa",
+          "size": 144791815,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
+      "bundleID": "com.example.RawLab",
+      "fullDate": "20261225112736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
+    },
+    {
+      "name": "TubeHaus",
+      "bundleIdentifier": "io.github.biolend83.tubehaus",
+      "developerName": "biolend83",
+      "version": "3.1.0",
+      "versionDate": "2026-12-25",
+      "size": 27213149,
+      "minOSVersion": "16.0",
+      "localizedDescription": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your device or sync to your own server.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/biolend83/tubehaus/fb5f5c77fc169259deed488634e334353c898375/web/y/icon-512.png",
+      "downloadURL": "https://github.com/biolend83/tubehaus/releases/download/app-v3.1.0/TubeHaus-3.1.0-ipad.ipa",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-25",
+          "localizedDescription": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
+          "downloadURL": "https://github.com/biolend83/tubehaus/releases/download/app-v3.1.0/TubeHaus-3.1.0-ipad.ipa",
+          "size": 27213149,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/biolend83/tubehaus/fb5f5c77fc169259deed488634e334353c898375/web/y/icon-512.png",
+      "bundleID": "io.github.biolend83.tubehaus",
+      "fullDate": "20261225111236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…"
+    },
+    {
+      "name": "Nightjar",
+      "bundleIdentifier": "io.github.ramazankara.nightjar.ios",
+      "developerName": "RamazanKara",
+      "version": "8.1.3",
+      "versionDate": "2026-12-25",
+      "size": 23748294,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
+      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.3/nightjar-ios-8.1.3-arm64.ipa",
+      "versions": [
+        {
+          "version": "8.1.3",
+          "date": "2026-12-25",
+          "localizedDescription": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.3/nightjar-ios-8.1.3-arm64.ipa",
+          "size": 23748294,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
+      "bundleID": "io.github.ramazankara.nightjar.ios",
+      "fullDate": "20261225105736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad."
+    },
+    {
+      "name": "OpenUU",
+      "bundleIdentifier": "ren.onekb.openuu",
+      "developerName": "onekb",
+      "version": "0.13.0",
+      "versionDate": "2026-12-25",
+      "size": 13211631,
+      "minOSVersion": "17.0",
+      "localizedDescription": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/5ac2f5870c4c13fdc0ce875ff92eb3889014fb3b/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0/OpenUU-v0.13.0-iOS-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.13.0",
+          "date": "2026-12-25",
+          "localizedDescription": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
+          "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0/OpenUU-v0.13.0-iOS-unsigned.ipa",
+          "size": 13211631,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/onekb/OpenUU/5ac2f5870c4c13fdc0ce875ff92eb3889014fb3b/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "bundleID": "ren.onekb.openuu",
+      "fullDate": "20261225102736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad."
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "version": "1.0.0",
+      "versionDate": "2026-12-25",
+      "size": 111593091,
+      "minOSVersion": "17.4",
+      "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution rendering, fast-forward, slow motion, and customizable controls. This early build is optimized for both iOS and tvOS devices.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798191072/iFly-1.0.0-1798191072.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798191072/iFly-1.0.0-1798191072.ipa",
+          "size": 111593091,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
+      "tintColor": "000000",
+      "icon": "https://ifly-emu.com/icon-1024.png",
+      "bundleID": "com.joemattiello.iFly",
+      "fullDate": "20261225101302",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
     },
     {
       "name": "iCube",
@@ -116,18 +806,18 @@
       "developerName": "Provenance Emu",
       "version": "1.0.0",
       "versionDate": "2026-12-25",
-      "size": 146265123,
+      "size": 145848648,
       "minOSVersion": "17.0",
       "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation, and Xbox controllers, save states, high-resolution rendering, fast-forward, and custom controls.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://icube-emu.com/icon-1024.png",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1663.ipa",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1671.ipa",
       "versions": [
         {
           "version": "1.0.0",
           "date": "2026-12-25",
           "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1663.ipa",
-          "size": 146265123,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1671.ipa",
+          "size": 145848648,
           "minOSVersion": "17.0"
         }
       ],
@@ -135,10 +825,220 @@
       "tintColor": "000000",
       "icon": "https://icube-emu.com/icon-1024.png",
       "bundleID": "com.joemattiello.iCube",
-      "fullDate": "20261225052804",
+      "fullDate": "20261225095804",
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
+    },
+    {
+      "name": "NextTodo",
+      "bundleIdentifier": "cn.juniexd.nexttodo",
+      "developerName": "JunieXD",
+      "version": "1.5.1342",
+      "versionDate": "2026-12-25",
+      "size": 12901093,
+      "minOSVersion": "16.4",
+      "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and supports Chinese and English.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.5.1342/NextTodo-ios.ipa",
+      "versions": [
+        {
+          "version": "1.5.1342",
+          "date": "2026-12-25",
+          "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
+          "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.5.1342/NextTodo-ios.ipa",
+          "size": 12901093,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "bundleID": "cn.juniexd.nexttodo",
+      "fullDate": "20261225094237",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…"
+    },
+    {
+      "name": "DtdSounds",
+      "bundleIdentifier": "com.dtd.aroundu",
+      "developerName": "AppTesters IPA Repo",
+      "version": "2.7",
+      "versionDate": "2026-12-25",
+      "size": 189528596,
+      "minOSVersion": "18.0",
+      "localizedDescription": "DtdSounds is a focus and productivity app that combines background sounds with timers so you can work from one place instead of juggling multiple devices and ad-filled websites. This build has the subscription unlocked, giving you the premium features without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/DtdSounds_2.7_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-25",
+          "localizedDescription": "DtdSounds is a focus and productivity app that combines background sounds with timers so you can work from one place instead of juggling multiple…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/DtdSounds_2.7_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 189528596,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "DtdSounds is a focus and productivity app that combines background sounds with timers so you can work from one place instead of juggling multiple…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
+      "bundleID": "com.dtd.aroundu",
+      "fullDate": "20261225092803",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "DtdSounds is a focus and productivity app that combines background sounds with timers so you can work from one place instead of juggling multiple…"
+    },
+    {
+      "name": "SimplyDraw",
+      "bundleIdentifier": "com.joytunes.Draw",
+      "developerName": "AppTesters IPA Repo",
+      "version": "1.35.0",
+      "versionDate": "2026-12-25",
+      "size": 104958107,
+      "minOSVersion": "15.2",
+      "localizedDescription": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you will need to log in with your account and restart the app once for it to activate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/SimplyDraw_1.35.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "1.35.0",
+          "date": "2026-12-25",
+          "localizedDescription": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/SimplyDraw_1.35.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 104958107,
+          "minOSVersion": "15.2"
+        }
+      ],
+      "subtitle": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "bundleID": "com.joytunes.Draw",
+      "fullDate": "20261225092803",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you…"
+    },
+    {
+      "name": "Wallcraft",
+      "bundleIdentifier": "com.wallpaperscraft.wallpapers",
+      "developerName": "AppTesters IPA Repo",
+      "version": "3.45",
+      "versionDate": "2026-12-25",
+      "size": 130061827,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Wallcraft is a wallpaper app offering HD and 4K backgrounds, including parallax-fit and Live Wallpapers, with new additions daily. This build unlocks Pro features and suppresses the in-app review prompt.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Wallcraft_3.45_Pro_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "3.45",
+          "date": "2026-12-25",
+          "localizedDescription": "Wallcraft is a wallpaper app offering HD and 4K backgrounds, including parallax-fit and Live Wallpapers, with new additions daily. This build…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Wallcraft_3.45_Pro_@thisismanpreets_apptesters.org.ipa",
+          "size": 130061827,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Tweaks: StopReviewPopup",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png",
+      "bundleID": "com.wallpaperscraft.wallpapers",
+      "fullDate": "20261225092803",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Wallcraft is a wallpaper app offering HD and 4K backgrounds, including parallax-fit and Live Wallpapers, with new additions daily. This build…"
+    },
+    {
+      "name": "AliceHub",
+      "bundleIdentifier": "io.github.alicehub",
+      "developerName": "TomorrowX6",
+      "version": "0.1.1707",
+      "versionDate": "2026-12-25",
+      "size": 33757934,
+      "minOSVersion": "15.0",
+      "localizedDescription": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/TomorrowX6/AliceHub/e42737695ce818ec5787e55a52dd5aba42164556/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/ebf81a4/AliceHub-ebf81a4-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.1.1707",
+          "date": "2026-12-25",
+          "localizedDescription": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.",
+          "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/ebf81a4/AliceHub-ebf81a4-ios-unsigned.ipa",
+          "size": 33757934,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/TomorrowX6/AliceHub/e42737695ce818ec5787e55a52dd5aba42164556/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "bundleID": "io.github.alicehub",
+      "fullDate": "20261225064236",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support."
+    },
+    {
+      "name": "PokeMMO",
+      "bundleIdentifier": "eu.pokemmo.client",
+      "developerName": "PokeMMO",
+      "version": "36321",
+      "versionDate": "2026-12-25",
+      "size": 138245026,
+      "minOSVersion": "15.0",
+      "localizedDescription": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android, iOS, Mac, and Linux.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
+      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
+      "versions": [
+        {
+          "version": "36321",
+          "date": "2026-12-25",
+          "localizedDescription": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
+          "size": 138245026,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
+      "tintColor": "000000",
+      "icon": "https://pokemmo.com/build/images/altstore.f5930b35.png",
+      "bundleID": "eu.pokemmo.client",
+      "fullDate": "20261225061304",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…"
+    },
+    {
+      "name": "DPIP",
+      "bundleIdentifier": "com.exptech.dpip.dpip",
+      "developerName": "ExpTechTW",
+      "version": "26.5.0",
+      "versionDate": "2026-12-25",
+      "size": 52760669,
+      "minOSVersion": "15.0",
+      "localizedDescription": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other hazard alerts from several official sources into one place.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/ExpTechTW/DPIP/c8403e90e98c502a90aac313742ec5615b4e8122/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52d/DPIP-26w52d.ipa",
+      "versions": [
+        {
+          "version": "26.5.0",
+          "date": "2026-12-25",
+          "localizedDescription": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…",
+          "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52d/DPIP-26w52d.ipa",
+          "size": 52760669,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/ExpTechTW/DPIP/c8403e90e98c502a90aac313742ec5615b4e8122/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "com.exptech.dpip.dpip",
+      "fullDate": "20261225055736",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…"
     },
     {
       "name": "Orca",
@@ -201,36 +1101,6 @@
       "versionDescription": "MiniWatts is an iPhone battery and charging monitor that uses Apple's private APIs to show the charger's real wattage, how much reaches the cell…"
     },
     {
-      "name": "Ghost Remote",
-      "bundleIdentifier": "wiki.qaq.GhostRemote",
-      "developerName": "OwnGoal Studio",
-      "version": "1.7.5",
-      "versionDate": "2026-12-25",
-      "size": 7195514,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-468/GhostRemote-1.7.5-468.ipa",
-      "versions": [
-        {
-          "version": "1.7.5",
-          "date": "2026-12-25",
-          "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-468/GhostRemote-1.7.5-468.ipa",
-          "size": 7195514,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
-      "bundleID": "wiki.qaq.GhostRemote",
-      "fullDate": "20261225051302",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
-    },
-    {
       "name": "Airclone",
       "bundleIdentifier": "com.gigaionllc.airclone",
       "developerName": "GigaionLLC",
@@ -291,34 +1161,64 @@
       "versionDescription": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…"
     },
     {
-      "name": "Discord (Astral 0.63.0)",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "astral-app",
-      "version": "361.0_0.63.0",
-      "versionDate": "2026-12-25",
-      "size": 107038791,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.63.0/astral-0.63.0.ipa",
+      "name": "YouTube Music (YTMACE 0.2.1)",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "@ipavault",
+      "version": "9.51.1",
+      "versionDate": "2026-12-23",
+      "size": 115154881,
+      "minOSVersion": "17.0",
+      "localizedDescription": "YouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share. Needs a paid certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2110.png",
+      "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
       "versions": [
         {
-          "version": "361.0_0.63.0",
-          "date": "2026-12-25",
-          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.63.0/astral-0.63.0.ipa",
-          "size": 107038791,
-          "minOSVersion": "18.0"
+          "version": "9.51.1",
+          "date": "2026-12-23",
+          "localizedDescription": "YouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…",
+          "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
+          "size": 115154881,
+          "minOSVersion": "17.0"
         }
       ],
-      "subtitle": "Tweaks: astral",
+      "subtitle": "Tweaks: PathRedirect, YTMACE",
       "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-      "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20261225002736",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2110.png",
+      "bundleID": "com.google.ios.youtubemusic",
+      "fullDate": "20261223224412",
       "type": 1,
       "screenshotURLs": [],
-      "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+      "versionDescription": "YouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…"
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "nekohasekai",
+      "version": "0.1.0",
+      "versionDate": "2026-11-13",
+      "size": 65666672,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services. It also exposes an MCP-compatible API for driving and debugging swiplets from your computer.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-13",
+          "localizedDescription": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 65666672,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "bundleID": "io.nekohasekai.swipt",
+      "fullDate": "20261113181648",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…"
     },
     {
       "name": "Redo TV",
@@ -349,36 +1249,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Redo TV is a streaming app for watching live TV channels and on-demand content. This build has ads removed."
-    },
-    {
-      "name": "Apollo",
-      "bundleIdentifier": "com.christianselig.Apollo",
-      "developerName": "scholars lounge",
-      "version": "4.3.0",
-      "versionDate": "2026-12-24",
-      "size": 138390526,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
-      "downloadURL": "https://fastsign.dev/d/q9k2v85w/scholars-lounge/93278-Apollo-Reborn-4.3.0.ipa",
-      "versions": [
-        {
-          "version": "4.3.0",
-          "date": "2026-12-24",
-          "localizedDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
-          "downloadURL": "https://fastsign.dev/d/q9k2v85w/scholars-lounge/93278-Apollo-Reborn-4.3.0.ipa",
-          "size": 138390526,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
-      "bundleID": "com.christianselig.Apollo",
-      "fullDate": "20261224221303",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
     },
     {
       "name": "Slopes",
@@ -499,6 +1369,36 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "An open-world street racing game where you tune cars and race through Sunset City. This build adds an iGameGod overlay with cheat options including…"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "version": "2.7.0",
+      "versionDate": "2026-12-24",
+      "size": 13499342,
+      "minOSVersion": "17.4",
+      "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-24",
+          "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+          "size": 13499342,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "bundleID": "com.frizzlem.sideinstaller",
+      "fullDate": "20261224000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…"
     },
     {
       "name": "RyukSign",
@@ -651,66 +1551,6 @@
       "versionDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
     },
     {
-      "name": "MyDouyin",
-      "bundleIdentifier": "dev.margbug.mydouyin.ios",
-      "developerName": "margbug01",
-      "version": "0.4.15",
-      "versionDate": "2026-12-24",
-      "size": 18209190,
-      "minOSVersion": "15.0",
-      "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.4.15",
-          "date": "2026-12-24",
-          "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
-          "size": 18209190,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "bundleID": "dev.margbug.mydouyin.ios",
-      "fullDate": "20261224224303",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
-    },
-    {
-      "name": "GuoDuo",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "version": "2.1",
-      "versionDate": "2026-12-24",
-      "size": 16441690,
-      "minOSVersion": "18.4",
-      "localizedDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and regular iPhones. The IPA is unsigned, so you need to sign it with your own certificate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.1",
-          "date": "2026-12-24",
-          "localizedDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-          "size": 16441690,
-          "minOSVersion": "18.4"
-        }
-      ],
-      "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
-      "bundleID": "me.rrmm.hongguo",
-      "fullDate": "20261224224303",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
-    },
-    {
       "name": "Getipa",
       "bundleIdentifier": "com.sngx.getipa",
       "developerName": "公众号少年歌行pro",
@@ -739,66 +1579,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "version": "3.2.0",
-      "versionDate": "2026-12-24",
-      "size": 25280361,
-      "minOSVersion": "26.0",
-      "localizedDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and standard iPhones. The IPA is unsigned, so you need to sign it with your own certificate before installing.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
-      "versions": [
-        {
-          "version": "3.2.0",
-          "date": "2026-12-24",
-          "localizedDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
-          "size": 25280361,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "bundleID": "me.rrmm.douduo",
-      "fullDate": "20261224224303",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
-    },
-    {
-      "name": "RyukGram (No Plugins, iOS 15)",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Ryuk",
-      "version": "460.0.0",
-      "versionDate": "2026-12-24",
-      "size": 341018693,
-      "minOSVersion": "15.0",
-      "localizedDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD downloads, feed filters, ad and suggested content blocking, privacy options, and a private media library, and is backported to run on iOS 15.0 and up.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-      "downloadURL": "https://source.ryuksign.com/ipas/bacc32d320c774c5f06c.ipa",
-      "versions": [
-        {
-          "version": "460.0.0",
-          "date": "2026-12-24",
-          "localizedDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…",
-          "downloadURL": "https://source.ryuksign.com/ipas/bacc32d320c774c5f06c.ipa",
-          "size": 341018693,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: RyukGram, FLEXing",
-      "tintColor": "000000",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-      "bundleID": "com.burbn.instagram",
-      "fullDate": "20261224224303",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…"
     },
     {
       "name": "CodeNomad",
@@ -1221,36 +2001,6 @@
       "versionDescription": "Erosion is a MobileGestalt toolbox for iOS and iPadOS, letting you inspect and modify system configuration values. This Simplified Chinese build…"
     },
     {
-      "name": "DSMgr",
-      "bundleIdentifier": "com.iky.dsmgr",
-      "developerName": "kuroyukihime0",
-      "version": "1.8.8",
-      "versionDate": "2026-12-24",
-      "size": 16610864,
-      "minOSVersion": "15.0",
-      "localizedDescription": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology Photos, Docker containers, downloads, storage, packages and virtual machines into one app, plus a built-in AI assistant for operations.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
-      "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.8/DSMgr-1.8.8.ipa",
-      "versions": [
-        {
-          "version": "1.8.8",
-          "date": "2026-12-24",
-          "localizedDescription": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…",
-          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.8/DSMgr-1.8.8.ipa",
-          "size": 16610864,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
-      "bundleID": "com.iky.dsmgr",
-      "fullDate": "20261224132910",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…"
-    },
-    {
       "name": "CoolapkDesktop",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
@@ -1309,36 +2059,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
-    },
-    {
-      "name": "iFly",
-      "bundleIdentifier": "com.joemattiello.iFly",
-      "developerName": "Provenance Emu",
-      "version": "1.0.0",
-      "versionDate": "2026-12-24",
-      "size": 112094613,
-      "minOSVersion": "17.4",
-      "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution rendering, fast-forward, slow motion, and customizable controls. This early build is optimized for both iOS and tvOS devices.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798113958/iFly-1.0.0-1798113958.ipa",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-24",
-          "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798113958/iFly-1.0.0-1798113958.ipa",
-          "size": 112094613,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
-      "tintColor": "000000",
-      "icon": "https://ifly-emu.com/icon-1024.png",
-      "bundleID": "com.joemattiello.iFly",
-      "fullDate": "20261224124411",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
     },
     {
       "name": "Drafts",
@@ -1491,66 +2211,6 @@
       "versionDescription": "Duet turns your iPad or iPhone into an extra display for your Mac or PC. This build has the subscription unlocked, so the premium display features…"
     },
     {
-      "name": "Nightjar",
-      "bundleIdentifier": "io.github.ramazankara.nightjar.ios",
-      "developerName": "RamazanKara",
-      "version": "8.1.2",
-      "versionDate": "2026-12-24",
-      "size": 23724838,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
-      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.2/nightjar-ios-8.1.2-arm64.ipa",
-      "versions": [
-        {
-          "version": "8.1.2",
-          "date": "2026-12-24",
-          "localizedDescription": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.2/nightjar-ios-8.1.2-arm64.ipa",
-          "size": 23724838,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
-      "bundleID": "io.github.ramazankara.nightjar.ios",
-      "fullDate": "20261224110409",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad."
-    },
-    {
-      "name": "NextTodo",
-      "bundleIdentifier": "cn.juniexd.nexttodo",
-      "developerName": "JunieXD",
-      "version": "1.4.1304",
-      "versionDate": "2026-12-24",
-      "size": 12873300,
-      "minOSVersion": "16.4",
-      "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and supports Chinese and English.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
-      "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.4.1304/NextTodo-ios.ipa",
-      "versions": [
-        {
-          "version": "1.4.1304",
-          "date": "2026-12-24",
-          "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
-          "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.4.1304/NextTodo-ios.ipa",
-          "size": 12873300,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
-      "bundleID": "cn.juniexd.nexttodo",
-      "fullDate": "20261224104910",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…"
-    },
-    {
       "name": "Inpreview",
       "bundleIdentifier": "instapreview",
       "developerName": "AppTesters IPA Repo",
@@ -1609,36 +2269,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Gentler Streak is a fitness and wellbeing companion that turns your Apple Watch and Health data into clear daily guidance on when to move, push, or…"
-    },
-    {
-      "name": "pokerecomp",
-      "bundleIdentifier": "io.github.decryptu.pokerecomp",
-      "developerName": "Decryptu",
-      "version": "0.1.90",
-      "versionDate": "2026-12-24",
-      "size": 29855406,
-      "minOSVersion": "15.0",
-      "localizedDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own cartridge dump to play.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
-      "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.90/pokerecomp-0.1.90-ios.ipa",
-      "versions": [
-        {
-          "version": "0.1.90",
-          "date": "2026-12-24",
-          "localizedDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
-          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.90/pokerecomp-0.1.90-ios.ipa",
-          "size": 29855406,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
-      "bundleID": "io.github.decryptu.pokerecomp",
-      "fullDate": "20261224091909",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…"
     },
     {
       "name": "IPA Watch",
@@ -1731,36 +2361,6 @@
       "versionDescription": "SpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus."
     },
     {
-      "name": "AliceHub",
-      "bundleIdentifier": "io.github.alicehub",
-      "developerName": "TomorrowX6",
-      "version": "0.1.1684",
-      "versionDate": "2026-12-24",
-      "size": 33144657,
-      "minOSVersion": "15.0",
-      "localizedDescription": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/TomorrowX6/AliceHub/e42737695ce818ec5787e55a52dd5aba42164556/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/0b191ff/AliceHub-0b191ff-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.1.1684",
-          "date": "2026-12-24",
-          "localizedDescription": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.",
-          "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/0b191ff/AliceHub-0b191ff-ios-unsigned.ipa",
-          "size": 33144657,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/TomorrowX6/AliceHub/e42737695ce818ec5787e55a52dd5aba42164556/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "bundleID": "io.github.alicehub",
-      "fullDate": "20261224064910",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support."
-    },
-    {
       "name": "Crsel",
       "bundleIdentifier": "com.frameoneapps.Crsel",
       "developerName": "AppTesters IPA Repo",
@@ -1789,96 +2389,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build comes with Pro unlocked, so the…"
-    },
-    {
-      "name": "RawLab",
-      "bundleIdentifier": "com.example.RawLab",
-      "developerName": "dancancer",
-      "version": "0.18.4",
-      "versionDate": "2026-12-24",
-      "size": 144784978,
-      "minOSVersion": "18.0",
-      "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
-      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.18.4/RawLab-iOS-0.18.4-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.18.4",
-          "date": "2026-12-24",
-          "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
-          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.18.4/RawLab-iOS-0.18.4-unsigned.ipa",
-          "size": 144784978,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
-      "bundleID": "com.example.RawLab",
-      "fullDate": "20261224061910",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
-    },
-    {
-      "name": "小浣熊阅读",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "version": "0.1.27",
-      "versionDate": "2026-12-24",
-      "size": 32342148,
-      "minOSVersion": "15.0",
-      "localizedDescription": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech and RSS. It ships with no sources or online library, so you need to import your own book sources.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.1.27",
-          "date": "2026-12-24",
-          "localizedDescription": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
-          "size": 32342148,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
-      "bundleID": "com.epiboly.legado",
-      "fullDate": "20261224053436",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…"
-    },
-    {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "Inuka Asith",
-      "version": "3.4.1",
-      "versionDate": "2026-12-24",
-      "size": 5707205,
-      "minOSVersion": "16.0",
-      "localizedDescription": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files, clipboard, notifications, sound, camera and remote control over Wi-Fi, USB or Bluetooth. The TwinDesk desktop app is required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-      "versions": [
-        {
-          "version": "3.4.1",
-          "date": "2026-12-24",
-          "localizedDescription": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-          "size": 5707205,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
-      "bundleID": "com.twindesk.ios",
-      "fullDate": "20261224053436",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…"
     },
     {
       "name": "Tsumiru",
@@ -2149,36 +2659,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "A community-built engine for running Plants vs. Zombies, but it ships without the game's assets. You need to supply the data files from your own…"
-    },
-    {
-      "name": "MaxMusic (1.4) - iOS 15+ Support",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "TubeVault",
-      "version": "8.21.3",
-      "versionDate": "2026-12-23",
-      "size": 90295312,
-      "minOSVersion": "15.0",
-      "localizedDescription": "A modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock skipping.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.4_8.21.3.ipa",
-      "versions": [
-        {
-          "version": "8.21.3",
-          "date": "2026-12-23",
-          "localizedDescription": "A modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.4_8.21.3.ipa",
-          "size": 90295312,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: YTMusicUltimate",
-      "tintColor": "000000",
-      "icon": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "bundleID": "com.google.ios.youtubemusic",
-      "fullDate": "20261223234413",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock…"
     },
     {
       "name": "ShutEye",
@@ -2841,36 +3321,6 @@
       "versionDescription": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
     },
     {
-      "name": "Bluebox",
-      "bundleIdentifier": "app.bluebox.Bluebox",
-      "developerName": "aloosely",
-      "version": "1.4.1",
-      "versionDate": "2026-12-23",
-      "size": 44374628,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
-      "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.1/Bluebox-1.4.1.ipa",
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2026-12-23",
-          "localizedDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
-          "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.1/Bluebox-1.4.1.ipa",
-          "size": 44374628,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
-      "bundleID": "app.bluebox.Bluebox",
-      "fullDate": "20261223000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files."
-    },
-    {
       "name": "AIOStreams",
       "bundleIdentifier": "io.github.aiostreams-ios.app",
       "developerName": "aiostreams-ios",
@@ -3019,36 +3469,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Reynard is a browser app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading."
-    },
-    {
-      "name": "DPIP",
-      "bundleIdentifier": "com.exptech.dpip.dpip",
-      "developerName": "ExpTechTW",
-      "version": "26.5.0",
-      "versionDate": "2026-12-23",
-      "size": 52731765,
-      "minOSVersion": "15.0",
-      "localizedDescription": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other hazard alerts from several official sources into one place.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/ExpTechTW/DPIP/c8403e90e98c502a90aac313742ec5615b4e8122/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52c/DPIP-26w52c.ipa",
-      "versions": [
-        {
-          "version": "26.5.0",
-          "date": "2026-12-23",
-          "localizedDescription": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…",
-          "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52c/DPIP-26w52c.ipa",
-          "size": 52731765,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/ExpTechTW/DPIP/c8403e90e98c502a90aac313742ec5615b4e8122/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "com.exptech.dpip.dpip",
-      "fullDate": "20261223181501",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…"
     },
     {
       "name": "Audion",
@@ -5421,36 +5841,6 @@
       "versionDescription": "ProFit is a workout planner that guides you through strength, weight loss, and performance training. This build unlocks the premium subscription, so…"
     },
     {
-      "name": "SimplyDraw",
-      "bundleIdentifier": "com.joytunes.Draw",
-      "developerName": "AppTesters IPA Repo",
-      "version": "1.33.0",
-      "versionDate": "2026-12-22",
-      "size": 71495692,
-      "minOSVersion": "15.2",
-      "localizedDescription": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you will need to log in with your account and restart the app once for it to activate.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/SimplyDraw_1.33.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "1.33.0",
-          "date": "2026-12-22",
-          "localizedDescription": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/SimplyDraw_1.33.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 71495692,
-          "minOSVersion": "15.2"
-        }
-      ],
-      "subtitle": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
-      "bundleID": "com.joytunes.Draw",
-      "fullDate": "20261222080046",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "SimplyDraw teaches you to draw pencil sketches on paper through guided lessons and practice exercises. This build unlocks the subscription, and you…"
-    },
-    {
       "name": "Swift C001APK",
       "bundleIdentifier": "app.asxw.s001.ios",
       "developerName": "AsrielXuwu",
@@ -5509,36 +5899,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Pixiv-SwiftUI is a third-party Pixiv client built with SwiftUI for iOS, iPadOS and macOS, covering illustration, manga and novel recommendations…"
-    },
-    {
-      "name": "MoviePilot",
-      "bundleIdentifier": "org.moviepilot.app",
-      "developerName": "jxxghp",
-      "version": "2.1.5",
-      "versionDate": "2026-12-22",
-      "size": 31067285,
-      "minOSVersion": "16.0",
-      "localizedDescription": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend pages, dialogs, and plugins. It adds Liquid Glass on iOS 26+, swipe-back, long-press card menus, and background state restore.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.1.5",
-          "date": "2026-12-22",
-          "localizedDescription": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa",
-          "size": 31067285,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
-      "bundleID": "org.moviepilot.app",
-      "fullDate": "20261222061544",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…"
     },
     {
       "name": "LiquidGlassHelper",
@@ -6321,6 +6681,36 @@
       "versionDescription": "Voxel is a native Minecraft Java Edition client for iOS built on Rust with Metal graphics, running without JIT or a jailbreak. It supports two game…"
     },
     {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzle.sideinstaller",
+      "developerName": "FrizzleM",
+      "version": "2.6.0",
+      "versionDate": "2026-12-21",
+      "size": 13030842,
+      "minOSVersion": "17.4",
+      "localizedDescription": "SideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it won't help on older firmware.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-21",
+          "localizedDescription": "SideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+          "size": 13030842,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "SideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
+      "bundleID": "com.frizzle.sideinstaller",
+      "fullDate": "20261221000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "SideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…"
+    },
+    {
       "name": "Simple Live",
       "bundleIdentifier": "com.xycz.simple-live",
       "developerName": "June6699",
@@ -6351,36 +6741,6 @@
       "versionDescription": "Simple Live is an open source live streaming aggregator that pulls streams and chat from Huya, Douyu, Bilibili, Douyin and Kuaishou, plus built-in…"
     },
     {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "version": "2.6.0",
-      "versionDate": "2026-12-20",
-      "size": 13030842,
-      "minOSVersion": "17.4",
-      "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "versions": [
-        {
-          "version": "2.6.0",
-          "date": "2026-12-20",
-          "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-          "size": 13030842,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "subtitle": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "bundleID": "com.frizzlem.sideinstaller",
-      "fullDate": "20261220000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…"
-    },
-    {
       "name": "Piko",
       "bundleIdentifier": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
@@ -6409,36 +6769,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Piko is a third-party client for the PikPak cloud drive, letting you browse your files, play videos, and manage transfers from your iPhone."
-    },
-    {
-      "name": "OpenUU",
-      "bundleIdentifier": "ren.onekb.openuu",
-      "developerName": "onekb",
-      "version": "0.12.5",
-      "versionDate": "2026-12-21",
-      "size": 13091455,
-      "minOSVersion": "17.0",
-      "localizedDescription": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/5ac2f5870c4c13fdc0ce875ff92eb3889014fb3b/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.12.5/OpenUU-v0.12.5-iOS-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.12.5",
-          "date": "2026-12-21",
-          "localizedDescription": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
-          "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.12.5/OpenUU-v0.12.5-iOS-unsigned.ipa",
-          "size": 13091455,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/onekb/OpenUU/5ac2f5870c4c13fdc0ce875ff92eb3889014fb3b/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "bundleID": "ren.onekb.openuu",
-      "fullDate": "20261221000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad."
     },
     {
       "name": "Jellify",
@@ -7311,36 +7641,6 @@
       "versionDescription": "Flightradar24 turns your iPhone or iPad into a live flight tracker, showing planes moving in real time on a detailed map, and you can point your…"
     },
     {
-      "name": "CarWithin",
-      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "developerName": "xmz28",
-      "version": "1.2.2",
-      "versionDate": "2026-12-21",
-      "size": 7233955,
-      "minOSVersion": "16.0",
-      "localizedDescription": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on your local network. The browser receiver supports touch input back to the iPhone.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.2.2",
-          "date": "2026-12-21",
-          "localizedDescription": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
-          "size": 7233955,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
-      "bundleID": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "fullDate": "20261221044627",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…"
-    },
-    {
       "name": "NightSky",
       "bundleIdentifier": "com.icandiapps.nightsky",
       "developerName": "AppTesters IPA Repo",
@@ -7791,36 +8091,6 @@
       "versionDescription": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone."
     },
     {
-      "name": "TubeHaus",
-      "bundleIdentifier": "io.github.biolend83.tubehaus",
-      "developerName": "biolend83",
-      "version": "3.0.1",
-      "versionDate": "2026-12-20",
-      "size": 26369738,
-      "minOSVersion": "16.0",
-      "localizedDescription": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your device or sync to your own server.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/biolend83/tubehaus/fb5f5c77fc169259deed488634e334353c898375/web/y/icon-512.png",
-      "downloadURL": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.1/TubeHaus-3.0.1-ipad.ipa",
-      "versions": [
-        {
-          "version": "3.0.1",
-          "date": "2026-12-20",
-          "localizedDescription": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
-          "downloadURL": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.1/TubeHaus-3.0.1-ipad.ipa",
-          "size": 26369738,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/biolend83/tubehaus/fb5f5c77fc169259deed488634e334353c898375/web/y/icon-512.png",
-      "bundleID": "io.github.biolend83.tubehaus",
-      "fullDate": "20261220000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…"
-    },
-    {
       "name": "Tieba Frosted",
       "bundleIdentifier": "dev.local.tiebaFrosted",
       "developerName": "ashshay",
@@ -7909,36 +8179,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Ship of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern…"
-    },
-    {
-      "name": "ReadAware",
-      "bundleIdentifier": "com.readaware.app",
-      "developerName": "ahpxex",
-      "version": "0.7.1",
-      "versionDate": "2026-12-20",
-      "size": 17743024,
-      "minOSVersion": "16.0",
-      "localizedDescription": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/ahpxex/read-aware/646fd4c6babbe6c10c2aef8ddb6a4d042c75dbf8/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
-      "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.1/ReadAware-ios-arm64.ipa",
-      "versions": [
-        {
-          "version": "0.7.1",
-          "date": "2026-12-20",
-          "localizedDescription": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.",
-          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.1/ReadAware-ios-arm64.ipa",
-          "size": 17743024,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/ahpxex/read-aware/646fd4c6babbe6c10c2aef8ddb6a4d042c75dbf8/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
-      "bundleID": "com.readaware.app",
-      "fullDate": "20261220000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in."
     },
     {
       "name": "PiPixiv",
@@ -10519,6 +10759,36 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "MD Widgets lets you design live wallpapers and custom widgets that blend with your home and lock screen. This patched build unlocks the Pro…"
+    },
+    {
+      "name": "Luma Music",
+      "bundleIdentifier": "com.kyumin.Music.Luma",
+      "developerName": "Kyumin",
+      "version": "1.0",
+      "versionDate": "2026-12-18",
+      "size": 16043440,
+      "minOSVersion": "18.6",
+      "localizedDescription": "Luma Music is an open-source player for your own Navidrome, OpenSubsonic or Jellyfin music library, with word-timed lyrics, reactive artwork, gapless playback, AirPlay 2 and offline downloads.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Luma-Music/icon.webp",
+      "downloadURL": "https://github.com/GimGyumin/Luma-Music/releases/download/v1.0.0-rc4/Luma-1.0-RC4.ipa",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-18",
+          "localizedDescription": "Luma Music is an open-source player for your own Navidrome, OpenSubsonic or Jellyfin music library, with word-timed lyrics, reactive artwork…",
+          "downloadURL": "https://github.com/GimGyumin/Luma-Music/releases/download/v1.0.0-rc4/Luma-1.0-RC4.ipa",
+          "size": 16043440,
+          "minOSVersion": "18.6"
+        }
+      ],
+      "subtitle": "Luma Music is an open-source player for your own Navidrome, OpenSubsonic or Jellyfin music library, with word-timed lyrics, reactive artwork…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Luma-Music/icon.webp",
+      "bundleID": "com.kyumin.Music.Luma",
+      "fullDate": "20261218000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Luma Music is an open-source player for your own Navidrome, OpenSubsonic or Jellyfin music library, with word-timed lyrics, reactive artwork…"
     },
     {
       "name": "VortX",
@@ -14061,36 +14331,6 @@
       "versionDescription": "iRAM+ lets you add the Increased Memory Limit and Extended Virtual Addressing entitlements to sideloaded apps on device. Sign in with the Apple…"
     },
     {
-      "name": "PokeMMO",
-      "bundleIdentifier": "eu.pokemmo.client",
-      "developerName": "PokeMMO",
-      "version": "35835",
-      "versionDate": "2026-12-16",
-      "size": 134704421,
-      "minOSVersion": "15.0",
-      "localizedDescription": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android, iOS, Mac, and Linux.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
-      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
-      "versions": [
-        {
-          "version": "35835",
-          "date": "2026-12-16",
-          "localizedDescription": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
-          "size": 134704421,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
-      "tintColor": "000000",
-      "icon": "https://pokemmo.com/build/images/altstore.f5930b35.png",
-      "bundleID": "eu.pokemmo.client",
-      "fullDate": "20261216000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…"
-    },
-    {
       "name": "SimplyGuitar",
       "bundleIdentifier": "com.joytunes.SimplyGuitar",
       "developerName": "AppTesters IPA Repo",
@@ -16761,36 +17001,6 @@
       "versionDescription": "CARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep…"
     },
     {
-      "name": "Swipt",
-      "bundleIdentifier": "io.nekohasekai.swipt",
-      "developerName": "nekohasekai",
-      "version": "0.1.0",
-      "versionDate": "2026-11-13",
-      "size": 65666672,
-      "minOSVersion": "16.4",
-      "localizedDescription": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services. It also exposes an MCP-compatible API for driving and debugging swiplets from your computer.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
-      "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-11-13",
-          "localizedDescription": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
-          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65666672,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
-      "bundleID": "io.nekohasekai.swipt",
-      "fullDate": "20261113181648",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…"
-    },
-    {
       "name": "TwitchUnblock",
       "bundleIdentifier": "com.mxfia19.TwitchUnblock",
       "developerName": "@ipavault",
@@ -17929,36 +18139,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Yet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone."
-    },
-    {
-      "name": "NoScroll",
-      "bundleIdentifier": "com.publikhq.noscroll",
-      "developerName": "Blueturboguy07",
-      "version": "0.1.8",
-      "versionDate": "2026-12-11",
-      "size": 445764,
-      "minOSVersion": "17.0",
-      "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.8/NoScroll-0.1.8.ipa",
-      "versions": [
-        {
-          "version": "0.1.8",
-          "date": "2026-12-11",
-          "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
-          "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.8/NoScroll-0.1.8.ipa",
-          "size": 445764,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "bundleID": "com.publikhq.noscroll",
-      "fullDate": "20261211000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
     },
     {
       "name": "Regram (Duplicate)",
@@ -24111,36 +24291,6 @@
       "versionDescription": "iPadn lets you search, download, and install apps you already own on iPhone and iPad, including older versions and apps pulled from the store, with…"
     },
     {
-      "name": "Wallcraft",
-      "bundleIdentifier": "com.wallpaperscraft.wallpapers",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.44",
-      "versionDate": "2026-11-23",
-      "size": 130057815,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Wallcraft is a wallpaper app offering HD and 4K backgrounds, including parallax-fit and Live Wallpapers, with new additions daily. This build unlocks Pro features and suppresses the in-app review prompt.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2026/Wallcraft_3.44_Pro_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "3.44",
-          "date": "2026-11-23",
-          "localizedDescription": "Wallcraft is a wallpaper app offering HD and 4K backgrounds, including parallax-fit and Live Wallpapers, with new additions daily. This build…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2026/Wallcraft_3.44_Pro_@thisismanpreets_apptesters.org.ipa",
-          "size": 130057815,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: StopReviewPopup",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png",
-      "bundleID": "com.wallpaperscraft.wallpapers",
-      "fullDate": "20261123000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Wallcraft is a wallpaper app offering HD and 4K backgrounds, including parallax-fit and Live Wallpapers, with new additions daily. This build…"
-    },
-    {
       "name": "TheWeather",
       "bundleIdentifier": "com.impalastudios.theweatherfree",
       "developerName": "AppTesters IPA Repo",
@@ -27951,36 +28101,6 @@
       "versionDescription": "OpenNutriTracker is an open-source calorie and nutrient tracker that keeps your food diary on your phone, with a minimal interface for logging meals…"
     },
     {
-      "name": "MD3Music",
-      "bundleIdentifier": "com.md3music.md3music",
-      "developerName": "EPXiaohua",
-      "version": "6.2.0",
-      "versionDate": "2026-11-09",
-      "size": 59561466,
-      "minOSVersion": "15.0",
-      "localizedDescription": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers Material 3 and Apple Music style player pages, word-by-word lyrics, and several audio output options.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
-      "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0+53/MD3Music-3D-unsigned.ipa",
-      "versions": [
-        {
-          "version": "6.2.0",
-          "date": "2026-11-09",
-          "localizedDescription": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…",
-          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0+53/MD3Music-3D-unsigned.ipa",
-          "size": 59561466,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
-      "bundleID": "com.md3music.md3music",
-      "fullDate": "20261109000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…"
-    },
-    {
       "name": "BeatMakerPro",
       "bundleIdentifier": "com.mwm.sampler-app",
       "developerName": "AppTesters IPA Repo",
@@ -31371,36 +31491,6 @@
       "versionDescription": "UpNote is a clean note-taking app for writing, organizing, and syncing notes across devices. This build has the subscription unlocked, so premium…"
     },
     {
-      "name": "DtdSounds",
-      "bundleIdentifier": "com.dtd.aroundu",
-      "developerName": "AppTesters IPA Repo",
-      "version": "2.6",
-      "versionDate": "2026-10-24",
-      "size": 188431708,
-      "minOSVersion": "18.0",
-      "localizedDescription": "DtdSounds is a focus and productivity app that combines background sounds with timers so you can work from one place instead of juggling multiple devices and ad-filled websites. This build has the subscription unlocked, giving you the premium features without paying.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/DtdSounds_2.6_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "2.6",
-          "date": "2026-10-24",
-          "localizedDescription": "DtdSounds is a focus and productivity app that combines background sounds with timers so you can work from one place instead of juggling multiple…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/DtdSounds_2.6_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 188431708,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "DtdSounds is a focus and productivity app that combines background sounds with timers so you can work from one place instead of juggling multiple…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
-      "bundleID": "com.dtd.aroundu",
-      "fullDate": "20261024000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "DtdSounds is a focus and productivity app that combines background sounds with timers so you can work from one place instead of juggling multiple…"
-    },
-    {
       "name": "SceneBox",
       "bundleIdentifier": "app.scenebox.SceneBox",
       "developerName": "donbytyqi",
@@ -32689,36 +32779,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Mantra is a daily affirmations app that helps you build a positive mindset by repeating uplifting statements. This build unlocks the premium…"
-    },
-    {
-      "name": "S5LBox",
-      "bundleIdentifier": "com.j0shua.S5LBox",
-      "developerName": "j0shua-SYSON",
-      "version": "1.1.0",
-      "versionDate": "2026-10-19",
-      "size": 2531819,
-      "minOSVersion": "13.0",
-      "localizedDescription": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/j0shua-SYSON/S5LBox/df6f4a751da1fe99cd1ddc4729850f62b7068117/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.1.0/S5LBox.ipa",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-10-19",
-          "localizedDescription": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
-          "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.1.0/S5LBox.ipa",
-          "size": 2531819,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "subtitle": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/j0shua-SYSON/S5LBox/df6f4a751da1fe99cd1ddc4729850f62b7068117/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "bundleID": "com.j0shua.S5LBox",
-      "fullDate": "20261019000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device."
     },
     {
       "name": "QQ 空间恢复归档",
