@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T05:39:58.995313+00:00",
-  "appCount": 3446,
+  "updatedAt": "2026-12-27T13:10:20.589367+00:00",
+  "appCount": 3448,
   "sources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "name": "Alan's Gigantic Repo",
-      "apps": 16562
+      "apps": 16570
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
