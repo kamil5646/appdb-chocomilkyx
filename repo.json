@@ -23,21 +23,21 @@
       },
       "versions": [
         {
-          "version": "1.3.3",
-          "buildVersion": "18",
-          "date": "2026-12-24",
-          "localizedDescription": "Some apps were wrongly refused as encrypted, and some tweaked apps failed the signature check. Both install now. Sources of any size can be added, even with tens of thousands of apps.",
-          "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.3.3-18.ipa",
-          "size": 5328749,
+          "version": "1.4",
+          "buildVersion": "19",
+          "date": "2026-12-30",
+          "localizedDescription": "Add your own tweaks in Customise, just drop in a .deb or .dylib. Faster signing is now on for everyone. Zips with several certificates add all of them. Tweaked apps like Instagram can show full notifications again once you reinstall them. Plus your apps on the Library page and lots of fixes.",
+          "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.4-19.ipa",
+          "size": 5399910,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.3.3",
-      "versionDate": "2026-12-24",
-      "versionDescription": "Some apps were wrongly refused as encrypted, and some tweaked apps failed the signature check. Both install now. Sources of any size can be added, even with tens of thousands of apps.",
-      "size": 5328749,
+      "version": "1.4",
+      "versionDate": "2026-12-30",
+      "versionDescription": "Add your own tweaks in Customise, just drop in a .deb or .dylib. Faster signing is now on for everyone. Zips with several certificates add all of them. Tweaked apps like Instagram can show full notifications again once you reinstall them. Plus your apps on the Library page and lots of fixes.",
+      "size": 5399910,
       "minOSVersion": "17.0",
-      "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.3.3-18.ipa",
+      "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.4-19.ipa",
       "screenshotURLs": [
         "https://fastsign.dev/news/fastsign-app-1-2026-12-v11.jpg",
         "https://fastsign.dev/news/fastsign-app-2-2026-12-v11.jpg",
@@ -47,7 +47,7 @@
       "tintColor": "000000",
       "icon": "https://fastsign.dev/news/fastsign-app-icon-2026-12.png",
       "bundleID": "dev.fastsign.app",
-      "fullDate": "20261224000000",
+      "fullDate": "20261230000000",
       "type": 1
     },
     {
@@ -111,6 +111,36 @@
       "versionDescription": "Spotify with cracked Chroma 1.4.0 + pixie, with every feature unlocked, including the workshop, lyrics, updates and Sing voice models. Available in…"
     },
     {
+      "name": "Spotify (EeveeSpotify 7.6.0 · no plugins)",
+      "bundleIdentifier": "app.pegasus6716.nectarine107",
+      "developerName": "@ipavault",
+      "version": "9.2.10",
+      "versionDate": "2026-12-30",
+      "size": 138549849,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Spotify with EeveeSpotify, which makes the app act as if you have Premium and pulls lyrics from Genius, LRCLIB, Musixmatch or PetitLyrics. Musixmatch lyrics need your own user token. Works with a free certificate too.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2236.png",
+      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2236-Spotify%209.2.10%20%28EeveeSpotify%207.6.0%29%20No%20Plugins.ipa",
+      "versions": [
+        {
+          "version": "9.2.10",
+          "date": "2026-12-30",
+          "localizedDescription": "Spotify with EeveeSpotify, which makes the app act as if you have Premium and pulls lyrics from Genius, LRCLIB, Musixmatch or PetitLyrics…",
+          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2236-Spotify%209.2.10%20%28EeveeSpotify%207.6.0%29%20No%20Plugins.ipa",
+          "size": 138549849,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Tweaks: EeveeSpotify, SpotifyAudioProbe",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2236.png",
+      "bundleID": "app.pegasus6716.nectarine107",
+      "fullDate": "20261230063350",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Spotify with EeveeSpotify, which makes the app act as if you have Premium and pulls lyrics from Genius, LRCLIB, Musixmatch or PetitLyrics…"
+    },
+    {
       "name": "Filza",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "scholars lounge",
@@ -171,23 +201,593 @@
       "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
     },
     {
+      "name": "Gen1Recomp",
+      "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
+      "developerName": "bryanthaboi",
+      "version": "0.4.22",
+      "versionDate": "2026-12-30",
+      "size": 48238088,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures on your device. You need to supply your own ROM to play.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/icon.png",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.22/gen1recomp++-0.4.22-ios.ipa",
+      "versions": [
+        {
+          "version": "0.4.22",
+          "date": "2026-12-30",
+          "localizedDescription": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.22/gen1recomp++-0.4.22-ios.ipa",
+          "size": 48238088,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/icon.png",
+      "bundleID": "com.theboisclub.gen1recompplusplus",
+      "fullDate": "20261230141822",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…"
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "version": "0.4.24",
+      "versionDate": "2026-12-30",
+      "size": 22949347,
+      "minOSVersion": "15.0",
+      "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.4.24",
+          "date": "2026-12-30",
+          "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
+          "size": 22949347,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "bundleID": "dev.margbug.mydouyin.ios",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "version": "3.10.4",
+      "versionDate": "2026-12-30",
+      "size": 21911095,
+      "minOSVersion": "15.0",
+      "localizedDescription": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1 plugins or MacCMS and TVBox site subscriptions.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+      "versions": [
+        {
+          "version": "3.10.4",
+          "date": "2026-12-30",
+          "localizedDescription": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+          "size": 21911095,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "bundleID": "com.hghubx.app",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…"
+    },
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "developerName": "OwnGoal Studio",
+      "version": "1.7.8",
+      "versionDate": "2026-12-30",
+      "size": 7207021,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-483/GhostRemote-1.7.8-483.ipa",
+      "versions": [
+        {
+          "version": "1.7.8",
+          "date": "2026-12-30",
+          "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-483/GhostRemote-1.7.8-483.ipa",
+          "size": 7207021,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "bundleID": "wiki.qaq.GhostRemote",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "version": "2.3.2",
+      "versionDate": "2026-12-30",
+      "size": 27950890,
+      "minOSVersion": "26.1",
+      "localizedDescription": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and danmaku. It is a work in progress rather than a finished replacement for the main app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-12-30",
+          "localizedDescription": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+          "size": 27950890,
+          "minOSVersion": "26.1"
+        }
+      ],
+      "subtitle": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
+      "bundleID": "com.rayc.cilicili",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "version": "3.3.8",
+      "versionDate": "2026-12-30",
+      "size": 69218408,
+      "minOSVersion": "17.0",
+      "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+      "versions": [
+        {
+          "version": "3.3.8",
+          "date": "2026-12-30",
+          "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "size": 69218408,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "bundleID": "com.pxx917144686.App",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
+    },
+    {
+      "name": "PiliPlus (pre3)",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "OwO Source",
+      "version": "2.2.2",
+      "versionDate": "2026-12-30",
+      "size": 25433314,
+      "minOSVersion": "15.0",
+      "localizedDescription": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own player. It is an independent app, not affiliated with Bilibili.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.example.piliplus.png",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.2-pre3/PiliPlus_2.2.2-pre3_Nothing_@repo.owo.network.ipa",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-30",
+          "localizedDescription": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.2-pre3/PiliPlus_2.2.2-pre3_Nothing_@repo.owo.network.ipa",
+          "size": 25433314,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.example.piliplus.png",
+      "bundleID": "com.example.piliplus",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…"
+    },
+    {
+      "name": "MitmCat",
+      "bundleIdentifier": "sb.moe.mitmcat",
+      "developerName": "OwO Source",
+      "version": "1.1.1",
+      "versionDate": "2026-12-30",
+      "size": 4467354,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Injected with Nothing\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/sb.moe.mitmcat.png",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/MitmCat_1.1.1/MitmCat_1.1.1_Nothing_@repo.owo.network.ipa",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-30",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/MitmCat_1.1.1/MitmCat_1.1.1_Nothing_@repo.owo.network.ipa",
+          "size": 4467354,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Injected with Nothing",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/sb.moe.mitmcat.png",
+      "bundleID": "sb.moe.mitmcat",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Nothing"
+    },
+    {
+      "name": "VVebo",
+      "bundleIdentifier": "com.johnil.vvebo",
+      "developerName": "OwO Source",
+      "version": "3.3.31",
+      "versionDate": "2026-12-30",
+      "size": 22420059,
+      "minOSVersion": "14.0",
+      "localizedDescription": "Injected with VVeboFix\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.johnil.vvebo.png",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/VVebo_1.0.0/VVebo_1.0.0_VVeboFix_@repo.owo.network.ipa",
+      "versions": [
+        {
+          "version": "3.3.31",
+          "date": "2026-12-30",
+          "localizedDescription": "Injected with VVeboFix",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/VVebo_1.0.0/VVebo_1.0.0_VVeboFix_@repo.owo.network.ipa",
+          "size": 22420059,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "subtitle": "Injected with VVeboFix",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.johnil.vvebo.png",
+      "bundleID": "com.johnil.vvebo",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with VVeboFix"
+    },
+    {
+      "name": "FlareDNS",
+      "bundleIdentifier": "nz.owo.FlareDNS",
+      "developerName": "OwO Source",
+      "version": "1.0.0",
+      "versionDate": "2026-12-30",
+      "size": 2546325,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Injected with Nothing\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/nz.owo.FlareDNS.png",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/FlareDNS_unsigned-latest/FlareDNS_unsigned-latest_Nothing_@repo.owo.network.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/FlareDNS_unsigned-latest/FlareDNS_unsigned-latest_Nothing_@repo.owo.network.ipa",
+          "size": 2546325,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Injected with Nothing",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/nz.owo.FlareDNS.png",
+      "bundleID": "nz.owo.FlareDNS",
+      "fullDate": "20261230140352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Injected with Nothing"
+    },
+    {
+      "name": "Meelo",
+      "bundleIdentifier": "com.arthichaud.meelo",
+      "developerName": "Arthi-chaud",
+      "version": "3.13.3",
+      "versionDate": "2026-12-30",
+      "size": 38725840,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your collection from your server rather than from a commercial catalog.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
+      "downloadURL": "https://github.com/Arthi-chaud/Meelo/releases/download/v3.13.3/Meelo.ipa",
+      "versions": [
+        {
+          "version": "3.13.3",
+          "date": "2026-12-30",
+          "localizedDescription": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
+          "downloadURL": "https://github.com/Arthi-chaud/Meelo/releases/download/v3.13.3/Meelo.ipa",
+          "size": 38725840,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
+      "bundleID": "com.arthichaud.meelo",
+      "fullDate": "20261230134822",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…"
+    },
+    {
+      "name": "Tieba Frosted",
+      "bundleIdentifier": "dev.local.tiebaFrosted",
+      "developerName": "ashshay",
+      "version": "2.1.0",
+      "versionDate": "2026-12-30",
+      "size": 11645837,
+      "minOSVersion": "15.0",
+      "localizedDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.1.0/TiebaFrosted-2.1.0-2046-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-30",
+          "localizedDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
+          "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.1.0/TiebaFrosted-2.1.0-2046-unsigned.ipa",
+          "size": 11645837,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "dev.local.tiebaFrosted",
+      "fullDate": "20261230134822",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface."
+    },
+    {
+      "name": "Whaleness",
+      "bundleIdentifier": "com.lichaofan.dshmobile",
+      "developerName": "Clarklevis1995",
+      "version": "1.9.3",
+      "versionDate": "2026-12-30",
+      "size": 44370256,
+      "minOSVersion": "16.1",
+      "localizedDescription": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
+      "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.9.4/Whaleness-iOS-v1.9.3-build53-adhoc.ipa",
+      "versions": [
+        {
+          "version": "1.9.3",
+          "date": "2026-12-30",
+          "localizedDescription": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
+          "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.9.4/Whaleness-iOS-v1.9.3-build53-adhoc.ipa",
+          "size": 44370256,
+          "minOSVersion": "16.1"
+        }
+      ],
+      "subtitle": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
+      "bundleID": "com.lichaofan.dshmobile",
+      "fullDate": "20261230124822",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone."
+    },
+    {
+      "name": "Kototoro",
+      "bundleIdentifier": "org.skepsun.kototoro.ios",
+      "developerName": "Kototoro-app",
+      "version": "2.8.3",
+      "versionDate": "2026-12-30",
+      "size": 134673597,
+      "minOSVersion": "26.0",
+      "localizedDescription": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/Kototoro-app/Kototoro/eb7b7f2a7cfbc6a855784225aa4465664f2390ae/iosApp/Kototoro/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.3/Kototoro-2.8.3-ios-release-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.8.3",
+          "date": "2026-12-30",
+          "localizedDescription": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.",
+          "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.3/Kototoro-2.8.3-ios-release-unsigned.ipa",
+          "size": 134673597,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Kototoro-app/Kototoro/eb7b7f2a7cfbc6a855784225aa4465664f2390ae/iosApp/Kototoro/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "bundleID": "org.skepsun.kototoro.ios",
+      "fullDate": "20261230123322",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support."
+    },
+    {
+      "name": "Hobo",
+      "bundleIdentifier": "com.hobo.app",
+      "developerName": "ashshay",
+      "version": "2.1.3",
+      "versionDate": "2026-12-30",
+      "size": 10304092,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.1.3/Hobo-2.1.3-55-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.1.3",
+          "date": "2026-12-30",
+          "localizedDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
+          "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.1.3/Hobo-2.1.3-55-unsigned.ipa",
+          "size": 10304092,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "com.hobo.app",
+      "fullDate": "20261230114822",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese."
+    },
+    {
+      "name": "APL TV",
+      "bundleIdentifier": "com.knikt.apltv",
+      "developerName": "Knikt",
+      "version": "3.9.0",
+      "versionDate": "2026-12-30",
+      "size": 24259250,
+      "minOSVersion": "16.0",
+      "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
+      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.0/apl-tv-ios.ipa",
+      "versions": [
+        {
+          "version": "3.9.0",
+          "date": "2026-12-30",
+          "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.0/apl-tv-ios.ipa",
+          "size": 24259250,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
+      "bundleID": "com.knikt.apltv",
+      "fullDate": "20261230113322",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
+    },
+    {
+      "name": "Crsel",
+      "bundleIdentifier": "com.frameoneapps.Crsel",
+      "developerName": "AppTesters IPA Repo",
+      "version": "1.7.8",
+      "versionDate": "2026-12-30",
+      "size": 133506116,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build comes with Pro unlocked, so the paid features are available without a purchase.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Crsel_1.7.8_Pro_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "1.7.8",
+          "date": "2026-12-30",
+          "localizedDescription": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build comes with Pro unlocked, so the…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Crsel_1.7.8_Pro_@thisismanpreets_apptesters.org.ipa",
+          "size": 133506116,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build comes with Pro unlocked, so the…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+      "bundleID": "com.frameoneapps.Crsel",
+      "fullDate": "20261230111851",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build comes with Pro unlocked, so the…"
+    },
+    {
+      "name": "BeeCount",
+      "bundleIdentifier": "com.tntlikely.beecount",
+      "developerName": "TNT-Likely",
+      "version": "4.3.2",
+      "versionDate": "2026-12-30",
+      "size": 41530858,
+      "minOSVersion": "15.5",
+      "localizedDescription": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or S3.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.3.2/beecount-4.3.2-unsigned.ipa",
+      "versions": [
+        {
+          "version": "4.3.2",
+          "date": "2026-12-30",
+          "localizedDescription": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…",
+          "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.3.2/beecount-4.3.2-unsigned.ipa",
+          "size": 41530858,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "subtitle": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "com.tntlikely.beecount",
+      "fullDate": "20261230110322",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…"
+    },
+    {
+      "name": "Zanzibarr",
+      "bundleIdentifier": "com.zanzibarr.zanzibarr",
+      "developerName": "envermeister",
+      "version": "2.6.0",
+      "versionDate": "2026-12-30",
+      "size": 23842614,
+      "minOSVersion": "13.0",
+      "localizedDescription": "Zanzibarr streams video straight from Usenet using your own provider account and NZB files, so you can watch without downloading everything first.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/envermeister/Zanzibarr/9e97db5234fea7afa55da58d697308d24c2c636c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/envermeister/Zanzibarr/releases/download/v2.6/zanzibarr-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-30",
+          "localizedDescription": "Zanzibarr streams video straight from Usenet using your own provider account and NZB files, so you can watch without downloading everything first.",
+          "downloadURL": "https://github.com/envermeister/Zanzibarr/releases/download/v2.6/zanzibarr-ios-unsigned.ipa",
+          "size": 23842614,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "subtitle": "Zanzibarr streams video straight from Usenet using your own provider account and NZB files, so you can watch without downloading everything first.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/envermeister/Zanzibarr/9e97db5234fea7afa55da58d697308d24c2c636c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "com.zanzibarr.zanzibarr",
+      "fullDate": "20261230110322",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Zanzibarr streams video straight from Usenet using your own provider account and NZB files, so you can watch without downloading everything first."
+    },
+    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
       "version": "1.0.0",
       "versionDate": "2026-12-30",
-      "size": 146075518,
+      "size": 146099530,
       "minOSVersion": "17.0",
       "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation, and Xbox controllers, save states, high-resolution rendering, fast-forward, and custom controls.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://icube-emu.com/icon-1024.png",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1806.ipa",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1858.ipa",
       "versions": [
         {
           "version": "1.0.0",
           "date": "2026-12-30",
           "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1806.ipa",
-          "size": 146075518,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1858.ipa",
+          "size": 146099530,
           "minOSVersion": "17.0"
         }
       ],
@@ -195,10 +795,280 @@
       "tintColor": "000000",
       "icon": "https://icube-emu.com/icon-1024.png",
       "bundleID": "com.joemattiello.iCube",
-      "fullDate": "20261230060350",
+      "fullDate": "20261230103351",
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
+    },
+    {
+      "name": "ico-pc",
+      "bundleIdentifier": "com.defnf.icopc",
+      "developerName": "nathanialf",
+      "version": "0.12.9",
+      "versionDate": "2026-12-30",
+      "size": 11958792,
+      "minOSVersion": "15.0",
+      "localizedDescription": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles the rest.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/icon.png",
+      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.9/ico-pc-v0.12.9-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.12.9",
+          "date": "2026-12-30",
+          "localizedDescription": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.9/ico-pc-v0.12.9-ios-unsigned.ipa",
+          "size": 11958792,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/icon.png",
+      "bundleID": "com.defnf.icopc",
+      "fullDate": "20261230100352",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…"
+    },
+    {
+      "name": "Cleanup",
+      "bundleIdentifier": "com.codeway.cleanerplus",
+      "developerName": "AppTesters IPA Repo",
+      "version": "6.32.0",
+      "versionDate": "2026-12-30",
+      "size": 78104937,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Cleanup scans your iPhone for duplicate photos, videos, and junk emails, then helps you merge duplicate contacts, compress videos, and free up storage. This build unlocks the premium subscription features.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Cleanup_6.32.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "6.32.0",
+          "date": "2026-12-30",
+          "localizedDescription": "Cleanup scans your iPhone for duplicate photos, videos, and junk emails, then helps you merge duplicate contacts, compress videos, and free up…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Cleanup_6.32.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 78104937,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Cleanup scans your iPhone for duplicate photos, videos, and junk emails, then helps you merge duplicate contacts, compress videos, and free up…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+      "bundleID": "com.codeway.cleanerplus",
+      "fullDate": "20261230091851",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Cleanup scans your iPhone for duplicate photos, videos, and junk emails, then helps you merge duplicate contacts, compress videos, and free up…"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "version": "5.7",
+      "versionDate": "2026-12-30",
+      "size": 14679683,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
+      "versions": [
+        {
+          "version": "5.7",
+          "date": "2026-12-30",
+          "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
+          "size": 14679683,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "bundleID": "com.antunes.app",
+      "fullDate": "20261230091823",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
+    },
+    {
+      "name": "Streamyfin",
+      "bundleIdentifier": "com.fredrikburmester.streamyfin",
+      "developerName": "streamyfin",
+      "version": "0.56.1",
+      "versionDate": "2026-12-30",
+      "size": 80304697,
+      "minOSVersion": "16.4",
+      "localizedDescription": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away from it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/streamyfin/streamyfin/d0aa8cd589e22943d47a810ce434102427189790/assets/images/icon.png",
+      "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.1/streamyfin-ios.ipa",
+      "versions": [
+        {
+          "version": "0.56.1",
+          "date": "2026-12-30",
+          "localizedDescription": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.1/streamyfin-ios.ipa",
+          "size": 80304697,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "subtitle": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/streamyfin/streamyfin/d0aa8cd589e22943d47a810ce434102427189790/assets/images/icon.png",
+      "bundleID": "com.fredrikburmester.streamyfin",
+      "fullDate": "20261230081822",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…"
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "version": "1.0.0",
+      "versionDate": "2026-12-30",
+      "size": 111769622,
+      "minOSVersion": "17.4",
+      "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution rendering, fast-forward, slow motion, and customizable controls. This early build is optimized for both iOS and tvOS devices.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798608396/iFly-1.0.0-1798608396.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30",
+          "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798608396/iFly-1.0.0-1798608396.ipa",
+          "size": 111769622,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
+      "tintColor": "000000",
+      "icon": "https://ifly-emu.com/icon-1024.png",
+      "bundleID": "com.joemattiello.iFly",
+      "fullDate": "20261230074850",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
+    },
+    {
+      "name": "红果鉴",
+      "bundleIdentifier": "com.duanju.duanjuApp",
+      "developerName": "xiaoguan521",
+      "version": "0.2.170",
+      "versionDate": "2026-12-30",
+      "size": 31853978,
+      "minOSVersion": "15.1",
+      "localizedDescription": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/xiaoguan521/guoapp/7d31dacc206c696cdf279fb32b0950d09b9ef9ba/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/xiaoguan521/guoapp/releases/download/v0.2.170/hongguojian-0.2.170+2183-ios.ipa",
+      "versions": [
+        {
+          "version": "0.2.170",
+          "date": "2026-12-30",
+          "localizedDescription": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…",
+          "downloadURL": "https://github.com/xiaoguan521/guoapp/releases/download/v0.2.170/hongguojian-0.2.170+2183-ios.ipa",
+          "size": 31853978,
+          "minOSVersion": "15.1"
+        }
+      ],
+      "subtitle": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/xiaoguan521/guoapp/7d31dacc206c696cdf279fb32b0950d09b9ef9ba/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "com.duanju.duanjuApp",
+      "fullDate": "20261230073322",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…"
+    },
+    {
+      "name": "Robrix",
+      "bundleIdentifier": "rs.robius.robrix",
+      "developerName": "project-robius",
+      "version": "1.0.0",
+      "versionDate": "2026-12-30",
+      "size": 85308978,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
+      "downloadURL": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ios-aarch64.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30",
+          "localizedDescription": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.",
+          "downloadURL": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ios-aarch64.ipa",
+          "size": 85308978,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
+      "bundleID": "rs.robius.robrix",
+      "fullDate": "20261230070323",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once."
+    },
+    {
+      "name": "NoScroll",
+      "bundleIdentifier": "com.publikhq.noscroll",
+      "developerName": "Blueturboguy07",
+      "version": "0.1.14",
+      "versionDate": "2026-12-30",
+      "size": 636370,
+      "minOSVersion": "17.0",
+      "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.14/NoScroll-0.1.14.ipa",
+      "versions": [
+        {
+          "version": "0.1.14",
+          "date": "2026-12-30",
+          "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+          "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.14/NoScroll-0.1.14.ipa",
+          "size": 636370,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "bundleID": "com.publikhq.noscroll",
+      "fullDate": "20261230063322",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
+    },
+    {
+      "name": "Koloro",
+      "bundleIdentifier": "org.skydomain.foodcamera",
+      "developerName": "AppTesters IPA Repo",
+      "version": "4.6.2",
+      "versionDate": "2026-12-30",
+      "size": 105059484,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the subscription features, so ignore the purchase pages and everything should work.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Koloro_4.6.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "4.6.2",
+          "date": "2026-12-30",
+          "localizedDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Koloro_4.6.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 105059484,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+      "bundleID": "org.skydomain.foodcamera",
+      "fullDate": "20261230061850",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…"
     },
     {
       "name": "Polaris",
@@ -259,66 +1129,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "MiniWatts is an iPhone battery and charging monitor that uses Apple's private APIs to show the charger's real wattage, how much reaches the cell…"
-    },
-    {
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "version": "3.10.3",
-      "versionDate": "2026-12-30",
-      "size": 21896695,
-      "minOSVersion": "15.0",
-      "localizedDescription": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1 plugins or MacCMS and TVBox site subscriptions.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-      "versions": [
-        {
-          "version": "3.10.3",
-          "date": "2026-12-30",
-          "localizedDescription": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-          "size": 21896695,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
-      "bundleID": "com.hghubx.app",
-      "fullDate": "20261230053349",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…"
-    },
-    {
-      "name": "Ghost Remote",
-      "bundleIdentifier": "wiki.qaq.GhostRemote",
-      "developerName": "OwnGoal Studio",
-      "version": "1.7.8",
-      "versionDate": "2026-12-30",
-      "size": 7207014,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-482/GhostRemote-1.7.8-482.ipa",
-      "versions": [
-        {
-          "version": "1.7.8",
-          "date": "2026-12-30",
-          "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-482/GhostRemote-1.7.8-482.ipa",
-          "size": 7207014,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
-      "bundleID": "wiki.qaq.GhostRemote",
-      "fullDate": "20261230053349",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
     },
     {
       "name": "CarWithin",
@@ -444,20 +1254,20 @@
       "name": "Tamio",
       "bundleIdentifier": "sb.moe.tamio",
       "developerName": "zxfccmm4",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "versionDate": "2026-12-30",
-      "size": 37333856,
+      "size": 37575374,
       "minOSVersion": "17.0",
       "localizedDescription": "Tamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/zxfccmm4/tamio/2fa45f8b07ad60d20f7d85b90f6b7063acaf7861/website/public/icon.png",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.9/TamioMobile-v1.0.9.ipa",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.1.0/TamioMobile-v1.1.0.ipa",
       "versions": [
         {
-          "version": "1.0.9",
+          "version": "1.1.0",
           "date": "2026-12-30",
           "localizedDescription": "Tamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections.",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.9/TamioMobile-v1.0.9.ipa",
-          "size": 37333856,
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.1.0/TamioMobile-v1.1.0.ipa",
+          "size": 37575374,
           "minOSVersion": "17.0"
         }
       ],
@@ -469,6 +1279,156 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Tamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections."
+    },
+    {
+      "name": "Habits",
+      "bundleIdentifier": "com.dreamer.Habits",
+      "developerName": "AppTesters IPA Repo",
+      "version": "3.41",
+      "versionDate": "2026-12-29",
+      "size": 252767449,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Habits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the subscription unlocked, so the premium features are available without paying.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Habits_3.41_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "3.41",
+          "date": "2026-12-29",
+          "localizedDescription": "Habits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Habits_3.41_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 252767449,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Habits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
+      "bundleID": "com.dreamer.Habits",
+      "fullDate": "20261229193519",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Habits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the…"
+    },
+    {
+      "name": "ShutEye",
+      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
+      "developerName": "AppTesters IPA Repo",
+      "version": "3.7.0",
+      "versionDate": "2026-12-29",
+      "size": 685165884,
+      "minOSVersion": "17.0",
+      "localizedDescription": "ShutEye is a sleep tracker that pairs relaxing sounds with rest tracking to help you wind down and monitor your sleep. This build comes with Premium unlocked.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "3.7.0",
+          "date": "2026-12-29",
+          "localizedDescription": "ShutEye is a sleep tracker that pairs relaxing sounds with rest tracking to help you wind down and monitor your sleep. This build comes with Premium…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_@thisismanpreets_apptesters.org.ipa",
+          "size": 685165884,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "ShutEye is a sleep tracker that pairs relaxing sounds with rest tracking to help you wind down and monitor your sleep. This build comes with Premium…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+      "bundleID": "health.sleep.sounds.tracker.alarm.calm",
+      "fullDate": "20261229193519",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "ShutEye is a sleep tracker that pairs relaxing sounds with rest tracking to help you wind down and monitor your sleep. This build comes with Premium…"
+    },
+    {
+      "name": "BitChord",
+      "bundleIdentifier": "com.music.bitchord",
+      "developerName": "Hero154",
+      "version": "1.3.1",
+      "versionDate": "2026-12-29",
+      "size": 58272974,
+      "minOSVersion": "17.0",
+      "localizedDescription": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and offline listening. This patched build adds a Liquid Glass look.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
+      "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-29",
+          "localizedDescription": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…",
+          "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
+          "size": 58272974,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
+      "bundleID": "com.music.bitchord",
+      "fullDate": "20261229142019",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…"
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "version": "2.0.5",
+      "versionDate": "2026-12-16",
+      "size": 1152643,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection, re-signing, or jailbreak required. Quit WeChat and back up your data first, as changing the cache can cause WeChat features to misbehave.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-16",
+          "localizedDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "WCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
+      "bundleID": "com.huami.wclab",
+      "fullDate": "20261216000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…"
+    },
+    {
+      "name": "Kumone",
+      "bundleIdentifier": "sb.moe.kumone-ios",
+      "developerName": "missuo",
+      "version": "0.4.2",
+      "versionDate": "2026-12-12",
+      "size": 4772249,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers QR-code login, gray-track unblocking, synced lyrics with translations, artwork-tinted now playing, and playlist management, in English and Simplified Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
+      "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "date": "2026-12-12",
+          "localizedDescription": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers…",
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+          "size": 4772249,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
+      "bundleID": "sb.moe.kumone-ios",
+      "fullDate": "20261212000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers…"
     },
     {
       "name": "Provenance Alpha",
@@ -499,6 +1459,36 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Provenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch…"
+    },
+    {
+      "name": "Asspp",
+      "bundleIdentifier": "wiki.qaq.Asspp",
+      "developerName": "Lakr233",
+      "version": "4.2.0",
+      "versionDate": "2026-10-20",
+      "size": 16458246,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing out of your device. Downloads use your own Apple ID, so a secondary or burner account is strongly recommended.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp",
+      "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+      "versions": [
+        {
+          "version": "4.2.0",
+          "date": "2026-10-20",
+          "localizedDescription": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing…",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+          "size": 16458246,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp",
+      "bundleID": "wiki.qaq.Asspp",
+      "fullDate": "20261020000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing…"
     },
     {
       "name": "Turrit (Lead 2.0.4)",
@@ -649,66 +1639,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "M3U8 Mpjex is a utility for managing M3U8 playlists on iPhone and iPad. This patched build unlocks the Pro features, but it requires TrollStore or a…"
-    },
-    {
-      "name": "Habits",
-      "bundleIdentifier": "com.dreamer.Habits",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.41",
-      "versionDate": "2026-12-29",
-      "size": 252767449,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Habits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the subscription unlocked, so the premium features are available without paying.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Habits_3.41_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "3.41",
-          "date": "2026-12-29",
-          "localizedDescription": "Habits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Habits_3.41_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 252767449,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Habits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
-      "bundleID": "com.dreamer.Habits",
-      "fullDate": "20261229193519",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Habits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the…"
-    },
-    {
-      "name": "ShutEye",
-      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.7.0",
-      "versionDate": "2026-12-29",
-      "size": 685165884,
-      "minOSVersion": "17.0",
-      "localizedDescription": "ShutEye is a sleep tracker that pairs relaxing sounds with rest tracking to help you wind down and monitor your sleep. This build comes with Premium unlocked.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "3.7.0",
-          "date": "2026-12-29",
-          "localizedDescription": "ShutEye is a sleep tracker that pairs relaxing sounds with rest tracking to help you wind down and monitor your sleep. This build comes with Premium…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_@thisismanpreets_apptesters.org.ipa",
-          "size": 685165884,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "ShutEye is a sleep tracker that pairs relaxing sounds with rest tracking to help you wind down and monitor your sleep. This build comes with Premium…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
-      "bundleID": "health.sleep.sounds.tracker.alarm.calm",
-      "fullDate": "20261229193519",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "ShutEye is a sleep tracker that pairs relaxing sounds with rest tracking to help you wind down and monitor your sleep. This build comes with Premium…"
     },
     {
       "name": "PvZ Replanted",
@@ -1011,36 +1941,6 @@
       "versionDescription": "QR Code Reader scans QR codes and barcodes, generates codes, and doubles as a product scanner. This build has the subscription unlocked, so the paid…"
     },
     {
-      "name": "BitChord",
-      "bundleIdentifier": "com.music.bitchord",
-      "developerName": "@ipavault",
-      "version": "1.3.1",
-      "versionDate": "2026-12-29",
-      "size": 60860373,
-      "minOSVersion": "17.0",
-      "localizedDescription": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and offline listening. This patched build adds a Liquid Glass look.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2217.png",
-      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2217-BitChord%201.3.1-11.ipa",
-      "versions": [
-        {
-          "version": "1.3.1",
-          "date": "2026-12-29",
-          "localizedDescription": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…",
-          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2217-BitChord%201.3.1-11.ipa",
-          "size": 60860373,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2217.png",
-      "bundleID": "com.music.bitchord",
-      "fullDate": "20261229093516",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…"
-    },
-    {
       "name": "扫描全能王",
       "bundleIdentifier": "com.intsig.CamScannerLite",
       "developerName": "@blatants",
@@ -1191,36 +2091,6 @@
       "versionDescription": "Rhine Music Database is an Arknights-inspired 3D music library that plays Apple Music, Monster Siren and local files, with synced lyrics in Chinese…"
     },
     {
-      "name": "iFly",
-      "bundleIdentifier": "com.joemattiello.iFly",
-      "developerName": "Provenance Emu",
-      "version": "1.0.0",
-      "versionDate": "2026-12-29",
-      "size": 111769600,
-      "minOSVersion": "17.4",
-      "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution rendering, fast-forward, slow motion, and customizable controls. This early build is optimized for both iOS and tvOS devices.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798570127/iFly-1.0.0-1798570127.ipa",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-29",
-          "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798570127/iFly-1.0.0-1798570127.ipa",
-          "size": 111769600,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
-      "tintColor": "000000",
-      "icon": "https://ifly-emu.com/icon-1024.png",
-      "bundleID": "com.joemattiello.iFly",
-      "fullDate": "20261229000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
-    },
-    {
       "name": "AIOStreams",
       "bundleIdentifier": "io.github.aiostreams-ios.app",
       "developerName": "aiostreams-ios",
@@ -1249,36 +2119,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "AIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…"
-    },
-    {
-      "name": "MyDouyin",
-      "bundleIdentifier": "dev.margbug.mydouyin.ios",
-      "developerName": "margbug01",
-      "version": "0.4.23",
-      "versionDate": "2026-12-29",
-      "size": 22933400,
-      "minOSVersion": "15.0",
-      "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.4.23",
-          "date": "2026-12-29",
-          "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa",
-          "size": 22933400,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "bundleID": "dev.margbug.mydouyin.ios",
-      "fullDate": "20261229231849",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
     },
     {
       "name": "ePhone",
@@ -1881,36 +2721,6 @@
       "versionDescription": "CoolapkDesktop is an unofficial third-party client for Coolapk, the Chinese tech community app, built with Tauri 2, Vue 3 and Rust. It lets you…"
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "version": "3.3.7",
-      "versionDate": "2026-12-29",
-      "size": 69202904,
-      "minOSVersion": "17.0",
-      "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-      "versions": [
-        {
-          "version": "3.3.7",
-          "date": "2026-12-29",
-          "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-          "size": 69202904,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-      "bundleID": "com.pxx917144686.App",
-      "fullDate": "20261229142019",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
-    },
-    {
       "name": "ThePiano",
       "bundleIdentifier": "com.impalastudios.pianofree",
       "developerName": "AppTesters IPA Repo",
@@ -2121,36 +2931,6 @@
       "versionDescription": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…"
     },
     {
-      "name": "Streamyfin",
-      "bundleIdentifier": "com.fredrikburmester.streamyfin",
-      "developerName": "streamyfin",
-      "version": "0.56.0",
-      "versionDate": "2026-12-29",
-      "size": 80306963,
-      "minOSVersion": "16.4",
-      "localizedDescription": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away from it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/streamyfin/streamyfin/d0aa8cd589e22943d47a810ce434102427189790/assets/images/icon.png",
-      "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.0/streamyfin-ios.ipa",
-      "versions": [
-        {
-          "version": "0.56.0",
-          "date": "2026-12-29",
-          "localizedDescription": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…",
-          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.0/streamyfin-ios.ipa",
-          "size": 80306963,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/streamyfin/streamyfin/d0aa8cd589e22943d47a810ce434102427189790/assets/images/icon.png",
-      "bundleID": "com.fredrikburmester.streamyfin",
-      "fullDate": "20261229083448",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…"
-    },
-    {
       "name": "Tachimanga",
       "bundleIdentifier": "com.mangacrush.ios",
       "developerName": "AppTesters IPA Repo",
@@ -2301,36 +3081,6 @@
       "versionDescription": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support."
     },
     {
-      "name": "Hobo",
-      "bundleIdentifier": "com.hobo.app",
-      "developerName": "ashshay",
-      "version": "2.1.2",
-      "versionDate": "2026-12-29",
-      "size": 10120737,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.1.2/Hobo-2.1.2-50-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.1.2",
-          "date": "2026-12-29",
-          "localizedDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-          "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.1.2/Hobo-2.1.2-50-unsigned.ipa",
-          "size": 10120737,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "com.hobo.app",
-      "fullDate": "20261229023448",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese."
-    },
-    {
       "name": "NextTodo",
       "bundleIdentifier": "cn.juniexd.nexttodo",
       "developerName": "JunieXD",
@@ -2389,36 +3139,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Swipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment."
-    },
-    {
-      "name": "APL TV",
-      "bundleIdentifier": "com.knikt.apltv",
-      "developerName": "Knikt",
-      "version": "3.8.14",
-      "versionDate": "2026-12-29",
-      "size": 24238259,
-      "minOSVersion": "16.0",
-      "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
-      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.14/apl-tv-ios.ipa",
-      "versions": [
-        {
-          "version": "3.8.14",
-          "date": "2026-12-29",
-          "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.14/apl-tv-ios.ipa",
-          "size": 24238259,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
-      "bundleID": "com.knikt.apltv",
-      "fullDate": "20261229000448",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
     },
     {
       "name": "MyFitnessPal",
@@ -2601,36 +3321,6 @@
       "versionDescription": "AIOStreams combines your Stremio addons, debrid services and Usenet into a single filtered, sorted list, then plays it in Stremio or its own apps…"
     },
     {
-      "name": "Zanzibarr",
-      "bundleIdentifier": "com.zanzibarr.zanzibarr",
-      "developerName": "envermeister",
-      "version": "2.5.0",
-      "versionDate": "2026-12-28",
-      "size": 23837629,
-      "minOSVersion": "13.0",
-      "localizedDescription": "Zanzibarr streams video straight from Usenet using your own provider account and NZB files, so you can watch without downloading everything first.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/envermeister/Zanzibarr/9e97db5234fea7afa55da58d697308d24c2c636c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/envermeister/Zanzibarr/releases/download/v2.5/zanzibarr-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-28",
-          "localizedDescription": "Zanzibarr streams video straight from Usenet using your own provider account and NZB files, so you can watch without downloading everything first.",
-          "downloadURL": "https://github.com/envermeister/Zanzibarr/releases/download/v2.5/zanzibarr-ios-unsigned.ipa",
-          "size": 23837629,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "subtitle": "Zanzibarr streams video straight from Usenet using your own provider account and NZB files, so you can watch without downloading everything first.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/envermeister/Zanzibarr/9e97db5234fea7afa55da58d697308d24c2c636c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "com.zanzibarr.zanzibarr",
-      "fullDate": "20261228000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Zanzibarr streams video straight from Usenet using your own provider account and NZB files, so you can watch without downloading everything first."
-    },
-    {
       "name": "TiebaPure",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "developerName": "infinityf4p",
@@ -2751,36 +3441,6 @@
       "versionDescription": "Rocket.Chat is the mobile client for Rocket.Chat team messaging servers, bringing channels, direct messages and file sharing to your phone."
     },
     {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "version": "5.6",
-      "versionDate": "2026-12-28",
-      "size": 14490315,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa",
-      "versions": [
-        {
-          "version": "5.6",
-          "date": "2026-12-28",
-          "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa",
-          "size": 14490315,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "bundleID": "com.antunes.app",
-      "fullDate": "20261228203448",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
-    },
-    {
       "name": "PiPixiv",
       "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
       "developerName": "darriousliu",
@@ -2809,66 +3469,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "PiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are…"
-    },
-    {
-      "name": "NoScroll",
-      "bundleIdentifier": "com.publikhq.noscroll",
-      "developerName": "Blueturboguy07",
-      "version": "0.1.12",
-      "versionDate": "2026-12-28",
-      "size": 607923,
-      "minOSVersion": "17.0",
-      "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.12/NoScroll-0.1.12.ipa",
-      "versions": [
-        {
-          "version": "0.1.12",
-          "date": "2026-12-28",
-          "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
-          "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.12/NoScroll-0.1.12.ipa",
-          "size": 607923,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "bundleID": "com.publikhq.noscroll",
-      "fullDate": "20261228174634",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
-    },
-    {
-      "name": "Gen1Recomp",
-      "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
-      "developerName": "bryanthaboi",
-      "version": "0.4.21",
-      "versionDate": "2026-12-28",
-      "size": 44841682,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures on your device. You need to supply your own ROM to play.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/icon.png",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp++-0.4.21-ios.ipa",
-      "versions": [
-        {
-          "version": "0.4.21",
-          "date": "2026-12-28",
-          "localizedDescription": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp++-0.4.21-ios.ipa",
-          "size": 44841682,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/icon.png",
-      "bundleID": "com.theboisclub.gen1recompplusplus",
-      "fullDate": "20261228153018",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…"
     },
     {
       "name": "Azusa Player",
@@ -3201,36 +3801,6 @@
       "versionDescription": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…"
     },
     {
-      "name": "Kototoro",
-      "bundleIdentifier": "org.skepsun.kototoro.ios",
-      "developerName": "Kototoro-app",
-      "version": "2.8.2",
-      "versionDate": "2026-12-28",
-      "size": 150909481,
-      "minOSVersion": "26.0",
-      "localizedDescription": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Kototoro-app/Kototoro/eb7b7f2a7cfbc6a855784225aa4465664f2390ae/iosApp/Kototoro/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.2/Kototoro-2.8.2-ios-release-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.8.2",
-          "date": "2026-12-28",
-          "localizedDescription": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.",
-          "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.2/Kototoro-2.8.2-ios-release-unsigned.ipa",
-          "size": 150909481,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Kototoro-app/Kototoro/eb7b7f2a7cfbc6a855784225aa4465664f2390ae/iosApp/Kototoro/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "bundleID": "org.skepsun.kototoro.ios",
-      "fullDate": "20261228064900",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support."
-    },
-    {
       "name": "Conduit",
       "bundleIdentifier": "app.cogwheel.conduit",
       "developerName": "cogwheel0",
@@ -3469,36 +4039,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "A dictionary and translator app aimed at foreign language learners, offering definitions, a thesaurus, and pronunciations. This build unlocks the…"
-    },
-    {
-      "name": "Whaleness",
-      "bundleIdentifier": "com.lichaofan.dshmobile",
-      "developerName": "Clarklevis1995",
-      "version": "1.9.2",
-      "versionDate": "2026-12-28",
-      "size": 41946117,
-      "minOSVersion": "16.1",
-      "localizedDescription": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
-      "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.9.2/Whaleness-iOS-v1.9.2-build52-adhoc.ipa",
-      "versions": [
-        {
-          "version": "1.9.2",
-          "date": "2026-12-28",
-          "localizedDescription": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
-          "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.9.2/Whaleness-iOS-v1.9.2-build52-adhoc.ipa",
-          "size": 41946117,
-          "minOSVersion": "16.1"
-        }
-      ],
-      "subtitle": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
-      "bundleID": "com.lichaofan.dshmobile",
-      "fullDate": "20261228024902",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone."
     },
     {
       "name": "Airclone",
@@ -4011,34 +4551,34 @@
       "versionDescription": "Recon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…"
     },
     {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "version": "2.3.1",
+      "name": "Zangetsu",
+      "bundleIdentifier": "com.spyou.zangetsu",
+      "developerName": "Spyou",
+      "version": "2.3.6",
       "versionDate": "2026-12-27",
-      "size": 27333358,
-      "minOSVersion": "26.1",
-      "localizedDescription": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and danmaku. It is a work in progress rather than a finished replacement for the main app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
+      "size": 70560158,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling everything from sources you add yourself.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/Spyou/Zangetsu/547a1e9e2609111d04f712a55a37ba6a422747a6/assets/brand/icons/ios/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.9/Zangetsu-v2.3.6+23903-iOS.ipa",
       "versions": [
         {
-          "version": "2.3.1",
+          "version": "2.3.6",
           "date": "2026-12-27",
-          "localizedDescription": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
-          "size": 27333358,
-          "minOSVersion": "26.1"
+          "localizedDescription": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling everything from sources you add yourself.",
+          "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.9/Zangetsu-v2.3.6+23903-iOS.ipa",
+          "size": 70560158,
+          "minOSVersion": "15.0"
         }
       ],
-      "subtitle": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…",
+      "subtitle": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling everything from sources you add yourself.",
       "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
-      "bundleID": "com.rayc.cilicili",
-      "fullDate": "20261227220446",
+      "icon": "https://raw.githubusercontent.com/Spyou/Zangetsu/547a1e9e2609111d04f712a55a37ba6a422747a6/assets/brand/icons/ios/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "bundleID": "com.spyou.zangetsu",
+      "fullDate": "20261227000000",
       "type": 1,
       "screenshotURLs": [],
-      "versionDescription": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…"
+      "versionDescription": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling everything from sources you add yourself."
     },
     {
       "name": "AnimeFlow",
@@ -4371,36 +4911,6 @@
       "versionDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
     },
     {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "version": "2.2.2",
-      "versionDate": "2026-12-27",
-      "size": 25155285,
-      "minOSVersion": "15.0",
-      "localizedDescription": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own player. It is an independent app, not affiliated with Bilibili.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/icon.webp",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2+5726.ipa",
-      "versions": [
-        {
-          "version": "2.2.2",
-          "date": "2026-12-27",
-          "localizedDescription": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2+5726.ipa",
-          "size": 25155285,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/icon.webp",
-      "bundleID": "com.example.piliplus",
-      "fullDate": "20261227135440",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…"
-    },
-    {
       "name": "Moovit",
       "bundleIdentifier": "com.tranzmate.tranzmate1",
       "developerName": "AppTesters IPA Repo",
@@ -4459,36 +4969,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
-    },
-    {
-      "name": "BeeCount",
-      "bundleIdentifier": "com.tntlikely.beecount",
-      "developerName": "TNT-Likely",
-      "version": "4.3.1",
-      "versionDate": "2026-12-27",
-      "size": 41212749,
-      "minOSVersion": "15.5",
-      "localizedDescription": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or S3.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.3.1/beecount-4.3.1-unsigned.ipa",
-      "versions": [
-        {
-          "version": "4.3.1",
-          "date": "2026-12-27",
-          "localizedDescription": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…",
-          "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.3.1/beecount-4.3.1-unsigned.ipa",
-          "size": 41212749,
-          "minOSVersion": "15.5"
-        }
-      ],
-      "subtitle": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "com.tntlikely.beecount",
-      "fullDate": "20261227113912",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…"
     },
     {
       "name": "语阅",
@@ -4909,36 +5389,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "This Telegram build adds iQTele, which logs deleted messages and edit history, lets you send files as voice or round video messages, and downloads…"
-    },
-    {
-      "name": "Crsel",
-      "bundleIdentifier": "com.frameoneapps.Crsel",
-      "developerName": "AppTesters IPA Repo",
-      "version": "1.7.7",
-      "versionDate": "2026-12-26",
-      "size": 132250481,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build unlocks the Pro features.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "1.7.7",
-          "date": "2026-12-26",
-          "localizedDescription": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build unlocks the Pro features.",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_@thisismanpreets_apptesters.org.ipa",
-          "size": 132250481,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build unlocks the Pro features.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
-      "bundleID": "com.frameoneapps.Crsel",
-      "fullDate": "20261226072440",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build unlocks the Pro features."
     },
     {
       "name": "极简TV",
@@ -5659,36 +6109,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Stndrd is a workout and fitness planning app that offers structured training programs and exercise guidance. This build unlocks the premium…"
-    },
-    {
-      "name": "ico-pc",
-      "bundleIdentifier": "com.defnf.icopc",
-      "developerName": "nathanialf",
-      "version": "0.12.8",
-      "versionDate": "2026-12-26",
-      "size": 11828653,
-      "minOSVersion": "15.0",
-      "localizedDescription": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles the rest.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/icon.png",
-      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.12.8",
-          "date": "2026-12-26",
-          "localizedDescription": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
-          "size": 11828653,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/icon.png",
-      "bundleID": "com.defnf.icopc",
-      "fullDate": "20261226015412",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…"
     },
     {
       "name": "DPIP",
@@ -6501,36 +6921,6 @@
       "versionDescription": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions."
     },
     {
-      "name": "Tieba Frosted",
-      "bundleIdentifier": "dev.local.tiebaFrosted",
-      "developerName": "ashshay",
-      "version": "2.0.2",
-      "versionDate": "2026-12-25",
-      "size": 11178576,
-      "minOSVersion": "15.0",
-      "localizedDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.0.2/TiebaFrosted-2.0.2-2043-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.0.2",
-          "date": "2026-12-25",
-          "localizedDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
-          "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.0.2/TiebaFrosted-2.0.2-2043-unsigned.ipa",
-          "size": 11178576,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "dev.local.tiebaFrosted",
-      "fullDate": "20261225144236",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface."
-    },
-    {
       "name": "MD3Music",
       "bundleIdentifier": "com.md3music.md3music",
       "developerName": "EPXiaohua",
@@ -7219,36 +7609,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
-    },
-    {
-      "name": "Koloro",
-      "bundleIdentifier": "org.skydomain.foodcamera",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.6.1",
-      "versionDate": "2026-12-24",
-      "size": 104826105,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the subscription features, so ignore the purchase pages and everything should work.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.6.1",
-          "date": "2026-12-24",
-          "localizedDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 104826105,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
-      "bundleID": "org.skydomain.foodcamera",
-      "fullDate": "20261224154305",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…"
     },
     {
       "name": "Trop",
@@ -9619,36 +9979,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "VeneraNext is a cross-platform comic reader built with Flutter that handles local comic files, WebDAV libraries, and third-party online comic…"
-    },
-    {
-      "name": "Cleanup",
-      "bundleIdentifier": "com.codeway.cleanerplus",
-      "developerName": "AppTesters IPA Repo",
-      "version": "6.31.0",
-      "versionDate": "2026-12-22",
-      "size": 77121648,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Cleanup scans your iPhone for duplicate photos, videos, and junk emails, then helps you merge duplicate contacts, compress videos, and free up storage. This build unlocks the premium subscription features.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "6.31.0",
-          "date": "2026-12-22",
-          "localizedDescription": "Cleanup scans your iPhone for duplicate photos, videos, and junk emails, then helps you merge duplicate contacts, compress videos, and free up…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 77121648,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Cleanup scans your iPhone for duplicate photos, videos, and junk emails, then helps you merge duplicate contacts, compress videos, and free up…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
-      "bundleID": "com.codeway.cleanerplus",
-      "fullDate": "20261222131546",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Cleanup scans your iPhone for duplicate photos, videos, and junk emails, then helps you merge duplicate contacts, compress videos, and free up…"
     },
     {
       "name": "FitnessAI",
@@ -14781,36 +15111,6 @@
       "versionDescription": "Synkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay…"
     },
     {
-      "name": "Robrix",
-      "bundleIdentifier": "rs.robius.robrix",
-      "developerName": "project-robius",
-      "version": "1.0.0",
-      "versionDate": "2026-12-17",
-      "size": 66656053,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
-      "downloadURL": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ios-aarch64.ipa",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-17",
-          "localizedDescription": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.",
-          "downloadURL": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ios-aarch64.ipa",
-          "size": 66656053,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
-      "bundleID": "rs.robius.robrix",
-      "fullDate": "20261217000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once."
-    },
-    {
       "name": "Moonfin",
       "bundleIdentifier": "org.moonfin.app",
       "developerName": "Moonfin-Client",
@@ -16579,36 +16879,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "ZFeed is a multi-source RSS reader for local feeds, Feedly and Inoreader, with native rich text, offline math formulas, an image-free mode, e-ink…"
-    },
-    {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "version": "2.0.5",
-      "versionDate": "2026-12-16",
-      "size": 1152643,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection, re-signing, or jailbreak required. Quit WeChat and back up your data first, as changing the cache can cause WeChat features to misbehave.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-      "versions": [
-        {
-          "version": "2.0.5",
-          "date": "2026-12-16",
-          "localizedDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-          "size": 1152643,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "WCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
-      "bundleID": "com.huami.wclab",
-      "fullDate": "20261216000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…"
     },
     {
       "name": "StikDebug",
@@ -19311,36 +19581,6 @@
       "versionDescription": "Castle Busters is a turn-based online PvP game where you build defenses, pick a crew, and smash your opponent's castle. This build adds a cheat menu…"
     },
     {
-      "name": "Alarmy",
-      "bundleIdentifier": "droom.sleepIfUCanFree",
-      "developerName": "@Sa1y0miii",
-      "version": "26.45.0",
-      "versionDate": "2026-12-12",
-      "size": 121798072,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Alarmy is an alarm clock app that makes you complete tasks, like solving puzzles or taking a photo, before it will stop ringing. This build unlocks the subscription features.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17399.png",
-      "downloadURL": "https://fastsign.dev/d/2481bwzr/sa1y0miii/17399-%E2%80%8E%20Alarmy_v26.45.0_tg@Sa1y0miii.ipa",
-      "versions": [
-        {
-          "version": "26.45.0",
-          "date": "2026-12-12",
-          "localizedDescription": "Alarmy is an alarm clock app that makes you complete tasks, like solving puzzles or taking a photo, before it will stop ringing. This build unlocks…",
-          "downloadURL": "https://fastsign.dev/d/2481bwzr/sa1y0miii/17399-%E2%80%8E%20Alarmy_v26.45.0_tg@Sa1y0miii.ipa",
-          "size": 121798072,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Alarmy is an alarm clock app that makes you complete tasks, like solving puzzles or taking a photo, before it will stop ringing. This build unlocks…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17399.png",
-      "bundleID": "droom.sleepIfUCanFree",
-      "fullDate": "20261212144545",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Alarmy is an alarm clock app that makes you complete tasks, like solving puzzles or taking a photo, before it will stop ringing. This build unlocks…"
-    },
-    {
       "name": "Fastdiet",
       "bundleIdentifier": "com.happy.fastdiet",
       "developerName": "@Sa1y0miii",
@@ -19401,36 +19641,6 @@
       "versionDescription": "Race Control is a Formula 1 companion app that puts session schedules, live timing, results and championship standings on your home screen through…"
     },
     {
-      "name": "红果鉴",
-      "bundleIdentifier": "com.duanju.duanjuApp",
-      "developerName": "xiaoguan521",
-      "version": "0.2.169",
-      "versionDate": "2026-12-12",
-      "size": 31826454,
-      "minOSVersion": "15.1",
-      "localizedDescription": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/xiaoguan521/guoapp/7d31dacc206c696cdf279fb32b0950d09b9ef9ba/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/xiaoguan521/guoapp/releases/download/v0.2.169/hongguojian-0.2.169+2182-ios.ipa",
-      "versions": [
-        {
-          "version": "0.2.169",
-          "date": "2026-12-12",
-          "localizedDescription": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…",
-          "downloadURL": "https://github.com/xiaoguan521/guoapp/releases/download/v0.2.169/hongguojian-0.2.169+2182-ios.ipa",
-          "size": 31826454,
-          "minOSVersion": "15.1"
-        }
-      ],
-      "subtitle": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/xiaoguan521/guoapp/7d31dacc206c696cdf279fb32b0950d09b9ef9ba/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "com.duanju.duanjuApp",
-      "fullDate": "20261212000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…"
-    },
-    {
       "name": "Mona",
       "bundleIdentifier": "com.deliacheminot.mona",
       "developerName": "mona-hrt",
@@ -19489,36 +19699,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "MeloX is a native NetEase Cloud Music client for iPhone, iPad, and Apple Watch, built in SwiftUI with a Liquid Glass look inspired by Apple Music…"
-    },
-    {
-      "name": "Kumone",
-      "bundleIdentifier": "sb.moe.kumone-ios",
-      "developerName": "missuo",
-      "version": "0.4.2",
-      "versionDate": "2026-12-12",
-      "size": 4772249,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers QR-code login, gray-track unblocking, synced lyrics with translations, artwork-tinted now playing, and playlist management, in English and Simplified Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
-      "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
-      "versions": [
-        {
-          "version": "0.4.2",
-          "date": "2026-12-12",
-          "localizedDescription": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers…",
-          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
-          "size": 4772249,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
-      "bundleID": "sb.moe.kumone-ios",
-      "fullDate": "20261212000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers…"
     },
     {
       "name": "Camlo",
@@ -19701,36 +19881,6 @@
       "versionDescription": "BattleTask turns your daily chores and routines into a gamified to-do RPG, using quest-style tasks to keep you motivated. This build unlocks the…"
     },
     {
-      "name": "Bookshelf",
-      "bundleIdentifier": "alexgerrese.summarize",
-      "developerName": "@Sa1y0miii",
-      "version": "2.18.20",
-      "versionDate": "2026-12-11",
-      "size": 216701502,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Bookshelf is a reading tracker for logging books you own, are reading, or want to read, with lists and progress tracking. This build unlocks the subscription features.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17363.png",
-      "downloadURL": "https://fastsign.dev/d/2481bwzr/sa1y0miii/17363-%E2%80%8EBookshelf_v2.18.20_tg@Sa1y0miii.ipa",
-      "versions": [
-        {
-          "version": "2.18.20",
-          "date": "2026-12-11",
-          "localizedDescription": "Bookshelf is a reading tracker for logging books you own, are reading, or want to read, with lists and progress tracking. This build unlocks the…",
-          "downloadURL": "https://fastsign.dev/d/2481bwzr/sa1y0miii/17363-%E2%80%8EBookshelf_v2.18.20_tg@Sa1y0miii.ipa",
-          "size": 216701502,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Bookshelf is a reading tracker for logging books you own, are reading, or want to read, with lists and progress tracking. This build unlocks the…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17363.png",
-      "bundleID": "alexgerrese.summarize",
-      "fullDate": "20261211223046",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Bookshelf is a reading tracker for logging books you own, are reading, or want to read, with lists and progress tracking. This build unlocks the…"
-    },
-    {
       "name": "Вслед",
       "bundleIdentifier": "com.alex.petnear",
       "developerName": "@ipa_dark",
@@ -19819,36 +19969,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Planty is a plant care app that identifies plants and helps you keep them healthy. This build unlocks the premium subscription features, so just…"
-    },
-    {
-      "name": "Zangetsu",
-      "bundleIdentifier": "com.spyou.zangetsu",
-      "developerName": "Spyou",
-      "version": "2.3.6",
-      "versionDate": "2026-12-11",
-      "size": 69038309,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling everything from sources you add yourself.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Spyou/Zangetsu/547a1e9e2609111d04f712a55a37ba6a422747a6/assets/brand/icons/ios/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6+23704-iOS.ipa",
-      "versions": [
-        {
-          "version": "2.3.6",
-          "date": "2026-12-11",
-          "localizedDescription": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling everything from sources you add yourself.",
-          "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6+23704-iOS.ipa",
-          "size": 69038309,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling everything from sources you add yourself.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Spyou/Zangetsu/547a1e9e2609111d04f712a55a37ba6a422747a6/assets/brand/icons/ios/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "bundleID": "com.spyou.zangetsu",
-      "fullDate": "20261211000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling everything from sources you add yourself."
     },
     {
       "name": "Yet Another LuCI App",
@@ -20929,36 +21049,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "FitWoody is an activity tracker for logging workouts and daily movement. This build unlocks the subscription features."
-    },
-    {
-      "name": "Spotify",
-      "bundleIdentifier": "app.pegasus6716.nectarine107",
-      "developerName": "@ipavault",
-      "version": "9.2.2",
-      "versionDate": "2026-12-09",
-      "size": 143662698,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Spotify build combining Chroma's Liquid Glass redesign with EeveeSpotify for Premium features and ad blocking. Chroma settings live under your profile picture, and EeveeSpotify settings sit inside Spotify's own settings menu.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1779.png",
-      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/1779-Spotify%209.2.2%20%28Chroma+Eevee+Pixie%29.ipa",
-      "versions": [
-        {
-          "version": "9.2.2",
-          "date": "2026-12-09",
-          "localizedDescription": "Spotify build combining Chroma's Liquid Glass redesign with EeveeSpotify for Premium features and ad blocking. Chroma settings live under your…",
-          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/1779-Spotify%209.2.2%20%28Chroma+Eevee+Pixie%29.ipa",
-          "size": 143662698,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: EeveeSpotify, SpotifyAudioProbe, spotifyglass",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1779.png",
-      "bundleID": "app.pegasus6716.nectarine107",
-      "fullDate": "20261209084653",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Spotify build combining Chroma's Liquid Glass redesign with EeveeSpotify for Premium features and ad blocking. Chroma settings live under your…"
     },
     {
       "name": "NepTune",
@@ -29601,36 +29691,6 @@
       "versionDescription": "Carbon Diet Coach is a nutrition app that tracks your calories and macros, reviews your weekly weigh-ins, and adjusts your targets with an…"
     },
     {
-      "name": "Meelo",
-      "bundleIdentifier": "com.arthichaud.meelo",
-      "developerName": "Arthi-chaud",
-      "version": "3.13.2",
-      "versionDate": "2026-11-06",
-      "size": 39369116,
-      "minOSVersion": "16.4",
-      "localizedDescription": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your collection from your server rather than from a commercial catalog.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
-      "downloadURL": "https://github.com/Arthi-chaud/Meelo/releases/download/v3.13.2/Meelo.ipa",
-      "versions": [
-        {
-          "version": "3.13.2",
-          "date": "2026-11-06",
-          "localizedDescription": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
-          "downloadURL": "https://github.com/Arthi-chaud/Meelo/releases/download/v3.13.2/Meelo.ipa",
-          "size": 39369116,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
-      "bundleID": "com.arthichaud.meelo",
-      "fullDate": "20261106000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…"
-    },
-    {
       "name": "Amgi",
       "bundleIdentifier": "com.amgiapp.AmgiApp",
       "developerName": "antigluten",
@@ -33439,36 +33499,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Roam Control lets you set a fixed reported location, preview and simulate Apple Maps walking routes, and save favourites and history from a single…"
-    },
-    {
-      "name": "Asspp",
-      "bundleIdentifier": "wiki.qaq.Asspp",
-      "developerName": "Lakr233",
-      "version": "4.2.0",
-      "versionDate": "2026-10-20",
-      "size": 16458246,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing out of your device. Downloads use your own Apple ID, so a secondary or burner account is strongly recommended.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp",
-      "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
-      "versions": [
-        {
-          "version": "4.2.0",
-          "date": "2026-10-20",
-          "localizedDescription": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing…",
-          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
-          "size": 16458246,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp",
-      "bundleID": "wiki.qaq.Asspp",
-      "fullDate": "20261020000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing…"
     },
     {
       "name": "unc0ver",
@@ -80631,6 +80661,36 @@
       "versionDescription": "Bunpo is a language learning app that teaches Japanese, Korean, Spanish, French, and several other languages through short bite-sized lessons. This…"
     },
     {
+      "name": "Bookshelf",
+      "bundleIdentifier": "alexgerrese.summarize",
+      "developerName": "AppTesters IPA Repo",
+      "version": "2.18.9",
+      "versionDate": "2025-12-23",
+      "size": 213803458,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Bookshelf is a reading companion that tracks the books you read and lets you chat with an AI librarian. This build has the premium subscription unlocked, so paid features are available without a purchase.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/alexgerrese.summarize.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2025/Bookshelf_2.18.9_Premium_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "2.18.9",
+          "date": "2025-12-23",
+          "localizedDescription": "Bookshelf is a reading companion that tracks the books you read and lets you chat with an AI librarian. This build has the premium subscription…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2025/Bookshelf_2.18.9_Premium_@thisismanpreets_apptesters.org.ipa",
+          "size": 213803458,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Bookshelf is a reading companion that tracks the books you read and lets you chat with an AI librarian. This build has the premium subscription…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/alexgerrese.summarize.png",
+      "bundleID": "alexgerrese.summarize",
+      "fullDate": "20251223000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Bookshelf is a reading companion that tracks the books you read and lets you chat with an AI librarian. This build has the premium subscription…"
+    },
+    {
       "name": "Brite",
       "bundleIdentifier": "io.konveier.timo",
       "developerName": "AppTesters IPA Repo",
@@ -83389,6 +83449,36 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "PackRepeat is a packing list app that helps you build reusable, shareable checklists organized by bag or traveler, with document storage and weather…"
+    },
+    {
+      "name": "Alarmy",
+      "bundleIdentifier": "droom.sleepIfUCanFree",
+      "developerName": "AppTesters IPA Repo",
+      "version": "25.42.0",
+      "versionDate": "2025-11-16",
+      "size": 121551902,
+      "minOSVersion": "10.0",
+      "localizedDescription": "Alarmy is an alarm clock app that makes you complete missions, like solving math problems or taking a photo, before it will stop ringing. This build has premium unlocked, so the paid features are available without a subscription.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/droom.sleepIfUCanFree.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2025/Alarmy_25.42.0_Premium_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "25.42.0",
+          "date": "2025-11-16",
+          "localizedDescription": "Alarmy is an alarm clock app that makes you complete missions, like solving math problems or taking a photo, before it will stop ringing. This build…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2025/Alarmy_25.42.0_Premium_@thisismanpreets_apptesters.org.ipa",
+          "size": 121551902,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Alarmy is an alarm clock app that makes you complete missions, like solving math problems or taking a photo, before it will stop ringing. This build…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/droom.sleepIfUCanFree.png",
+      "bundleID": "droom.sleepIfUCanFree",
+      "fullDate": "20251116000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Alarmy is an alarm clock app that makes you complete missions, like solving math problems or taking a photo, before it will stop ringing. This build…"
     },
     {
       "name": "Tooboo",

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T06:16:08.933726+00:00",
-  "appCount": 3461,
+  "updatedAt": "2026-12-30T14:25:07.275382+00:00",
+  "appCount": 3464,
   "sources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "name": "Alan's Gigantic Repo",
-      "apps": 16596
+      "apps": 16579
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
@@ -75,7 +75,7 @@
     {
       "url": "https://repo.owo.network/",
       "name": "OwO Source",
-      "apps": 155
+      "apps": 162
     },
     {
       "url": "https://raw.githubusercontent.com/Balackburn/YTLitePlusAltstore/main/apps.json",
