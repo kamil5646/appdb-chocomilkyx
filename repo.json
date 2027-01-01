@@ -111,6 +111,246 @@
       "versionDescription": "Spotify with cracked Chroma 1.4.0 + pixie, with every feature unlocked, including the workshop, lyrics, updates and Sing voice models. Available in…"
     },
     {
+      "name": "Astral 0.98.0 (Discord 359.1 App Store) - IPAVault - Patched",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "TubeVault",
+      "version": "359.1_0.98.0",
+      "versionDate": "2027-01-01",
+      "size": 115935515,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+      "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20359.1%20%28astral%200.98.0%29%20%5B@ipavault%5D.ipa",
+      "versions": [
+        {
+          "version": "359.1_0.98.0",
+          "date": "2027-01-01",
+          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Discord%20359.1%20%28astral%200.98.0%29%20%5B@ipavault%5D.ipa",
+          "size": 115935515,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Tweaks: astral",
+      "tintColor": "000000",
+      "icon": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+      "bundleID": "com.hammerandchisel.discord",
+      "fullDate": "20270101192240",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+    },
+    {
+      "name": "iOS ONLY!! OpenTubeX (0.39.2)",
+      "bundleIdentifier": "org.opentubex.app",
+      "developerName": "TubeVault",
+      "version": "0.39.2",
+      "versionDate": "2027-01-01",
+      "size": 59508602,
+      "minOSVersion": "17.4",
+      "localizedDescription": "OpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and history stay on your device unless you enable sync, and the iOS and iPadOS builds are experimental.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://repo.ballermc.com/tubevault/OpenTubeX-logo.png",
+      "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.39.2-ios.ipa",
+      "versions": [
+        {
+          "version": "0.39.2",
+          "date": "2027-01-01",
+          "localizedDescription": "OpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and…",
+          "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.39.2-ios.ipa",
+          "size": 59508602,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "OpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and…",
+      "tintColor": "000000",
+      "icon": "https://repo.ballermc.com/tubevault/OpenTubeX-logo.png",
+      "bundleID": "org.opentubex.app",
+      "fullDate": "20270101192240",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "OpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and…"
+    },
+    {
+      "name": "SnapEdit",
+      "bundleIdentifier": "com.sfun.snapedit",
+      "developerName": "AppTesters IPA Repo",
+      "version": "6.36",
+      "versionDate": "2027-01-01",
+      "size": 111196782,
+      "minOSVersion": "15.0",
+      "localizedDescription": "SnapEdit is an AI photo editor for removing unwanted objects, enhancing image quality, and cleaning up photos. It also packs more features than the simpler Object Removal app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SnapEdit_6.36_Pro_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "6.36",
+          "date": "2027-01-01",
+          "localizedDescription": "SnapEdit is an AI photo editor for removing unwanted objects, enhancing image quality, and cleaning up photos. It also packs more features than the…",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SnapEdit_6.36_Pro_@thisismanpreets_apptesters.org.ipa",
+          "size": 111196782,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "SnapEdit is an AI photo editor for removing unwanted objects, enhancing image quality, and cleaning up photos. It also packs more features than the…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
+      "bundleID": "com.sfun.snapedit",
+      "fullDate": "20270101190742",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "SnapEdit is an AI photo editor for removing unwanted objects, enhancing image quality, and cleaning up photos. It also packs more features than the…"
+    },
+    {
+      "name": "WhatsApp (WG)",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "iOSDecrypted",
+      "version": "26.49.75",
+      "versionDate": "2027-01-01",
+      "size": 204669062,
+      "minOSVersion": "15.5",
+      "localizedDescription": "WhatsApp with Watusi and WGold, adding privacy controls like freezing your last seen, disabling read receipts and hiding typing indicators, plus ghost mode, hidden status views and status saving. Use it as a linked device only, since signing in with your phone number can risk your chat history or account.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/iosdecrypted/269782.png",
+      "downloadURL": "https://fastsign.dev/d/conl810q/iosdecrypted/269782-%5BTG@wabeta_ipa%5D_26.49.75_WG.ipa",
+      "versions": [
+        {
+          "version": "26.49.75",
+          "date": "2027-01-01",
+          "localizedDescription": "WhatsApp with Watusi and WGold, adding privacy controls like freezing your last seen, disabling read receipts and hiding typing indicators, plus…",
+          "downloadURL": "https://fastsign.dev/d/conl810q/iosdecrypted/269782-%5BTG@wabeta_ipa%5D_26.49.75_WG.ipa",
+          "size": 204669062,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "subtitle": "Tweaks: WGold, BlockWAUpdates",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/iosdecrypted/269782.png",
+      "bundleID": "net.whatsapp.WhatsApp",
+      "fullDate": "20270101190742",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "WhatsApp with Watusi and WGold, adding privacy controls like freezing your last seen, disabling read receipts and hiding typing indicators, plus…"
+    },
+    {
+      "name": "Spotify (Retrine 1.0.5 b10 · no plugins)",
+      "bundleIdentifier": "app.pegasus6716.nectarine107",
+      "developerName": "@ipavault",
+      "version": "9.2.10",
+      "versionDate": "2027-01-01",
+      "size": 188817302,
+      "minOSVersion": "16.1",
+      "localizedDescription": "Spotify with Retrine, a Vitrine fork that adds 17 lyrics sources with word-synced lines, karaoke vocal reduction, translation and Picture in Picture lyrics, plus custom Metal shaders, player backgrounds and 48 app icons.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2281.png",
+      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2281-Spotify%209.2.10%20%28Retrine%201.0.5-b10%29%20No%20Plugins.ipa",
+      "versions": [
+        {
+          "version": "9.2.10",
+          "date": "2027-01-01",
+          "localizedDescription": "Spotify with Retrine, a Vitrine fork that adds 17 lyrics sources with word-synced lines, karaoke vocal reduction, translation and Picture in Picture…",
+          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2281-Spotify%209.2.10%20%28Retrine%201.0.5-b10%29%20No%20Plugins.ipa",
+          "size": 188817302,
+          "minOSVersion": "16.1"
+        }
+      ],
+      "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2281.png",
+      "bundleID": "app.pegasus6716.nectarine107",
+      "fullDate": "20270101180741",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Spotify with Retrine, a Vitrine fork that adds 17 lyrics sources with word-synced lines, karaoke vocal reduction, translation and Picture in Picture…"
+    },
+    {
+      "name": "GoldenNugget",
+      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
+      "developerName": "@ipavault",
+      "version": "10.3",
+      "versionDate": "2027-01-01",
+      "size": 10788516,
+      "minOSVersion": "26.0",
+      "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files.\n\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the required dependencies first before using it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2278.png",
+      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2278-GoldenNuggetMobile%2010.3.ipa",
+      "versions": [
+        {
+          "version": "10.3",
+          "date": "2027-01-01",
+          "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files.\n\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…",
+          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2278-GoldenNuggetMobile%2010.3.ipa",
+          "size": 10788516,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "GoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2278.png",
+      "bundleID": "com.goldenshq.goldennuggetmobile",
+      "fullDate": "20270101173742",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files.\n\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…"
+    },
+    {
+      "name": "Cyanide Terminus",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "@ipavault",
+      "version": "2.0.14",
+      "versionDate": "2027-01-01",
+      "size": 8547986,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide is an open-source tweak runner and system customization toolkit that lets you apply SpringBoard tweaks, themes and system utilities without a jailbreak. This 2.0 build runs on Terminus and supports only the specific iPhone models and iOS builds listed in the release notes.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2277.png",
+      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2277-Cyanide%202.0.14%20Beta%2012.ipa",
+      "versions": [
+        {
+          "version": "2.0.14",
+          "date": "2027-01-01",
+          "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide is an open-source tweak runner and system customization toolkit that lets you apply SpringBoard tweaks, themes and system utilities without…",
+          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2277-Cyanide%202.0.14%20Beta%2012.ipa",
+          "size": 8547986,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Cyanide is an open-source tweak runner and system customization toolkit that lets you apply SpringBoard tweaks, themes and system utilities without…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2277.png",
+      "bundleID": "com.zeroxjf.ios-cyanide1",
+      "fullDate": "20270101173742",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide is an open-source tweak runner and system customization toolkit that lets you apply SpringBoard tweaks, themes and system utilities without…"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "@ipavault",
+      "version": "3.9.9",
+      "versionDate": "2027-01-01",
+      "size": 22845097,
+      "minOSVersion": "26.0",
+      "localizedDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nSamae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status bar, plus hidden system tweaks and device restrictions, all with automatic backups. It works without a jailbreak, and you pick a folder once to grant access.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2276.png",
+      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2276-Samae%203.9.9.ipa",
+      "versions": [
+        {
+          "version": "3.9.9",
+          "date": "2027-01-01",
+          "localizedDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nSamae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status…",
+          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2276-Samae%203.9.9.ipa",
+          "size": 22845097,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "Samae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2276.png",
+      "bundleID": "com.hitori.samae",
+      "fullDate": "20270101173742",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nSamae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status…"
+    },
+    {
       "name": "Apollo",
       "bundleIdentifier": "com.christianselig.Apollo",
       "developerName": "@ipavault",
@@ -139,6 +379,66 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
+    },
+    {
+      "name": "Snapcat",
+      "bundleIdentifier": "com.ali.Snapcat",
+      "developerName": "@ipastar",
+      "version": "1.1.42",
+      "versionDate": "2027-01-01",
+      "size": 59399650,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Snapcat is an unofficial Snapchat client with snaps, chats, calls, Spotlight and Snap Map. It isn't made by Snap, and you sign in with your Snapchat account.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipastar/163.png",
+      "downloadURL": "https://fastsign.dev/d/conl810q/ipastar/163-Snapcat_v1.1.42.ipa",
+      "versions": [
+        {
+          "version": "1.1.42",
+          "date": "2027-01-01",
+          "localizedDescription": "Snapcat is an unofficial Snapchat client with snaps, chats, calls, Spotlight and Snap Map. It isn't made by Snap, and you sign in with your Snapchat…",
+          "downloadURL": "https://fastsign.dev/d/conl810q/ipastar/163-Snapcat_v1.1.42.ipa",
+          "size": 59399650,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Snapcat is an unofficial Snapchat client with snaps, chats, calls, Spotlight and Snap Map. It isn't made by Snap, and you sign in with your Snapchat…",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/ipastar/163.png",
+      "bundleID": "com.ali.Snapcat",
+      "fullDate": "20270101142240",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Snapcat is an unofficial Snapchat client with snaps, chats, calls, Spotlight and Snap Map. It isn't made by Snap, and you sign in with your Snapchat…"
+    },
+    {
+      "name": "CarX Street",
+      "bundleIdentifier": "com.carxtech.sr",
+      "developerName": "@kamohacks",
+      "version": "1.26.1",
+      "versionDate": "2027-01-01",
+      "size": 1324142469,
+      "minOSVersion": "10.0",
+      "localizedDescription": "An open-world street racing game where you tune cars and race through Sunset City. This build adds an iGameGod overlay with cheat options including unlimited cash and gold, max level, all cars unlocked, unlimited fuel and unlimited nitro.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17214.png",
+      "downloadURL": "https://fastsign.dev/d/conl810q/kamohacks/17214-CarX%20Street%20-%20KamoHacks%20%5B1.26.1%5D.ipa",
+      "versions": [
+        {
+          "version": "1.26.1",
+          "date": "2027-01-01",
+          "localizedDescription": "An open-world street racing game where you tune cars and race through Sunset City. This build adds an iGameGod overlay with cheat options including…",
+          "downloadURL": "https://fastsign.dev/d/conl810q/kamohacks/17214-CarX%20Street%20-%20KamoHacks%20%5B1.26.1%5D.ipa",
+          "size": 1324142469,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "subtitle": "Tweaks: iGameGod",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/kamohacks/17214.png",
+      "bundleID": "com.carxtech.sr",
+      "fullDate": "20270101082240",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "An open-world street racing game where you tune cars and race through Sunset City. This build adds an iGameGod overlay with cheat options including…"
     },
     {
       "name": "Mornye",
@@ -199,6 +499,576 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Darkroom is a photo and video editor for iPhone and iPad with pro-grade tools for color, curves, and presets. This patched build unlocks the…"
+    },
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "version": "3.2.4",
+      "versionDate": "2027-01-01",
+      "size": 21189714,
+      "minOSVersion": "26.0",
+      "localizedDescription": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with Anime4K upscaling, Bangumi tracking, schedules, downloads, and WebDAV backup.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+      "versions": [
+        {
+          "version": "3.2.4",
+          "date": "2027-01-01",
+          "localizedDescription": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+          "size": 21189714,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
+      "bundleID": "com.linkpass.kazumi",
+      "fullDate": "20270101145242",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…"
+    },
+    {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "developerName": "Altria",
+      "version": "1.36.0",
+      "versionDate": "2027-01-01",
+      "size": 29197559,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and account set up before you can use it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.36.0+177-g58b4ecbebc52/Jellume-1.36.0-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.36.0",
+          "date": "2027-01-01",
+          "localizedDescription": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.36.0+177-g58b4ecbebc52/Jellume-1.36.0-ios-unsigned.ipa",
+          "size": 29197559,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "bundleID": "app.altriayu.jellume",
+      "fullDate": "20270101145242",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…"
+    },
+    {
+      "name": "ARMSX2",
+      "bundleIdentifier": "com.armsx2.ios",
+      "developerName": "ARMSX2",
+      "version": "2.7.0",
+      "versionDate": "2027-01-01",
+      "size": 57033854,
+      "minOSVersion": "17.4",
+      "localizedDescription": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or gaming handheld.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.7.0/ARMSX2-iOS-2.7.0.ipa",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2027-01-01",
+          "localizedDescription": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.7.0/ARMSX2-iOS-2.7.0.ipa",
+          "size": 57033854,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
+      "bundleID": "com.armsx2.ios",
+      "fullDate": "20270101145242",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "version": "3.4.0",
+      "versionDate": "2027-01-01",
+      "size": 69461021,
+      "minOSVersion": "17.0",
+      "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2027-01-01",
+          "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+          "size": 69461021,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "bundleID": "com.pxx917144686.App",
+      "fullDate": "20270101145242",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
+    },
+    {
+      "name": "NoScroll",
+      "bundleIdentifier": "com.publikhq.noscroll",
+      "developerName": "Blueturboguy07",
+      "version": "0.1.18",
+      "versionDate": "2027-01-01",
+      "size": 637513,
+      "minOSVersion": "17.0",
+      "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.18/NoScroll-0.1.18.ipa",
+      "versions": [
+        {
+          "version": "0.1.18",
+          "date": "2027-01-01",
+          "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+          "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.18/NoScroll-0.1.18.ipa",
+          "size": 637513,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "bundleID": "com.publikhq.noscroll",
+      "fullDate": "20270101145214",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
+    },
+    {
+      "name": "RyukGram (No Plugins, iOS 15)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Ryuk",
+      "version": "460.0.0",
+      "versionDate": "2027-01-01",
+      "size": 335075257,
+      "minOSVersion": "15.0",
+      "localizedDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD downloads, feed filters, ad and suggested content blocking, privacy options, and a private media library, and is backported to run on iOS 15.0 and up.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "downloadURL": "https://source.ryuksign.com/ipas/fcc9bca737826512e115.ipa",
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2027-01-01",
+          "localizedDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…",
+          "downloadURL": "https://source.ryuksign.com/ipas/fcc9bca737826512e115.ipa",
+          "size": 335075257,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Tweaks: RyukGram, FLEXing",
+      "tintColor": "000000",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "bundleID": "com.burbn.instagram",
+      "fullDate": "20270101140742",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "RyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…"
+    },
+    {
+      "name": "RyukGram (Duplicate, iOS 15)",
+      "bundleIdentifier": "com.ryuk.ryukgram",
+      "developerName": "Ryuk",
+      "version": "460.0.0",
+      "versionDate": "2027-01-01",
+      "size": 335075245,
+      "minOSVersion": "15.0",
+      "localizedDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "downloadURL": "https://source.ryuksign.com/ipas/43670cd04635b78dc1fd.ipa",
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2027-01-01",
+          "localizedDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
+          "downloadURL": "https://source.ryuksign.com/ipas/43670cd04635b78dc1fd.ipa",
+          "size": 335075245,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Tweaks: FLEXing",
+      "tintColor": "000000",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "bundleID": "com.ryuk.ryukgram",
+      "fullDate": "20270101140742",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once."
+    },
+    {
+      "name": "Flux",
+      "bundleIdentifier": "org.omarchy.flux.ios",
+      "developerName": "bjarneo",
+      "version": "0.24.0",
+      "versionDate": "2027-01-01",
+      "size": 10647449,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback, and use the phone's camera from the desktop.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+      "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.24.0/flux-ios-0.24.0.ipa",
+      "versions": [
+        {
+          "version": "0.24.0",
+          "date": "2027-01-01",
+          "localizedDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
+          "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.24.0/flux-ios-0.24.0.ipa",
+          "size": 10647449,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+      "bundleID": "org.omarchy.flux.ios",
+      "fullDate": "20270101132213",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "version": "2.7.5",
+      "versionDate": "2027-01-01",
+      "size": 14078940,
+      "minOSVersion": "17.4",
+      "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+      "versions": [
+        {
+          "version": "2.7.5",
+          "date": "2027-01-01",
+          "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+          "size": 14078940,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "subtitle": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "bundleID": "com.frizzlem.sideinstaller",
+      "fullDate": "20270101115214",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…"
+    },
+    {
+      "name": "Laya",
+      "bundleIdentifier": "com.music.laya",
+      "developerName": "impin2rex",
+      "version": "1.10.2",
+      "versionDate": "2027-01-01",
+      "size": 58505987,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Laya is a music player that streams lossless audio from several services.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/impin2rex/Laya/484b1a97049e5ade05c6c372396e6e482fb1ff4b/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.2/Laya-1.10.2-ios.ipa",
+      "versions": [
+        {
+          "version": "1.10.2",
+          "date": "2027-01-01",
+          "localizedDescription": "Laya is a music player that streams lossless audio from several services.",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.2/Laya-1.10.2-ios.ipa",
+          "size": 58505987,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Laya is a music player that streams lossless audio from several services.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/impin2rex/Laya/484b1a97049e5ade05c6c372396e6e482fb1ff4b/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "bundleID": "com.music.laya",
+      "fullDate": "20270101103713",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Laya is a music player that streams lossless audio from several services."
+    },
+    {
+      "name": "Empo",
+      "bundleIdentifier": "sh.mateo.empo",
+      "developerName": "mateo-m",
+      "version": "0.14.5",
+      "versionDate": "2027-01-01",
+      "size": 102940069,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
+      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.5/Empo-ios.ipa",
+      "versions": [
+        {
+          "version": "0.14.5",
+          "date": "2027-01-01",
+          "localizedDescription": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.5/Empo-ios.ipa",
+          "size": 102940069,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
+      "bundleID": "sh.mateo.empo",
+      "fullDate": "20270101100714",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included."
+    },
+    {
+      "name": "Plozz",
+      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
+      "developerName": "brandomoore",
+      "version": "2026.12.27",
+      "versionDate": "2027-01-01",
+      "size": 89185126,
+      "minOSVersion": "18.0",
+      "localizedDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
+      "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "2026.12.27",
+          "date": "2027-01-01",
+          "localizedDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-ios-unsigned.ipa",
+          "size": 89185126,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
+      "bundleID": "com.thatcube.Plozz.selfbuild",
+      "fullDate": "20270101100714",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection."
+    },
+    {
+      "name": "Calibre Web Companion",
+      "bundleIdentifier": "de.doen1el.calibrewebcompanion.app",
+      "developerName": "doen1el",
+      "version": "2.3.19",
+      "versionDate": "2027-01-01",
+      "size": 17964933,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.19/calibre_web_companion_unsigned.ipa",
+      "versions": [
+        {
+          "version": "2.3.19",
+          "date": "2027-01-01",
+          "localizedDescription": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
+          "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.19/calibre_web_companion_unsigned.ipa",
+          "size": 17964933,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "bundleID": "de.doen1el.calibrewebcompanion.app",
+      "fullDate": "20270101095213",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader."
+    },
+    {
+      "name": "NextTodo",
+      "bundleIdentifier": "cn.juniexd.nexttodo",
+      "developerName": "JunieXD",
+      "version": "1.10.1596",
+      "versionDate": "2027-01-01",
+      "size": 14262516,
+      "minOSVersion": "16.0",
+      "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and supports Chinese and English.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.10.1596/NextTodo-ios.ipa",
+      "versions": [
+        {
+          "version": "1.10.1596",
+          "date": "2027-01-01",
+          "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
+          "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.10.1596/NextTodo-ios.ipa",
+          "size": 14262516,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "bundleID": "cn.juniexd.nexttodo",
+      "fullDate": "20270101092213",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…"
+    },
+    {
+      "name": "RawLab",
+      "bundleIdentifier": "com.example.RawLab",
+      "developerName": "dancancer",
+      "version": "0.20.0",
+      "versionDate": "2027-01-01",
+      "size": 145709496,
+      "minOSVersion": "18.0",
+      "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
+      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.20.0/RawLab-iOS-0.20.0-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.20.0",
+          "date": "2027-01-01",
+          "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
+          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.20.0/RawLab-iOS-0.20.0-unsigned.ipa",
+          "size": 145709496,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "subtitle": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
+      "bundleID": "com.example.RawLab",
+      "fullDate": "20270101072213",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
+    },
+    {
+      "name": "Switchboard",
+      "bundleIdentifier": "com.garfiec.librechat.ios",
+      "developerName": "garfiec",
+      "version": "2027.01.0",
+      "versionDate": "2027-01-01",
+      "size": 54136252,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline chats and widgets for quick access.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/garfiec/Librechat-Mobile/b1877d50a077df631b2a483c09a0997fcc9ba190/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024@1x.png",
+      "downloadURL": "https://github.com/garfiec/Librechat-Mobile/releases/download/v2027.01.0/switchboard-v2027.01.0.ipa",
+      "versions": [
+        {
+          "version": "2027.01.0",
+          "date": "2027-01-01",
+          "localizedDescription": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…",
+          "downloadURL": "https://github.com/garfiec/Librechat-Mobile/releases/download/v2027.01.0/switchboard-v2027.01.0.ipa",
+          "size": 54136252,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/garfiec/Librechat-Mobile/b1877d50a077df631b2a483c09a0997fcc9ba190/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024@1x.png",
+      "bundleID": "com.garfiec.librechat.ios",
+      "fullDate": "20270101070713",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…"
+    },
+    {
+      "name": "Swiftlili",
+      "bundleIdentifier": "life.vae.Swiftlili",
+      "developerName": "un1dea",
+      "version": "2.2.5",
+      "versionDate": "2027-01-01",
+      "size": 10991395,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Swiftlili is an unofficial native Bilibili client for iPhone, iPad, Apple TV and macOS, built with SwiftUI, UIKit and AVFoundation in a liquid glass style.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/icon.webp",
+      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.5/Swiftlili-2.2.5-iOS.ipa",
+      "versions": [
+        {
+          "version": "2.2.5",
+          "date": "2027-01-01",
+          "localizedDescription": "Swiftlili is an unofficial native Bilibili client for iPhone, iPad, Apple TV and macOS, built with SwiftUI, UIKit and AVFoundation in a liquid glass…",
+          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.5/Swiftlili-2.2.5-iOS.ipa",
+          "size": 10991395,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Swiftlili is an unofficial native Bilibili client for iPhone, iPad, Apple TV and macOS, built with SwiftUI, UIKit and AVFoundation in a liquid glass…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/icon.webp",
+      "bundleID": "life.vae.Swiftlili",
+      "fullDate": "20270101065240",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Swiftlili is an unofficial native Bilibili client for iPhone, iPad, Apple TV and macOS, built with SwiftUI, UIKit and AVFoundation in a liquid glass…"
+    },
+    {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "developerName": "CKopoer",
+      "version": "1.3.5",
+      "versionDate": "2027-01-01",
+      "size": 49595076,
+      "minOSVersion": "15.0",
+      "localizedDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments, cloud watch history, local resume, and a download queue with offline playback.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5+2/BiliSail-1.3.5+2-ios-arm64-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.3.5",
+          "date": "2027-01-01",
+          "localizedDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5+2/BiliSail-1.3.5+2-ios-arm64-unsigned.ipa",
+          "size": 49595076,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
+      "bundleID": "dev.bilisail.bilisail",
+      "fullDate": "20270101065240",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…"
+    },
+    {
+      "name": "Audion",
+      "bundleIdentifier": "com.audionplayer.audion",
+      "developerName": "dupitydumb",
+      "version": "1.6.7",
+      "versionDate": "2027-01-01",
+      "size": 14904032,
+      "minOSVersion": "14.0",
+      "localizedDescription": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
+      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.7/Audion-1.6.7-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.6.7",
+          "date": "2027-01-01",
+          "localizedDescription": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.7/Audion-1.6.7-ios-unsigned.ipa",
+          "size": 14904032,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "subtitle": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
+      "bundleID": "com.audionplayer.audion",
+      "fullDate": "20270101065213",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified."
     },
     {
       "name": "Polaris",
@@ -471,6 +1341,36 @@
       "versionDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
     },
     {
+      "name": "Tether",
+      "bundleIdentifier": "com.vsvirskyi.phoneshare",
+      "developerName": "Viktor Svirsky",
+      "version": "1.19.0",
+      "versionDate": "2027-01-01",
+      "size": 7313453,
+      "minOSVersion": "26.0",
+      "localizedDescription": "Tether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as its own traffic instead of hotspot data. Devices that only support a proxy can use Tether's HTTP and SOCKS5 proxy instead, though games and apps that skip the proxy still count as hotspot data.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/icon.webp",
+      "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
+      "versions": [
+        {
+          "version": "1.19.0",
+          "date": "2027-01-01",
+          "localizedDescription": "Tether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as…",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
+          "size": 7313453,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "Tether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/icon.webp",
+      "bundleID": "com.vsvirskyi.phoneshare",
+      "fullDate": "20270101015214",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "Tether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as…"
+    },
+    {
       "name": "Nightjar",
       "bundleIdentifier": "io.github.ramazankara.nightjar.ios",
       "developerName": "RamazanKara",
@@ -499,36 +1399,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad."
-    },
-    {
-      "name": "Tether",
-      "bundleIdentifier": "com.vsvirskyi.phoneshare",
-      "developerName": "viktor-svirsky",
-      "version": "1.19.0",
-      "versionDate": "2027-01-01",
-      "size": 7313453,
-      "minOSVersion": "26.0",
-      "localizedDescription": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
-      "versions": [
-        {
-          "version": "1.19.0",
-          "date": "2027-01-01",
-          "localizedDescription": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
-          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
-          "size": 7313453,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "bundleID": "com.vsvirskyi.phoneshare",
-      "fullDate": "20270101015214",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…"
     },
     {
       "name": "VeneraX",
@@ -681,36 +1551,6 @@
       "versionDescription": "MDClock is a crafted clock app for studying, working, and daily life, and a 2022 Apple Design Award finalist. This build comes with the Pro features…"
     },
     {
-      "name": "Discord (Astral 0.96.1)",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "astral-app",
-      "version": "361.0_0.96.1",
-      "versionDate": "2027-01-01",
-      "size": 110846067,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.1/astral-0.96.1.ipa",
-      "versions": [
-        {
-          "version": "361.0_0.96.1",
-          "date": "2027-01-01",
-          "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.1/astral-0.96.1.ipa",
-          "size": 110846067,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Tweaks: astral",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-      "bundleID": "com.hammerandchisel.discord",
-      "fullDate": "20270101000714",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
-    },
-    {
       "name": "HeavyBagPro",
       "bundleIdentifier": "com.opentechiz.heavybagpro",
       "developerName": "AppTesters IPA Repo",
@@ -739,36 +1579,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Heavy Bag Pro is a boxing training app that guides punching bag and shadow boxing workouts with timed rounds and drills. This build has the…"
-    },
-    {
-      "name": "Cyanide Terminus",
-      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "developerName": "@ipavault",
-      "version": "2.0.13",
-      "versionDate": "2026-12-31",
-      "size": 8439070,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide is an open-source tweak runner and system customization toolkit that lets you apply SpringBoard tweaks, themes and system utilities without a jailbreak. This 2.0 build runs on Terminus and supports only the specific iPhone models and iOS builds listed in the release notes.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2265.png",
-      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2265-Cyanide%202.0.13%20Beta%2011.ipa",
-      "versions": [
-        {
-          "version": "2.0.13",
-          "date": "2026-12-31",
-          "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide is an open-source tweak runner and system customization toolkit that lets you apply SpringBoard tweaks, themes and system utilities without…",
-          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2265-Cyanide%202.0.13%20Beta%2011.ipa",
-          "size": 8439070,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Cyanide is an open-source tweak runner and system customization toolkit that lets you apply SpringBoard tweaks, themes and system utilities without…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2265.png",
-      "bundleID": "com.zeroxjf.ios-cyanide1",
-      "fullDate": "20261231215241",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide is an open-source tweak runner and system customization toolkit that lets you apply SpringBoard tweaks, themes and system utilities without…"
     },
     {
       "name": "FlashScore",
@@ -859,66 +1669,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…"
-    },
-    {
-      "name": "WhatsApp",
-      "bundleIdentifier": "net.whatsapp.WhatsApp",
-      "developerName": "@compiledipas",
-      "version": "26.49.75",
-      "versionDate": "2026-12-31",
-      "size": 457994912,
-      "minOSVersion": "15.5",
-      "localizedDescription": "WhatsApp with WPKPlus, a tweak that adds extra privacy and customization options to the messaging app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/compiledipas/1762.png",
-      "downloadURL": "https://fastsign.dev/d/conl810q/compiledipas/1762-Whatsapp_26.49.75_WPKiller_1.0.0_cracked%5B@compiledipas%5D.ipa",
-      "versions": [
-        {
-          "version": "26.49.75",
-          "date": "2026-12-31",
-          "localizedDescription": "WhatsApp with WPKPlus, a tweak that adds extra privacy and customization options to the messaging app.",
-          "downloadURL": "https://fastsign.dev/d/conl810q/compiledipas/1762-Whatsapp_26.49.75_WPKiller_1.0.0_cracked%5B@compiledipas%5D.ipa",
-          "size": 457994912,
-          "minOSVersion": "15.5"
-        }
-      ],
-      "subtitle": "Tweaks: WPKPlus",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/compiledipas/1762.png",
-      "bundleID": "net.whatsapp.WhatsApp",
-      "fullDate": "20261231195240",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "WhatsApp with WPKPlus, a tweak that adds extra privacy and customization options to the messaging app."
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "@ipavault",
-      "version": "3.9.3",
-      "versionDate": "2026-12-31",
-      "size": 21661201,
-      "minOSVersion": "26.0",
-      "localizedDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nSamae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status bar, plus hidden system tweaks and device restrictions, all with automatic backups. It works without a jailbreak, and you pick a folder once to grant access.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2259.png",
-      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2259-Samae%203.9.3.ipa",
-      "versions": [
-        {
-          "version": "3.9.3",
-          "date": "2026-12-31",
-          "localizedDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nSamae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status…",
-          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2259-Samae%203.9.3.ipa",
-          "size": 21661201,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "Samae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2259.png",
-      "bundleID": "com.hitori.samae",
-      "fullDate": "20261231153742",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Uses hotd0g and worse_query, iOS exploits that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nSamae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status…"
     },
     {
       "name": "Nuvio",
@@ -1311,6 +2061,36 @@
       "versionDescription": "EPIK is a photo and video editor with AI tools for enhancing clarity, retouching skin, and cutting out people, objects, or animals. This build…"
     },
     {
+      "name": "MicDrop",
+      "bundleIdentifier": "com.maskarauder.micdrop",
+      "developerName": "maskarauder",
+      "version": "0.1.10",
+      "versionDate": "2026-12-31",
+      "size": 13942050,
+      "minOSVersion": "17.0",
+      "localizedDescription": "MicDrop streams your computer's audio to your iPhone over Wi-Fi and can send your iPhone or headset mic back to desktop apps. It works with Windows 11, macOS and Linux hosts on your local network, with no account or cloud service needed.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MicDrop/icon.webp",
+      "downloadURL": "https://github.com/maskarauder/MicDrop/releases/download/v0.1.10/MicDrop-0.1.10-ios-arm64-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.1.10",
+          "date": "2026-12-31",
+          "localizedDescription": "MicDrop streams your computer's audio to your iPhone over Wi-Fi and can send your iPhone or headset mic back to desktop apps. It works with Windows…",
+          "downloadURL": "https://github.com/maskarauder/MicDrop/releases/download/v0.1.10/MicDrop-0.1.10-ios-arm64-unsigned.ipa",
+          "size": 13942050,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "MicDrop streams your computer's audio to your iPhone over Wi-Fi and can send your iPhone or headset mic back to desktop apps. It works with Windows…",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MicDrop/icon.webp",
+      "bundleID": "com.maskarauder.micdrop",
+      "fullDate": "20261231000000",
+      "type": 1,
+      "screenshotURLs": [],
+      "versionDescription": "MicDrop streams your computer's audio to your iPhone over Wi-Fi and can send your iPhone or headset mic back to desktop apps. It works with Windows…"
+    },
+    {
       "name": "VeneraNext",
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "CyrilPeng",
@@ -1671,36 +2451,6 @@
       "versionDescription": "Photoleap is a creative photo editor for AI tools, filters, and layered image compositing. This build has the subscription unlocked, so premium…"
     },
     {
-      "name": "Empo",
-      "bundleIdentifier": "sh.mateo.empo",
-      "developerName": "mateo-m",
-      "version": "0.14.4",
-      "versionDate": "2026-12-31",
-      "size": 102938238,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
-      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.4/Empo-ios.ipa",
-      "versions": [
-        {
-          "version": "0.14.4",
-          "date": "2026-12-31",
-          "localizedDescription": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.4/Empo-ios.ipa",
-          "size": 102938238,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
-      "bundleID": "sh.mateo.empo",
-      "fullDate": "20261231143713",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included."
-    },
-    {
       "name": "Jerkgram",
       "bundleIdentifier": "com.jerkgram.ios",
       "developerName": "Jerkgram",
@@ -1729,36 +2479,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Jerkgram is a Telegram client with expanded features, including ghost mode, viewing and saving deleted messages, message edit history, and bypassing…"
-    },
-    {
-      "name": "Jellume",
-      "bundleIdentifier": "app.altriayu.jellume",
-      "developerName": "Altria",
-      "version": "1.33.0",
-      "versionDate": "2026-12-31",
-      "size": 22101831,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and account set up before you can use it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.33.0+166-g0f9badb66580/Jellume-1.33.0-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.33.0",
-          "date": "2026-12-31",
-          "localizedDescription": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.33.0+166-g0f9badb66580/Jellume-1.33.0-ios-unsigned.ipa",
-          "size": 22101831,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "bundleID": "app.altriayu.jellume",
-      "fullDate": "20261231140741",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…"
     },
     {
       "name": "GuoDuo",
@@ -1819,36 +2539,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "version": "3.3.9",
-      "versionDate": "2026-12-31",
-      "size": 69427040,
-      "minOSVersion": "17.0",
-      "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-      "versions": [
-        {
-          "version": "3.3.9",
-          "date": "2026-12-31",
-          "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-          "size": 69427040,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-      "bundleID": "com.pxx917144686.App",
-      "fullDate": "20261231140741",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
     },
     {
       "name": "WCLab",
@@ -2481,66 +3171,6 @@
       "versionDescription": "JSCodePad is a mobile IDE for writing and running JavaScript and TypeScript on Node.js entirely offline, with a built-in compiler, console, and DOM…"
     },
     {
-      "name": "Plozz",
-      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
-      "developerName": "brandomoore",
-      "version": "2026.12.23",
-      "versionDate": "2026-12-31",
-      "size": 87482028,
-      "minOSVersion": "18.0",
-      "localizedDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
-      "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.4/Plozz-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "2026.12.23",
-          "date": "2026-12-31",
-          "localizedDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.4/Plozz-ios-unsigned.ipa",
-          "size": 87482028,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
-      "bundleID": "com.thatcube.Plozz.selfbuild",
-      "fullDate": "20261231032213",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection."
-    },
-    {
-      "name": "RawLab",
-      "bundleIdentifier": "com.example.RawLab",
-      "developerName": "dancancer",
-      "version": "0.19.2",
-      "versionDate": "2026-12-31",
-      "size": 145338605,
-      "minOSVersion": "18.0",
-      "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
-      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.19.2/RawLab-iOS-0.19.2-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.19.2",
-          "date": "2026-12-31",
-          "localizedDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
-          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.19.2/RawLab-iOS-0.19.2-unsigned.ipa",
-          "size": 145338605,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "subtitle": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
-      "bundleID": "com.example.RawLab",
-      "fullDate": "20261231032213",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
-    },
-    {
       "name": "Gen1Recomp",
       "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
       "developerName": "bryanthaboi",
@@ -2689,36 +3319,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Modu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone."
-    },
-    {
-      "name": "NoScroll",
-      "bundleIdentifier": "com.publikhq.noscroll",
-      "developerName": "Blueturboguy07",
-      "version": "0.1.17",
-      "versionDate": "2026-12-31",
-      "size": 636638,
-      "minOSVersion": "17.0",
-      "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.17/NoScroll-0.1.17.ipa",
-      "versions": [
-        {
-          "version": "0.1.17",
-          "date": "2026-12-31",
-          "localizedDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
-          "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.17/NoScroll-0.1.17.ipa",
-          "size": 636638,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "bundleID": "com.publikhq.noscroll",
-      "fullDate": "20261231012214",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
     },
     {
       "name": "UniSSH",
@@ -2899,36 +3499,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "MyFitnessPal is a calorie counter and nutrition tracker with a built-in AI Coach for logging food and hitting your goals. This build unlocks the…"
-    },
-    {
-      "name": "Spotify (EeveeSpotify 7.6.0 · no plugins)",
-      "bundleIdentifier": "app.pegasus6716.nectarine107",
-      "developerName": "@ipavault",
-      "version": "9.2.10",
-      "versionDate": "2026-12-30",
-      "size": 138549849,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Spotify with EeveeSpotify, which makes the app act as if you have Premium and pulls lyrics from Genius, LRCLIB, Musixmatch or PetitLyrics. Musixmatch lyrics need your own user token. Works with a free certificate too.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2236.png",
-      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2236-Spotify%209.2.10%20%28EeveeSpotify%207.6.0%29%20No%20Plugins.ipa",
-      "versions": [
-        {
-          "version": "9.2.10",
-          "date": "2026-12-30",
-          "localizedDescription": "Spotify with EeveeSpotify, which makes the app act as if you have Premium and pulls lyrics from Genius, LRCLIB, Musixmatch or PetitLyrics…",
-          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2236-Spotify%209.2.10%20%28EeveeSpotify%207.6.0%29%20No%20Plugins.ipa",
-          "size": 138549849,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: EeveeSpotify, SpotifyAudioProbe",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2236.png",
-      "bundleID": "app.pegasus6716.nectarine107",
-      "fullDate": "20261230063350",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Spotify with EeveeSpotify, which makes the app act as if you have Premium and pulls lyrics from Genius, LRCLIB, Musixmatch or PetitLyrics…"
     },
     {
       "name": "Provenance Alpha",
@@ -3201,36 +3771,6 @@
       "versionDescription": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone."
     },
     {
-      "name": "BiliSail",
-      "bundleIdentifier": "dev.bilisail.bilisail",
-      "developerName": "CKopoer",
-      "version": "1.3.5",
-      "versionDate": "2026-12-30",
-      "size": 49553154,
-      "minOSVersion": "15.0",
-      "localizedDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments, cloud watch history, local resume, and a download queue with offline playback.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5+0/BiliSail-1.3.5+0-ios-arm64-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.3.5",
-          "date": "2026-12-30",
-          "localizedDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5+0/BiliSail-1.3.5+0-ios-arm64-unsigned.ipa",
-          "size": 49553154,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
-      "bundleID": "dev.bilisail.bilisail",
-      "fullDate": "20261230000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…"
-    },
-    {
       "name": "TiebaPure",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "developerName": "infinityf4p",
@@ -3439,36 +3979,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The…"
-    },
-    {
-      "name": "NextTodo",
-      "bundleIdentifier": "cn.juniexd.nexttodo",
-      "developerName": "JunieXD",
-      "version": "1.9.1528",
-      "versionDate": "2026-12-30",
-      "size": 13360555,
-      "minOSVersion": "16.4",
-      "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and supports Chinese and English.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
-      "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.9.1528/NextTodo-ios.ipa",
-      "versions": [
-        {
-          "version": "1.9.1528",
-          "date": "2026-12-30",
-          "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
-          "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.9.1528/NextTodo-ios.ipa",
-          "size": 13360555,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "subtitle": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
-      "bundleID": "cn.juniexd.nexttodo",
-      "fullDate": "20261230181822",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…"
     },
     {
       "name": "Wrath",
@@ -4731,36 +5241,6 @@
       "versionDescription": "Threads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…"
     },
     {
-      "name": "GoldenNugget",
-      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
-      "developerName": "@ipavault",
-      "version": "10.2",
-      "versionDate": "2026-12-29",
-      "size": 10914474,
-      "minOSVersion": "26.0",
-      "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files.\n\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the required dependencies first before using it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2210.png",
-      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2210-GoldenNuggetMobile%2010.2.ipa",
-      "versions": [
-        {
-          "version": "10.2",
-          "date": "2026-12-29",
-          "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files.\n\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…",
-          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2210-GoldenNuggetMobile%2010.2.ipa",
-          "size": 10914474,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "GoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2210.png",
-      "bundleID": "com.goldenshq.goldennuggetmobile",
-      "fullDate": "20261229012016",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files.\n\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…"
-    },
-    {
       "name": "BiliMusic",
       "bundleIdentifier": "app.bilimusic.ios",
       "developerName": "licpp",
@@ -4851,36 +5331,6 @@
       "versionDescription": "Rhine Music Database is an Arknights-inspired 3D music library that plays Apple Music, Monster Siren and local files, with synced lyrics in Chinese…"
     },
     {
-      "name": "Calibre Web Companion",
-      "bundleIdentifier": "de.doen1el.calibrewebcompanion.app",
-      "developerName": "doen1el",
-      "version": "2.3.18",
-      "versionDate": "2026-12-29",
-      "size": 17946170,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.18/calibre_web_companion_unsigned.ipa",
-      "versions": [
-        {
-          "version": "2.3.18",
-          "date": "2026-12-29",
-          "localizedDescription": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
-          "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.18/calibre_web_companion_unsigned.ipa",
-          "size": 17946170,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "bundleID": "de.doen1el.calibrewebcompanion.app",
-      "fullDate": "20261229213448",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader."
-    },
-    {
       "name": "OpenStrap Edge",
       "bundleIdentifier": "com.example.openstrapEdge",
       "developerName": "OpenStrap",
@@ -4969,36 +5419,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Boostcamp is a workout tracker and gym logger with thousands of programs and an AI coach that builds a plan around your goals, schedule, and…"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "version": "2.7.4",
-      "versionDate": "2026-12-29",
-      "size": 14075619,
-      "minOSVersion": "17.4",
-      "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
-      "versions": [
-        {
-          "version": "2.7.4",
-          "date": "2026-12-29",
-          "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
-          "size": 14075619,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "subtitle": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "bundleID": "com.frizzlem.sideinstaller",
-      "fullDate": "20261229180448",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…"
     },
     {
       "name": "ReactTube",
@@ -5269,36 +5689,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
-    },
-    {
-      "name": "Kazumi-Swift",
-      "bundleIdentifier": "com.linkpass.kazumi",
-      "developerName": "LinkPass888",
-      "version": "3.2.3",
-      "versionDate": "2026-12-29",
-      "size": 21143556,
-      "minOSVersion": "26.0",
-      "localizedDescription": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with Anime4K upscaling, Bangumi tracking, schedules, downloads, and WebDAV backup.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
-      "versions": [
-        {
-          "version": "3.2.3",
-          "date": "2026-12-29",
-          "localizedDescription": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
-          "size": 21143556,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
-      "bundleID": "com.linkpass.kazumi",
-      "fullDate": "20261229142019",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…"
     },
     {
       "name": "i短剧",
@@ -7641,66 +8031,6 @@
       "versionDescription": "Scanner Pro turns your iPhone or iPad into a portable document scanner, capturing agreements, receipts, IDs, and books as clean PDFs with automatic…"
     },
     {
-      "name": "SnapEdit",
-      "bundleIdentifier": "com.sfun.snapedit",
-      "developerName": "AppTesters IPA Repo",
-      "version": "6.35",
-      "versionDate": "2026-12-26",
-      "size": 109935299,
-      "minOSVersion": "15.0",
-      "localizedDescription": "SnapEdit is an AI photo editor for removing unwanted objects, enhancing image quality, and cleaning up photos. It also packs more features than the simpler Object Removal app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/SnapEdit_6.35_Pro_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "6.35",
-          "date": "2026-12-26",
-          "localizedDescription": "SnapEdit is an AI photo editor for removing unwanted objects, enhancing image quality, and cleaning up photos. It also packs more features than the…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/SnapEdit_6.35_Pro_@thisismanpreets_apptesters.org.ipa",
-          "size": 109935299,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "SnapEdit is an AI photo editor for removing unwanted objects, enhancing image quality, and cleaning up photos. It also packs more features than the…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
-      "bundleID": "com.sfun.snapedit",
-      "fullDate": "20261226170940",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "SnapEdit is an AI photo editor for removing unwanted objects, enhancing image quality, and cleaning up photos. It also packs more features than the…"
-    },
-    {
-      "name": "Audion",
-      "bundleIdentifier": "com.audionplayer.audion",
-      "developerName": "dupitydumb",
-      "version": "1.6.5",
-      "versionDate": "2026-12-26",
-      "size": 12768937,
-      "minOSVersion": "14.0",
-      "localizedDescription": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
-      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.5-6/Audion-1.6.5-6-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.6.5",
-          "date": "2026-12-26",
-          "localizedDescription": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
-          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.5-6/Audion-1.6.5-6-ios-unsigned.ipa",
-          "size": 12768937,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "subtitle": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
-      "bundleID": "com.audionplayer.audion",
-      "fullDate": "20261226163912",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified."
-    },
-    {
       "name": "OSS Weather",
       "bundleIdentifier": "com.akylas.weather",
       "developerName": "ossappscollective",
@@ -8391,36 +8721,6 @@
       "versionDescription": "Adobe Lightroom is a photo and video editor with AI-powered tools for retouching, color grading, and presets. This build is injected with Satella to…"
     },
     {
-      "name": "Instagram (RyukGram 2.2.0)",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "@ipavault",
-      "version": "460.0.0",
-      "versionDate": "2026-12-25",
-      "size": 415584043,
-      "minOSVersion": "15.0",
-      "localizedDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous live viewing, and a private media library. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2134.png",
-      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2134-RyukGram%202.2.0%20%28IG%20460.0.0%29%20%5B@ipavault%5D.ipa",
-      "versions": [
-        {
-          "version": "460.0.0",
-          "date": "2026-12-25",
-          "localizedDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…",
-          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2134-RyukGram%202.2.0%20%28IG%20460.0.0%29%20%5B@ipavault%5D.ipa",
-          "size": 415584043,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: RyukGram",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2134.png",
-      "bundleID": "com.burbn.instagram",
-      "fullDate": "20261225072802",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…"
-    },
-    {
       "name": "Spotube",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "team-spotube",
@@ -8901,66 +9201,6 @@
       "versionDescription": "Redo TV is a streaming app for watching live TV channels and on-demand content. This build has ads removed."
     },
     {
-      "name": "Snapcat",
-      "bundleIdentifier": "com.ali.Snapcat",
-      "developerName": "@ipastar",
-      "version": "1.1.19",
-      "versionDate": "2026-12-24",
-      "size": 59075366,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Snapcat is an unofficial Snapchat client with snaps, chats, calls, Spotlight and Snap Map. It isn't made by Snap, and you sign in with your Snapchat account.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipastar/161.png",
-      "downloadURL": "https://fastsign.dev/d/conl810q/ipastar/161-Snapcat_v1.1.19.ipa",
-      "versions": [
-        {
-          "version": "1.1.19",
-          "date": "2026-12-24",
-          "localizedDescription": "Snapcat is an unofficial Snapchat client with snaps, chats, calls, Spotlight and Snap Map. It isn't made by Snap, and you sign in with your Snapchat…",
-          "downloadURL": "https://fastsign.dev/d/conl810q/ipastar/161-Snapcat_v1.1.19.ipa",
-          "size": 59075366,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Snapcat is an unofficial Snapchat client with snaps, chats, calls, Spotlight and Snap Map. It isn't made by Snap, and you sign in with your Snapchat…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipastar/161.png",
-      "bundleID": "com.ali.Snapcat",
-      "fullDate": "20261224193356",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Snapcat is an unofficial Snapchat client with snaps, chats, calls, Spotlight and Snap Map. It isn't made by Snap, and you sign in with your Snapchat…"
-    },
-    {
-      "name": "CarX Street",
-      "bundleIdentifier": "com.carxtech.sr",
-      "developerName": "@kamohacks",
-      "version": "1.26.0",
-      "versionDate": "2026-12-24",
-      "size": 1324706248,
-      "minOSVersion": "10.0",
-      "localizedDescription": "An open-world street racing game where you tune cars and race through Sunset City. This build adds an iGameGod overlay with cheat options including unlimited cash and gold, max level, all cars unlocked, unlimited fuel and unlimited nitro.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17172.png",
-      "downloadURL": "https://fastsign.dev/d/conl810q/kamohacks/17172-CarX%20Street%20-%20KamoHacks%20%5B1.26.0%5D.ipa",
-      "versions": [
-        {
-          "version": "1.26.0",
-          "date": "2026-12-24",
-          "localizedDescription": "An open-world street racing game where you tune cars and race through Sunset City. This build adds an iGameGod overlay with cheat options including…",
-          "downloadURL": "https://fastsign.dev/d/conl810q/kamohacks/17172-CarX%20Street%20-%20KamoHacks%20%5B1.26.0%5D.ipa",
-          "size": 1324706248,
-          "minOSVersion": "10.0"
-        }
-      ],
-      "subtitle": "Tweaks: iGameGod",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/kamohacks/17172.png",
-      "bundleID": "com.carxtech.sr",
-      "fullDate": "20261224070437",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "An open-world street racing game where you tune cars and race through Sunset City. This build adds an iGameGod overlay with cheat options including…"
-    },
-    {
       "name": "RyukSign",
       "bundleIdentifier": "ryuk2.anoxclan.com",
       "developerName": "faroukbmiled",
@@ -8989,36 +9229,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "RyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…"
-    },
-    {
-      "name": "RyukGram (Duplicate, iOS 15)",
-      "bundleIdentifier": "com.ryuk.ryukgram",
-      "developerName": "Ryuk",
-      "version": "460.0.0",
-      "versionDate": "2026-12-24",
-      "size": 341018674,
-      "minOSVersion": "15.0",
-      "localizedDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-      "downloadURL": "https://source.ryuksign.com/ipas/e1a1458a19e4cb20734d.ipa",
-      "versions": [
-        {
-          "version": "460.0.0",
-          "date": "2026-12-24",
-          "localizedDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
-          "downloadURL": "https://source.ryuksign.com/ipas/e1a1458a19e4cb20734d.ipa",
-          "size": 341018674,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Tweaks: FLEXing",
-      "tintColor": "000000",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-      "bundleID": "com.ryuk.ryukgram",
-      "fullDate": "20261224225802",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "A second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once."
     },
     {
       "name": "Getipa",
@@ -9139,36 +9349,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…"
-    },
-    {
-      "name": "Flux",
-      "bundleIdentifier": "org.omarchy.flux.ios",
-      "developerName": "bjarneo",
-      "version": "0.22.0",
-      "versionDate": "2026-12-24",
-      "size": 10643471,
-      "minOSVersion": "17.0",
-      "localizedDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback, and use the phone's camera from the desktop.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
-      "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.22.0/flux-ios-0.22.0.ipa",
-      "versions": [
-        {
-          "version": "0.22.0",
-          "date": "2026-12-24",
-          "localizedDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
-          "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.22.0/flux-ios-0.22.0.ipa",
-          "size": 10643471,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
-      "bundleID": "org.omarchy.flux.ios",
-      "fullDate": "20261224155737",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
     },
     {
       "name": "Trop",
@@ -13971,36 +14151,6 @@
       "versionDescription": "Octo is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server."
     },
     {
-      "name": "Laya",
-      "bundleIdentifier": "com.music.laya",
-      "developerName": "impin2rex",
-      "version": "1.10.1",
-      "versionDate": "2026-12-19",
-      "size": 58150512,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Laya is a music player that streams lossless audio from several services.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/impin2rex/Laya/484b1a97049e5ade05c6c372396e6e482fb1ff4b/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
-      "versions": [
-        {
-          "version": "1.10.1",
-          "date": "2026-12-19",
-          "localizedDescription": "Laya is a music player that streams lossless audio from several services.",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
-          "size": 58150512,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Laya is a music player that streams lossless audio from several services.",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/impin2rex/Laya/484b1a97049e5ade05c6c372396e6e482fb1ff4b/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "bundleID": "com.music.laya",
-      "fullDate": "20261219000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Laya is a music player that streams lossless audio from several services."
-    },
-    {
       "name": "Git Writer",
       "bundleIdentifier": "dev.jotalac.git-writer",
       "developerName": "jotalac",
@@ -18171,36 +18321,6 @@
       "versionDescription": "Max is a Russian messaging app that was pulled from the App Store, so this build renames it to Teens and swaps in a different icon for convenience…"
     },
     {
-      "name": "Switchboard",
-      "bundleIdentifier": "com.garfiec.librechat.ios",
-      "developerName": "garfiec",
-      "version": "2026.12.0",
-      "versionDate": "2026-12-15",
-      "size": 46797793,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline chats and widgets for quick access.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/garfiec/Librechat-Mobile/b1877d50a077df631b2a483c09a0997fcc9ba190/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024@1x.png",
-      "downloadURL": "https://github.com/garfiec/Librechat-Mobile/releases/download/v2026.12.0/switchboard-v2026.12.0.ipa",
-      "versions": [
-        {
-          "version": "2026.12.0",
-          "date": "2026-12-15",
-          "localizedDescription": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…",
-          "downloadURL": "https://github.com/garfiec/Librechat-Mobile/releases/download/v2026.12.0/switchboard-v2026.12.0.ipa",
-          "size": 46797793,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/garfiec/Librechat-Mobile/b1877d50a077df631b2a483c09a0997fcc9ba190/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024@1x.png",
-      "bundleID": "com.garfiec.librechat.ios",
-      "fullDate": "20261215000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…"
-    },
-    {
       "name": "CrisperWeaver",
       "bundleIdentifier": "com.crispstrobe.crisperweaver",
       "developerName": "CrispStrobe",
@@ -22161,36 +22281,6 @@
       "versionDescription": "Documents by Readdle is a file manager and document viewer for iPhone and iPad that handles PDF editing, signing, archive extraction, and file…"
     },
     {
-      "name": "iOS ONLY!! OpenTubeX (0.38.5)",
-      "bundleIdentifier": "org.opentubex.app",
-      "developerName": "TubeVault",
-      "version": "0.38.5",
-      "versionDate": "2026-12-05",
-      "size": 57408582,
-      "minOSVersion": "17.4",
-      "localizedDescription": "OpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and history stay on your device unless you enable sync, and the iOS and iPadOS builds are experimental.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://repo.ballermc.com/tubevault/OpenTubeX-logo.png",
-      "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.38.5-ios.ipa",
-      "versions": [
-        {
-          "version": "0.38.5",
-          "date": "2026-12-05",
-          "localizedDescription": "OpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and…",
-          "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.38.5-ios.ipa",
-          "size": 57408582,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "subtitle": "OpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and…",
-      "tintColor": "000000",
-      "icon": "https://repo.ballermc.com/tubevault/OpenTubeX-logo.png",
-      "bundleID": "org.opentubex.app",
-      "fullDate": "20261205040109",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "OpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and…"
-    },
-    {
       "name": "KickUnblock (1.0 Build 1) IPAVault",
       "bundleIdentifier": "dev.ismaeltech.kickunblock",
       "developerName": "TubeVault",
@@ -25039,36 +25129,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "Tomorrow is a post-apocalyptic MMO survival game where you fight zombies, monsters and hostile factions across a nuclear wasteland. This build adds…"
-    },
-    {
-      "name": "ARMSX2",
-      "bundleIdentifier": "com.armsx2.ios",
-      "developerName": "ARMSX2",
-      "version": "2.6.1",
-      "versionDate": "2026-11-25",
-      "size": 41420239,
-      "minOSVersion": "17.4",
-      "localizedDescription": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or gaming handheld.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
-      "versions": [
-        {
-          "version": "2.6.1",
-          "date": "2026-11-25",
-          "localizedDescription": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
-          "size": 41420239,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "subtitle": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
-      "bundleID": "com.armsx2.ios",
-      "fullDate": "20261125000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…"
     },
     {
       "name": "LightNovelShelf",
@@ -35214,26 +35274,26 @@
       "name": "Angel Aura Amethyst",
       "bundleIdentifier": "org.angelauramc.amethyst",
       "developerName": "AngelAuraMC",
-      "version": "1.0.f98c413",
+      "version": "1.0",
       "versionDate": "2026-10-05",
-      "size": 191479328,
+      "size": 191972732,
       "minOSVersion": "14.0",
       "localizedDescription": "Angel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots with mods, resource packs, shaders, multiple instances, and online servers. It needs JIT, auto-enabled via AltServer, TrollStore, or jailbreak.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/AngelAuraMC/Amethyst-iOS/main/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
-      "downloadURL": "https://alt.crystall1ne.dev/resources/amethyst/f98c413/org.angelauramc.amethyst-1.0-ios.ipa",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Amethyst.png",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/org.angelauramc.amethyst-1.0-ios.ipa",
       "versions": [
         {
-          "version": "1.0.f98c413",
+          "version": "1.0",
           "date": "2026-10-05",
           "localizedDescription": "Angel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
-          "downloadURL": "https://alt.crystall1ne.dev/resources/amethyst/f98c413/org.angelauramc.amethyst-1.0-ios.ipa",
-          "size": 191479328,
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/org.angelauramc.amethyst-1.0-ios.ipa",
+          "size": 191972732,
           "minOSVersion": "14.0"
         }
       ],
       "subtitle": "Angel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
       "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/AngelAuraMC/Amethyst-iOS/main/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
+      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Amethyst.png",
       "bundleID": "org.angelauramc.amethyst",
       "fullDate": "20261005000000",
       "type": 1,
@@ -94909,36 +94969,6 @@
       "type": 1,
       "screenshotURLs": [],
       "versionDescription": "OldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a…"
-    },
-    {
-      "name": "Null's Brawl",
-      "bundleIdentifier": "nb.nb.ios",
-      "developerName": "Supercell",
-      "version": "57.325",
-      "versionDate": "2024-09-20",
-      "size": 195238232,
-      "minOSVersion": "14.0",
-      "localizedDescription": "Null's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into matches without grinding or spending.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://cdn.omnidev.org/Nulls_Brawl-G8.png",
-      "downloadURL": "https://tempweb.nullsusercontent.com/ipa/nb57.325_b67e0e9d.ipa",
-      "versions": [
-        {
-          "version": "57.325",
-          "date": "2024-09-20",
-          "localizedDescription": "Null's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into…",
-          "downloadURL": "https://tempweb.nullsusercontent.com/ipa/nb57.325_b67e0e9d.ipa",
-          "size": 195238232,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "subtitle": "Null's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into…",
-      "tintColor": "000000",
-      "icon": "https://cdn.omnidev.org/Nulls_Brawl-G8.png",
-      "bundleID": "nb.nb.ios",
-      "fullDate": "20240920000000",
-      "type": 1,
-      "screenshotURLs": [],
-      "versionDescription": "Null's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into…"
     },
     {
       "name": "DummyApp",

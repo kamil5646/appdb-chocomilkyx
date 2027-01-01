@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T06:48:07.537615+00:00",
-  "appCount": 3464,
+  "updatedAt": "2027-01-01T19:48:20.082694+00:00",
+  "appCount": 3465,
   "sources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "name": "Alan's Gigantic Repo",
-      "apps": 16608
+      "apps": 16618
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
@@ -137,8 +137,7 @@
     },
     {
       "url": "https://alt.crystall1ne.dev/",
-      "name": "crystall1ne.dev",
-      "apps": 2
+      "error": "Remote end closed connection without response"
     },
     {
       "url": "https://apps.sidestore.io/",
