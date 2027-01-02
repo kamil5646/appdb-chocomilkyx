@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T19:48:20.082694+00:00",
+  "updatedAt": "2027-01-02T06:04:11.949375+00:00",
   "appCount": 3465,
   "sources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "name": "Alan's Gigantic Repo",
-      "apps": 16618
+      "apps": 16629
     },
     {
       "url": "https://driftywinds.github.io/AltStore/apps.json",
@@ -137,7 +137,7 @@
     },
     {
       "url": "https://alt.crystall1ne.dev/",
-      "error": "Remote end closed connection without response"
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
       "url": "https://apps.sidestore.io/",
